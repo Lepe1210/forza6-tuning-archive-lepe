@@ -1,8 +1,8 @@
 {
   "source": "Forza 6 Tuning Archive cars",
-  "updatedAt": "2026-11-25T13:48:18.667637Z",
-  "rowCount": 350,
-  "sha256": "f2e27993ced16bd36506ce8e320a845df3a497911ec878245f278635d1a43a8b",
+  "updatedAt": "2026-11-29T10:46:35.689341Z",
+  "rowCount": 351,
+  "sha256": "6f672790231c33ad5cbad2ef2cecbaf901fc863ecd122dc38e683284bdf732b2",
   "files": {
     "csv": "cars.csv",
     "json": "cars.json"

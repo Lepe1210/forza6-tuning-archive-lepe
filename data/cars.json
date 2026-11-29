@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "lmp66-c500",
+    "manufacturer": "Hillman",
+    "carName": "Imp 1966",
+    "className": "C 500",
+    "carType": "컬트 자동차",
+    "drive": "RWD",
+    "category": "혼합",
+    "concept": "이 뭔 스코틀랜드 산 차량인가 싶어서 만졌는데 진짜 세상에 이런 일이 급",
+    "power": "145hp",
+    "weight": "704kg",
+    "lateralG": "1.5G",
+    "shareCode": "152996866",
+    "summary": "진짜 귀여운 외관과 다르게 성능은 상당히 흉악함",
+    "tuneNotes": "RR 배치 / 오프로드 타이어 / 원심형 슈퍼차저 / ㅈㄴ 귀여운 경찰차 경광등",
+    "updatedAt": "2026-11-29",
+    "testTrackBTime": "1:48.201",
+    "testTrackCTime": "1:03.320"
+  },
+  {
+    "eventTitle": "",
     "id": "vivio94-B600",
     "manufacturer": "Subaru",
     "carName": "Vivio RX-R 1994",

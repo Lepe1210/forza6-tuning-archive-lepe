@@ -2328,6 +2328,15 @@
       ]
     },
     {
+      "carId": "lmp66-c500",
+      "manufacturer": "Hillman",
+      "carName": "Imp 1966",
+      "currentCode": "152996866",
+      "codes": [
+        "152996866"
+      ]
+    },
+    {
       "carId": "lx82-b600",
       "manufacturer": "Volkswagen",
       "carName": "Pickup LX 1982",
