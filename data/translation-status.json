@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1048,
-      "sourceHash": "34e274c8ff5c62ac21d8fcaa216d47c22531469a92bb7cb23d9e660a8b3615c7",
-      "pendingCount": 49
+      "textFields": 1051,
+      "sourceHash": "d5bcc76bfe7fc35be3c0e044601b2c2c92e927fa210c825b6630adb7ca106746",
+      "pendingCount": 52
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "lmp66-c500",
+      "field": "concept",
+      "source": "이 뭔 스코틀랜드 산 차량인가 싶어서 만졌는데 진짜 세상에 이런 일이 급"
+    },
+    {
+      "dataset": "cars",
+      "id": "lmp66-c500",
+      "field": "summary",
+      "source": "진짜 귀여운 외관과 다르게 성능은 상당히 흉악함"
+    },
+    {
+      "dataset": "cars",
+      "id": "lmp66-c500",
+      "field": "tuneNotes",
+      "source": "RR 배치 / 오프로드 타이어 / 원심형 슈퍼차저 / ㅈㄴ 귀여운 경찰차 경광등"
+    },
     {
       "dataset": "cars",
       "id": "vivio94-B600",
