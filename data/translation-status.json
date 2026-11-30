@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1051,
-      "sourceHash": "d5bcc76bfe7fc35be3c0e044601b2c2c92e927fa210c825b6630adb7ca106746",
-      "pendingCount": 52
+      "textFields": 1054,
+      "sourceHash": "fc562bfd1c11e44c0b98e7b2ac582a9e43987740415aa2c12dab797e4ca88eb6",
+      "pendingCount": 55
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "durango21-a700",
+      "field": "concept",
+      "source": "그냥 내 눈에 띈 죄?"
+    },
+    {
+      "dataset": "cars",
+      "id": "durango21-a700",
+      "field": "summary",
+      "source": "힘이 넘치는 오프로드인데 의외로 또 민첩해서 놀라움"
+    },
+    {
+      "dataset": "cars",
+      "id": "durango21-a700",
+      "field": "tuneNotes",
+      "source": "기본 엔진 / 35ㄷ65 / 오프로드 타이어"
+    },
     {
       "dataset": "cars",
       "id": "lmp66-c500",
