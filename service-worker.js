@@ -5,7 +5,8 @@
    - Google Sheets CSV / Apps Script API는 캐시하지 않고 항상 네트워크에서 읽음
 ========================= */
 
-const CACHE_NAME = "forza-tuning-archive-v50-video-history";
+const CACHE_PREFIX = "forza-tuning-archive-";
+const CACHE_NAME = `${CACHE_PREFIX}v51-admin-retired`;
 
 const STATIC_ASSETS = [
   "./content-en.js?v=20261115-content-en-1",
@@ -13,15 +14,13 @@ const STATIC_ASSETS = [
   "./i18n.css?v=20261115-content-en-1",
   "./video-links.js?v=20261116-video-history-2",
   "./video-links.css?v=20261116-video-history-1",
-  "./manager-security.js?v=20261114-manager-security-v2",
   "./",
   "./index.html",
   "./archive.html",
-  "./manager.html",
   "./gallery.html",
   "./rivals.html",
   "./guide.html",
-  "./guide.css?v=20261115-guide-manager-entry-1",
+  "./guide.css?v=20261130-admin-retired-1",
   "./guide.js?v=20260930-lepe-guide-1",
   "./assets/lepe-guide.webp",
   "./discord.html",
@@ -38,13 +37,10 @@ const STATIC_ASSETS = [
 
   "./script.js?v=20261116-video-history-1",
   "./archive.js?v=20261116-video-history-1",
-  "./manager.js?v=20261115-content-en-1",
   "./gallery.js?v=20261002-summary-contrast-1",
   "./rivals.js?v=20261116-video-history-1",
 
   "./exhibition-feed.js?v=20261019-exhibition-1",
-  "./manager-inventory.js?v=20261019-inventory-track-1",
-  "./manager-inventory.css?v=20261019-inventory-track-1",
   "./manifest.json",
 
   "./icons/icon-192.png",
@@ -87,16 +83,15 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((cacheNames) => {
-      return Promise.all(
-        cacheNames
-          .filter((cacheName) => cacheName !== CACHE_NAME)
-          .map((cacheName) => caches.delete(cacheName))
-      );
-    })
+    (async () => {
+      // 같은 도메인을 쓰는 다른 프로젝트의 캐시는 그대로 둔다.
+      const cacheNames = await caches.keys();
+      await Promise.all(cacheNames
+        .filter((name) => name.startsWith(CACHE_PREFIX) && name !== CACHE_NAME)
+        .map((name) => caches.delete(name)));
+      await self.clients.claim();
+    })()
   );
-
-  self.clients.claim();
 });
 
 

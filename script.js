@@ -1445,12 +1445,6 @@ if ("serviceWorker" in navigator) {
   });
 }
 
-/* =========================
-   관리자 페이지 입장 게이트
-   - 비밀번호 원문 대신 SHA-256 해시값 비교
-   - GitHub 코드에 실제 비밀번호를 남기지 않기 위한 방식
-========================= */
-
 // Catalogue navigation keeps existing search and sort behavior.
 [carGrid, weeklyGrid].forEach(grid => grid.addEventListener("click", event => {
   const button = event.target.closest("button");

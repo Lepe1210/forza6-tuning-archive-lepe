@@ -250,7 +250,6 @@
   "더 자세한 질문이나 튜닝 피드백은?": "More questions or tuning feedback?",
   "상단 패독에서 디스코드 소개를 볼 수 있어. 튜닝 피드백과 주행 이야기는 그쪽에서 함께 나누자.": "Select Paddock in the top menu for our Discord introduction. Join us there to discuss tunes and driving.",
   "기록은 아카이브에, 사람은 패독에.": "Records in the archive. People in the paddock.",
-  "관리자 로그인": "Manager login",
   "Discord 패독 | Forza 6 Tuning Archive": "Discord Paddock | Forza 6 Tuning Archive",
   "기록은 아카이브에,": "Records in the archive.",
   "사람은 패독에.": "People in the paddock.",
