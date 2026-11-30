@@ -1535,6 +1535,15 @@
       ]
     },
     {
+      "carId": "durango21-a700",
+      "manufacturer": "Dogde",
+      "carName": "Durango SRT Hellcat 2021",
+      "currentCode": "166165618",
+      "codes": [
+        "166165618"
+      ]
+    },
+    {
       "carId": "ek9-B600",
       "manufacturer": "Honda",
       "carName": "Civic Type R 1997",

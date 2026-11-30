@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "durango21-a700",
+    "manufacturer": "Dogde",
+    "carName": "Durango SRT Hellcat 2021",
+    "className": "A 700",
+    "carType": "스포츠 유틸리티 영웅",
+    "drive": "4WD",
+    "category": "오프로드",
+    "concept": "그냥 내 눈에 띈 죄?",
+    "power": "850hp",
+    "weight": "1960kg",
+    "lateralG": "1.7G",
+    "shareCode": "166165618",
+    "summary": "힘이 넘치는 오프로드인데 의외로 또 민첩해서 놀라움",
+    "tuneNotes": "기본 엔진 / 35ㄷ65 / 오프로드 타이어",
+    "updatedAt": "2026-11-30",
+    "testTrackBTime": "0:55.067",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "lmp66-c500",
     "manufacturer": "Hillman",
     "carName": "Imp 1966",
