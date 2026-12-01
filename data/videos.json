@@ -5,6 +5,28 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "ucEgzs414LY",
+      "title": "[Forza Horizon 6] 새 유키미 서킷을 달려봤습니다 | 힐만 임프 [한/영 CC]",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "shareCodes": [
+        "152996866"
+      ],
+      "carLabel": "힐만 임프 · C클래스 후륜구동",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
+      "id": "IV-iiaHD8k8",
+      "title": "[Forza Horizon 6] 또 이상한 건 영국이지 | 힐만 임프",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "shareCodes": [
+        "152996866"
+      ],
+      "carLabel": "1966 Hillman Imp",
+      "classLabel": "C500 · 후륜구동",
+      "hasBilingualCC": false
+    },
+    {
       "id": "hAonm_fu6Fc",
       "title": "[Forza Horizon 6] 모스트 원티드 알테자로 언더그라운드 달리기 [한/영 CC]",
       "publishedAt": "2026-11-26T00:00:00Z",
@@ -268,5 +290,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-11-27T10:07:52.448243Z"
+  "updatedAt": "2026-12-01T12:17:26.284308Z"
 }
