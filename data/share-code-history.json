@@ -579,10 +579,28 @@
     {
       "carId": "911gt321-S1800",
       "manufacturer": "Porsche",
+      "carName": "2.1G",
+      "currentCode": "820807654",
+      "codes": [
+        "820807654"
+      ]
+    },
+    {
+      "carId": "911gt321-S1800",
+      "manufacturer": "Porsche",
       "carName": "911 GT3 2021",
       "currentCode": "820807654",
       "codes": [
         "820807654"
+      ]
+    },
+    {
+      "carId": "911gt321-S1800-1",
+      "manufacturer": "Porsche",
+      "carName": "911 GT3 2021",
+      "currentCode": "545929755",
+      "codes": [
+        "545929755"
       ]
     },
     {
