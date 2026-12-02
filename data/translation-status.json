@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1054,
-      "sourceHash": "985996d00e8ea82083a3c09db379f41e7fc39a072df3518d2f98f515edbac1d0",
-      "pendingCount": 66
+      "textFields": 1051,
+      "sourceHash": "2272e525636286f8d6aa64bef154ec238c63417232c4e511805dae79e3bce07e",
+      "pendingCount": 67
     },
     {
       "name": "weekly",
@@ -106,6 +106,24 @@
     },
     {
       "dataset": "cars",
+      "id": "911gt321-S1800-1",
+      "field": "concept",
+      "source": "다른 포르쉐들이 다 미친 차라 그렇지 얘도 느린건 아닌데"
+    },
+    {
+      "dataset": "cars",
+      "id": "911gt321-S1800-1",
+      "field": "summary",
+      "source": "리메이크 / 트윈터보 GT3"
+    },
+    {
+      "dataset": "cars",
+      "id": "911gt321-S1800-1",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트  타이어 / 포르자 에어로 / 트윈터보"
+    },
+    {
+      "dataset": "cars",
       "id": "durango21-a700",
       "field": "concept",
       "source": "그냥 내 눈에 띈 죄?"
@@ -169,18 +187,6 @@
       "id": "vivio94-B600",
       "field": "tuneNotes",
       "source": "2리터 vvt /에어로"
-    },
-    {
-      "dataset": "cars",
-      "id": "718gt4rs22-S1800-4",
-      "field": "concept",
-      "source": "가속은 조금 느려지고 코너에서 약간의 언더스티어 / 그래도 뒤가 안털려서 타긴 조금 더 편함"
-    },
-    {
-      "dataset": "cars",
-      "id": "718gt4rs22-S1800-4",
-      "field": "summary",
-      "source": "완전 트랙형 세팅 / 포르자 에어로 성능 타락"
     },
     {
       "dataset": "cars",
