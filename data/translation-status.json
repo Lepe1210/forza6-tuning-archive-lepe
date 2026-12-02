@@ -5,8 +5,8 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1054,
-      "sourceHash": "fc562bfd1c11e44c0b98e7b2ac582a9e43987740415aa2c12dab797e4ca88eb6",
-      "pendingCount": 55
+      "sourceHash": "985996d00e8ea82083a3c09db379f41e7fc39a072df3518d2f98f515edbac1d0",
+      "pendingCount": 66
     },
     {
       "name": "weekly",
@@ -38,6 +38,72 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "620r21-S1800-2",
+      "field": "concept",
+      "source": "이번에 시청자 추천 받아서 각잡고 리메이크 깎아봤음 / 마침 원심형 슢차도 들어왔네?"
+    },
+    {
+      "dataset": "cars",
+      "id": "620r21-S1800-2",
+      "field": "summary",
+      "source": "뭔가 MR에서 느껴지는 RR의 향기 한 스푼이랑 바이퍼의 향기도 살짝 남"
+    },
+    {
+      "dataset": "cars",
+      "id": "620r21-S1800-2",
+      "field": "tuneNotes",
+      "source": "F1 엔진 스왑에 원심형 슈퍼차저 / 랠리 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "718gt4rs22-S1800-5",
+      "field": "concept",
+      "source": "타기는 어려운데 빠르긴 함"
+    },
+    {
+      "dataset": "cars",
+      "id": "718gt4rs22-S1800-5",
+      "field": "summary",
+      "source": "718의 하극상"
+    },
+    {
+      "dataset": "cars",
+      "id": "718gt4rs22-S1800-5",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 원심 슈퍼차저"
+    },
+    {
+      "dataset": "cars",
+      "id": "gt323-s1800-1",
+      "field": "concept",
+      "source": "TA 느낌 싹 가져온 ㄹㅇ 포르쉐"
+    },
+    {
+      "dataset": "cars",
+      "id": "gt323-s1800-1",
+      "field": "summary",
+      "source": "진짜 오랜만에 돌아온 리메이크 / 이전의 매운맛은 싹 빠지고 그냥 안정적이고 빠른 녀석만 남게 됨 / 성격 없어져서 슬프다기보다 스트레스 안 받아지는 게 더 리턴이 큰 녀석"
+    },
+    {
+      "dataset": "cars",
+      "id": "gt323-s1800-1",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 에어로 조정 / 경량화 / 배기튜닝 / 원심형 슈퍼차저"
+    },
+    {
+      "dataset": "cars",
+      "id": "5tub80-b600",
+      "field": "concept",
+      "source": "이젠 종합 세트도 아니라 그냥 ㅈㄴ 빠름"
+    },
+    {
+      "dataset": "cars",
+      "id": "5tub80-b600",
+      "field": "tuneNotes",
+      "source": "4륜 / 오프로드 / 개쩌는 그립? / 1800cc I4 DSC에 원심형 슈퍼차저"
+    },
     {
       "dataset": "cars",
       "id": "durango21-a700",
@@ -76,6 +142,18 @@
     },
     {
       "dataset": "cars",
+      "id": "elise97-S1800",
+      "field": "summary",
+      "source": "리메이크 / 전 작에서 출력이 아쉬운 문제를 상대적으로 해결해서 더 괜찮은 차로 만들었음"
+    },
+    {
+      "dataset": "cars",
+      "id": "elise97-S1800",
+      "field": "tuneNotes",
+      "source": "도로주행용 타이어 / 좀 더 날카로운 에어로 / 가벼움 / 좋은 브레이크"
+    },
+    {
+      "dataset": "cars",
       "id": "vivio94-B600",
       "field": "concept",
       "source": "페스티벌 스턴트용 튜닝"
@@ -91,6 +169,18 @@
       "id": "vivio94-B600",
       "field": "tuneNotes",
       "source": "2리터 vvt /에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "718gt4rs22-S1800-4",
+      "field": "concept",
+      "source": "가속은 조금 느려지고 코너에서 약간의 언더스티어 / 그래도 뒤가 안털려서 타긴 조금 더 편함"
+    },
+    {
+      "dataset": "cars",
+      "id": "718gt4rs22-S1800-4",
+      "field": "summary",
+      "source": "완전 트랙형 세팅 / 포르자 에어로 성능 타락"
     },
     {
       "dataset": "cars",
@@ -112,51 +202,15 @@
     },
     {
       "dataset": "cars",
-      "id": "718gt4rs22-S1800-4",
-      "field": "concept",
-      "source": "가속은 조금 느려지고 코너에서 약간의 언더스티어 / 그래도 뒤가 안털려서 타긴 조금 더 편함"
-    },
-    {
-      "dataset": "cars",
-      "id": "718gt4rs22-S1800-4",
+      "id": "s1389-C500-1",
       "field": "summary",
-      "source": "완전 트랙형 세팅 / 포르자 에어로 성능 타락"
+      "source": "진짜 오랜만에 리메이크 / 처음 주는 차량이 너무 쓰레기라 사람답게 좀 만듬 / C클 타임 기준차량"
     },
     {
       "dataset": "cars",
-      "id": "r8lms09-s1800",
-      "field": "concept",
-      "source": "쉽고 빠르게 그리고 편안하게"
-    },
-    {
-      "dataset": "cars",
-      "id": "r8lms09-s1800",
-      "field": "summary",
-      "source": "치고 나가는 것도 좋고 몰기도 쉬운데 너무 쉬웠나 싶기도 하고"
-    },
-    {
-      "dataset": "cars",
-      "id": "r8lms09-s1800",
+      "id": "s1389-C500-1",
       "field": "tuneNotes",
-      "source": "세미슬릭 / 에어로 / S2에서 다운그레이드"
-    },
-    {
-      "dataset": "cars",
-      "id": "artura23-S1800",
-      "field": "concept",
-      "source": "마실용 슈퍼카"
-    },
-    {
-      "dataset": "cars",
-      "id": "artura23-S1800",
-      "field": "summary",
-      "source": "저배기량 트윈터보라 조용함"
-    },
-    {
-      "dataset": "cars",
-      "id": "artura23-S1800",
-      "field": "tuneNotes",
-      "source": "경량화 / 드리프트 타이어 / 에어로"
+      "source": "풀경량화 / 풀 에어로 / 언더스티어 경향 느낌"
     },
     {
       "dataset": "cars",
@@ -178,15 +232,39 @@
     },
     {
       "dataset": "cars",
-      "id": "s1389-C500-1",
-      "field": "summary",
-      "source": "진짜 오랜만에 리메이크 / 처음 주는 차량이 너무 쓰레기라 사람답게 좀 만듬 / C클 타임 기준차량"
+      "id": "artura23-S1800",
+      "field": "concept",
+      "source": "마실용 슈퍼카"
     },
     {
       "dataset": "cars",
-      "id": "s1389-C500-1",
+      "id": "artura23-S1800",
+      "field": "summary",
+      "source": "저배기량 트윈터보라 조용함"
+    },
+    {
+      "dataset": "cars",
+      "id": "artura23-S1800",
       "field": "tuneNotes",
-      "source": "풀경량화 / 풀 에어로 / 언더스티어 경향 느낌"
+      "source": "경량화 / 드리프트 타이어 / 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "r8lms09-s1800",
+      "field": "concept",
+      "source": "쉽고 빠르게 그리고 편안하게"
+    },
+    {
+      "dataset": "cars",
+      "id": "r8lms09-s1800",
+      "field": "summary",
+      "source": "치고 나가는 것도 좋고 몰기도 쉬운데 너무 쉬웠나 싶기도 하고"
+    },
+    {
+      "dataset": "cars",
+      "id": "r8lms09-s1800",
+      "field": "tuneNotes",
+      "source": "세미슬릭 / 에어로 / S2에서 다운그레이드"
     },
     {
       "dataset": "cars",
@@ -226,6 +304,24 @@
     },
     {
       "dataset": "cars",
+      "id": "skylingtsr87-B600",
+      "field": "concept",
+      "source": "반응성 정말 좋음"
+    },
+    {
+      "dataset": "cars",
+      "id": "skylingtsr87-B600",
+      "field": "summary",
+      "source": "하이 다운포스 셋업"
+    },
+    {
+      "dataset": "cars",
+      "id": "skylingtsr87-B600",
+      "field": "tuneNotes",
+      "source": "경량화 / 도로주행 타이어/ 와이드바디"
+    },
+    {
+      "dataset": "cars",
       "id": "i2021-a700",
       "field": "concept",
       "source": "2021 현대 WRC 랠리카 컨셉"
@@ -259,24 +355,6 @@
       "id": "Limo13-s1800",
       "field": "tuneNotes",
       "source": "1750마력짜리 엔진과 에어로 없는 드리프트 타이어에 4륜구동"
-    },
-    {
-      "dataset": "cars",
-      "id": "skylingtsr87-B600",
-      "field": "concept",
-      "source": "반응성 정말 좋음"
-    },
-    {
-      "dataset": "cars",
-      "id": "skylingtsr87-B600",
-      "field": "summary",
-      "source": "하이 다운포스 셋업"
-    },
-    {
-      "dataset": "cars",
-      "id": "skylingtsr87-B600",
-      "field": "tuneNotes",
-      "source": "경량화 / 도로주행 타이어/ 와이드바디"
     },
     {
       "dataset": "cars",
@@ -331,18 +409,6 @@
       "id": "gt323-s1800-3",
       "field": "summary",
       "source": "911 순한맛 튜닝 / 골리앗 25:26.913"
-    },
-    {
-      "dataset": "cars",
-      "id": "elise97-S1800",
-      "field": "summary",
-      "source": "리메이크 / 전 작에서 출력이 아쉬운 문제를 상대적으로 해결해서 더 괜찮은 차로 만들었음"
-    },
-    {
-      "dataset": "cars",
-      "id": "elise97-S1800",
-      "field": "tuneNotes",
-      "source": "도로주행용 타이어 / 좀 더 날카로운 에어로 / 가벼움 / 좋은 브레이크"
     },
     {
       "dataset": "cars",
