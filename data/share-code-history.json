@@ -331,10 +331,11 @@
       "carId": "5tub80-b600",
       "manufacturer": "Renault",
       "carName": "5 Turbo 1980",
-      "currentCode": "695431923",
+      "currentCode": "839035298",
       "codes": [
         "131537025",
-        "695431923"
+        "695431923",
+        "839035298"
       ]
     },
     {
@@ -368,10 +369,11 @@
       "carId": "620r21-S1800-2",
       "manufacturer": "Mclaren",
       "carName": "620R 2021",
-      "currentCode": "618089982",
+      "currentCode": "118018612",
       "codes": [
         "646616045",
-        "618089982"
+        "618089982",
+        "118018612"
       ]
     },
     {
@@ -417,6 +419,15 @@
       "currentCode": "347612074",
       "codes": [
         "347612074"
+      ]
+    },
+    {
+      "carId": "718gt4rs22-S1800-5",
+      "manufacturer": "Porsche",
+      "carName": "718 Cayman GT4 RS 2022",
+      "currentCode": "138410673",
+      "codes": [
+        "138410673"
       ]
     },
     {
@@ -2021,9 +2032,10 @@
       "carId": "gt323-s1800-1",
       "manufacturer": "Porsche",
       "carName": "911 GT3 RS 2023",
-      "currentCode": "389900544",
+      "currentCode": "167521572",
       "codes": [
-        "389900544"
+        "389900544",
+        "167521572"
       ]
     },
     {
