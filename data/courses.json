@@ -144,6 +144,12 @@
     "notes": "순간적 반응보다는 코너에서 얼마나 차가 버티냐가 중요한 편"
   },
   {
+    "courseName": "Yukimi Circuit",
+    "routeType": "Road",
+    "courseBias": 1,
+    "notes": "스타디움에 각 잡고 만든 코스인데 코너가 8개인데 헤어핀이 5개임"
+  },
+  {
     "courseName": "Cedar Run",
     "routeType": "Street",
     "courseBias": 3,
