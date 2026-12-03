@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "6VG2d88TAb8",
+      "title": "[Forza Horizon 6] 프로 4보다 빠른 불효자 | 프로 2 트럭",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "shareCodes": [
+        "168714467"
+      ],
+      "carLabel": "2016 RJ Anderson #37 Polaris RZR Pro 2 Truck",
+      "classLabel": "A700 · 4WD",
+      "hasBilingualCC": false
+    },
+    {
       "id": "ucEgzs414LY",
       "title": "[Forza Horizon 6] 새 유키미 서킷을 달려봤습니다 | 힐만 임프 [한/영 CC]",
       "publishedAt": "2026-12-01T00:00:00Z",
@@ -301,5 +312,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-02T11:19:16.339973Z"
+  "updatedAt": "2026-12-03T13:50:50.737690Z"
 }
