@@ -3,15 +3,7 @@
   'use strict';
   const EN = {
   "포르자 호라이즌 6 차량 추천·튜닝 공유 코드 | 레페 아카이브": "Forza Horizon 6 Car Picks & Tune Share Codes | Lepe Archive",
-  "포르자 호라이즌 6 주간 페스티벌 차량 추천 | 레페 아카이브": "Forza Horizon 6 Weekly Festival Car Picks | Lepe Archive",
-  "포르자 호라이즌 6 주간 페스티벌 차량 추천": "Forza Horizon 6 Weekly Festival Car Picks",
   "포르자 호라이즌 6 페스티벌 플레이리스트 추천 차량과 튜닝 공유 코드를 확인하세요.": "Browse Forza Horizon 6 Festival Playlist car picks and tune share codes.",
-  "주간 페스티벌 추천 모아보기 ↗": "Browse weekly Festival picks ↗",
-  "도전, 시즌 챔피언십, PR 스턴트에 쓸 추천 차량과 튜닝 공유 코드를 확인하세요.": "Find recommended cars and tune share codes for The Trial, Seasonal Championships and PR Stunts.",
-  "전체 튜닝 보기": "Browse all tunes",
-  "게시된 주차:": "Published week:",
-  "아카이브에 마지막으로 게시된 추천입니다. 게임 시즌이 바뀌면 위 주차를 확인하세요.": "These are the latest picks published in the archive. Check the week above when the in-game season changes.",
-  "게시된 페스티벌 추천이 없습니다.": "No Festival picks are published yet.",
   "이번 주의": "This week's",
   "출전 차량.": "starting grid.",
   "주간 페스티벌을 위한 튜닝을 한눈에.": "Festival-ready tunes, all in one place.",
@@ -473,7 +465,6 @@
     if (s === 'CSV 링크 또는 cars 시트 게시 상태를 확인해주세요.' || s === 'CSV 링크 또는 weekly 시트 게시 상태를 확인해주세요.') return 'Please check the published spreadsheet or try again later.';
     if (s === 'PI별 평균 기록을 계산하지 못했습니다.') return 'Could not calculate average times by PI.';
     let m;
-    if ((m = s.match(/^(\d{1,2})월 (\d+)주차 시즌 페스티벌$/))) return `Festival Playlist · ${['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(m[1])] || m[1]} · Week ${m[2]}`;
     if ((m = s.match(/^(.+) \((\d{1,2})월 (\d+)주차\)$/))) return `${m[1]} (${['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(m[2])] || m[2]} · Week ${m[3]})`;
     if ((m = s.match(/^([A-Za-z0-9# .()/-]+) '환영 팩' (\d{4})$/))) return `${m[1]} 'Welcome Pack' ${m[2]}`;
     if ((m = s.match(/^수도고 복각 (.+)$/))) return `Shutoko recreation · ${english(m[1])}`;
@@ -575,7 +566,7 @@
       if (node.tagName === 'A' && node.hasAttribute('href')) {
         const url = new URL(node.getAttribute('href'), location.href);
         const page = url.pathname.split('/').pop();
-        if (url.origin === location.origin && ['', 'index.html', 'festival.html', 'archive.html', 'gallery.html', 'rivals.html', 'guide.html', 'discord.html'].includes(page)) {
+        if (url.origin === location.origin && ['', 'index.html', 'archive.html', 'gallery.html', 'rivals.html', 'guide.html', 'discord.html'].includes(page)) {
           url.searchParams.set('lang', language);
           const href = url.pathname + url.search + url.hash;
           if (node.getAttribute('href') !== href) node.setAttribute('href', href);

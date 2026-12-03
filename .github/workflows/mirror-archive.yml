@@ -5,8 +5,6 @@ on:
   push:
     paths:
       - scripts/mirror_archive.py
-      - scripts/build_festival_page.py
-      - tests/test_build_festival_page.py
       - scripts/share_code_history.py
       - .github/workflows/mirror-archive.yml
 
@@ -45,18 +43,10 @@ jobs:
       - name: Refresh confirmed tune code history
         run: python scripts/share_code_history.py
 
-      - name: Check Festival page rendering
-        run: python -m unittest discover -s tests -p test_build_festival_page.py
-
-      - name: Refresh the public Festival recommendations page
-        # A failed weekly-sheet fetch must not block the regular archive mirror.
-        continue-on-error: true
-        run: python scripts/build_festival_page.py
-
       - name: Check for data changes
         id: changes
         run: |
-          if [ -z "$(git status --porcelain -- data/ festival.html)" ]; then
+          if [ -z "$(git status --porcelain -- data/)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -71,7 +61,7 @@ jobs:
           git add data/cars.csv
           git add data/cars.json
           git add data/archive-meta.json
-          git add data/share-code-history.json festival.html
+          git add data/share-code-history.json
 
           git commit -m "Update mirrored archive data"
           git pull --rebase origin main
