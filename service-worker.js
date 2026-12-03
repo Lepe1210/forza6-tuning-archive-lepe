@@ -6,7 +6,7 @@
 ========================= */
 
 const CACHE_PREFIX = "forza-tuning-archive-";
-const CACHE_NAME = `${CACHE_PREFIX}v52-festival-seo`;
+const CACHE_NAME = `${CACHE_PREFIX}v53-festival-refresh`;
 
 const STATIC_ASSETS = [
   "./content-en.js?v=20261115-content-en-1",
@@ -18,6 +18,7 @@ const STATIC_ASSETS = [
   "./",
   "./index.html",
   "./festival.html",
+  "./festival-refresh.js",
   "./archive.html",
   "./gallery.html",
   "./rivals.html",
