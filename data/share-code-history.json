@@ -705,6 +705,15 @@
       ]
     },
     {
+      "carId": "959rally85-s1800",
+      "manufacturer": "Porsche",
+      "carName": "#185 959 Provide Rally Raid 1985",
+      "currentCode": "111332300",
+      "codes": [
+        "111332300"
+      ]
+    },
+    {
       "carId": "962cr-s1800",
       "manufacturer": "Schuppan",
       "carName": "962CR 1993",
@@ -1317,6 +1326,15 @@
       "currentCode": "179296450",
       "codes": [
         "179296450"
+      ]
+    },
+    {
+      "carId": "coopergp21-b600",
+      "manufacturer": "Mini",
+      "carName": "John Cooper Works GP 2021",
+      "currentCode": "445589731",
+      "codes": [
+        "445589731"
       ]
     },
     {
