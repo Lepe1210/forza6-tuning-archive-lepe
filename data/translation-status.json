@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1051,
-      "sourceHash": "02a625f58f77e94bb3e8d9cbf788284b2eb36dbdb5168f28aae3f6ae7028b928",
-      "pendingCount": 67
+      "textFields": 1057,
+      "sourceHash": "458a77dd2a4c2ad4b5f24d542e9a68528c08cee49a7d7cdc76570a12aed38451",
+      "pendingCount": 73
     },
     {
       "name": "weekly",
@@ -38,6 +38,42 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "coopergp21-b600",
+      "field": "concept",
+      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
+    },
+    {
+      "dataset": "cars",
+      "id": "coopergp21-b600",
+      "field": "summary",
+      "source": "아니 너무 무색무취라 느릴 줄 알았는데 기록 보니까 장난 아니네"
+    },
+    {
+      "dataset": "cars",
+      "id": "coopergp21-b600",
+      "field": "tuneNotes",
+      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
+    },
+    {
+      "dataset": "cars",
+      "id": "959rally85-s1800",
+      "field": "concept",
+      "source": "S1 랠리가 좀 모자란 거 같아서 추가함"
+    },
+    {
+      "dataset": "cars",
+      "id": "959rally85-s1800",
+      "field": "summary",
+      "source": "리어가 너무 쉽게 털릴 구조라 리어 받쳐주는데 힘을 좀 썼음"
+    },
+    {
+      "dataset": "cars",
+      "id": "959rally85-s1800",
+      "field": "tuneNotes",
+      "source": "4리터 플랫6에 원심형 슈퍼차저 / 오프로드 타이어 최대 폭 / 5ㄷ5"
+    },
     {
       "dataset": "cars",
       "id": "620r21-S1800-2",
