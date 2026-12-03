@@ -5,7 +5,7 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1051,
-      "sourceHash": "2272e525636286f8d6aa64bef154ec238c63417232c4e511805dae79e3bce07e",
+      "sourceHash": "02a625f58f77e94bb3e8d9cbf788284b2eb36dbdb5168f28aae3f6ae7028b928",
       "pendingCount": 67
     },
     {
@@ -72,7 +72,7 @@
       "dataset": "cars",
       "id": "718gt4rs22-S1800-5",
       "field": "tuneNotes",
-      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 원심 슈퍼차저"
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 4L F6 + 원심 슈퍼차저"
     },
     {
       "dataset": "cars",
