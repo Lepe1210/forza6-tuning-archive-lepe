@@ -6,16 +6,18 @@
 ========================= */
 
 const CACHE_PREFIX = "forza-tuning-archive-";
-const CACHE_NAME = `${CACHE_PREFIX}v51-admin-retired`;
+const CACHE_NAME = `${CACHE_PREFIX}v52-festival-seo`;
 
 const STATIC_ASSETS = [
   "./content-en.js?v=20261115-content-en-1",
   "./i18n.js?v=20261116-video-history-1",
+  "./i18n.js?v=20261203-festival-seo-1",
   "./i18n.css?v=20261115-content-en-1",
   "./video-links.js?v=20261116-video-history-2",
   "./video-links.css?v=20261116-video-history-1",
   "./",
   "./index.html",
+  "./festival.html",
   "./archive.html",
   "./gallery.html",
   "./rivals.html",
