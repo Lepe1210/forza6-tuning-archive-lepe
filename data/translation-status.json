@@ -11,16 +11,16 @@
     {
       "name": "weekly",
       "state": "checked",
-      "textFields": 18,
-      "sourceHash": "fa33773524fb142b3c616e26d04dc3ad7b26fffb8287e3ed96d12bf3e8012bcb",
+      "textFields": 21,
+      "sourceHash": "506caebc69f9acd0779388792e8cec42788054c663b6b0a972ce423e900a5ec4",
       "pendingCount": 12
     },
     {
       "name": "past",
       "state": "checked",
-      "textFields": 456,
-      "sourceHash": "a870371119de8cf14c3f94bee2a2f45288ba417686d966df0306dafe3b64ee9f",
-      "pendingCount": 26
+      "textFields": 477,
+      "sourceHash": "8d18bd702819090bf19d10b94b18a274c5e2562070bc9be2980948105ee4a85f",
+      "pendingCount": 38
     },
     {
       "name": "rivals",
@@ -478,75 +478,75 @@
     },
     {
       "dataset": "weekly",
-      "id": "corvette02-a700",
+      "id": "wrx22-b600",
       "field": "summary",
-      "source": "도전 / 전체 머슬 A700"
+      "source": "도전 / 모던 랠리 B600 / 늘 먹던 맛인데 이게 그냥 좋아"
     },
     {
       "dataset": "weekly",
-      "id": "r8v10fsi13-s1800",
-      "field": "concept",
-      "source": "원래 이 시기 즈음 R8에 약간 로망? 그런 게 있었음"
-    },
-    {
-      "dataset": "weekly",
-      "id": "r8v10fsi13-s1800",
+      "id": "lanevox08-A700",
       "field": "summary",
-      "source": "시즌 페스티벌 1 / 아우디 R8 S1 800 / 있으면 이쪽이 무조건 더 좋음"
+      "source": "도전 / 모던 랠리 B600 / 이건 새로운 맛인데 신선한 자극을 원하면 이걸로"
     },
     {
       "dataset": "weekly",
-      "id": "r8v10fsi13-s1800",
+      "id": "lanevox08-A700",
       "field": "tuneNotes",
-      "source": "세미슬릭 / LMS에 들어가는 엔진 / 에어로 풀세팅 / 2ㄷ8"
+      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
     },
     {
       "dataset": "weekly",
-      "id": "r8lms09-s1800",
+      "id": "coopergp21-b600",
       "field": "concept",
-      "source": "쉽고 빠르게 그리고 편안하게"
+      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
     },
     {
       "dataset": "weekly",
-      "id": "r8lms09-s1800",
+      "id": "coopergp21-b600",
       "field": "summary",
-      "source": "시즌 페스티벌 1 / 아우디 R8 S1 800 / 상점차용"
+      "source": "시즌 페스티벌 1 / 슈퍼 핫 해치 B600 / 그냥 뒤지게 빠름"
     },
     {
       "dataset": "weekly",
-      "id": "r8lms09-s1800",
+      "id": "coopergp21-b600",
       "field": "tuneNotes",
-      "source": "세미슬릭 / 에어로 / S2에서 다운그레이드"
+      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
     },
     {
       "dataset": "weekly",
-      "id": "m308-a700",
-      "field": "summary",
-      "source": "시즌 페스티벌 2 / BMW A700"
-    },
-    {
-      "dataset": "weekly",
-      "id": "integra01-b600-2",
-      "field": "summary",
-      "source": "시즌 페스티벌 3 / 혼다&어큐라 B600"
-    },
-    {
-      "dataset": "weekly",
-      "id": "vivio94-B600",
+      "id": "718gt4rs22-S1800-5",
       "field": "concept",
-      "source": "페스티벌 스턴트용 튜닝"
+      "source": "타기는 어려운데 빠르긴 함"
     },
     {
       "dataset": "weekly",
-      "id": "vivio94-B600",
+      "id": "718gt4rs22-S1800-5",
       "field": "summary",
-      "source": "PR 스턴트 올인원 / 비비오 B600 고정차량 / 시부야 교차로는 서->동으로 진행 / 바다 고속도로는 남-> 북으로 역주행"
+      "source": "시즌 페스티벌 2 / 트랙토이 S1800 / 신흥강자"
     },
     {
       "dataset": "weekly",
-      "id": "vivio94-B600",
+      "id": "718gt4rs22-S1800-5",
       "field": "tuneNotes",
-      "source": "2리터 vvt /에어로"
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 4L F6 + 원심 슈퍼차저"
+    },
+    {
+      "dataset": "weekly",
+      "id": "sera91-b600",
+      "field": "summary",
+      "source": "이벤트맵 / 대중 국산차 PI 제한X"
+    },
+    {
+      "dataset": "weekly",
+      "id": "rxc15-S2900",
+      "field": "summary",
+      "source": "타임어택 / 익스트림 트랙토이 S2900 / C클로 타도 1분 3초 나오는데 시간제한이 1분임"
+    },
+    {
+      "dataset": "weekly",
+      "id": "f-25019-A700",
+      "field": "summary",
+      "source": "PR 스턴트 3종 올인원 / 언리미티드 오프로드 A700 / 9단 기어 넣지 마세요 8단 세팅임"
     },
     {
       "dataset": "past",
@@ -703,6 +703,78 @@
       "id": "vivio94-B600-season-202612w1",
       "field": "tuneNotes",
       "source": "2리터 vvt /에어로"
+    },
+    {
+      "dataset": "past",
+      "id": "wrx22-b600-season-202612w2",
+      "field": "summary",
+      "source": "도전 / 모던 랠리 B600 / 늘 먹던 맛인데 이게 그냥 좋아"
+    },
+    {
+      "dataset": "past",
+      "id": "lanevox08-A700-season-202612w2",
+      "field": "summary",
+      "source": "리메이크 / 신형 엔진 받은 김에 그냥 제대로 다시 깎음"
+    },
+    {
+      "dataset": "past",
+      "id": "lanevox08-A700-season-202612w2",
+      "field": "tuneNotes",
+      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
+    },
+    {
+      "dataset": "past",
+      "id": "coopergp21-b600-season-202612w2",
+      "field": "concept",
+      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
+    },
+    {
+      "dataset": "past",
+      "id": "coopergp21-b600-season-202612w2",
+      "field": "summary",
+      "source": "시즌 페스티벌 1 / 슈퍼 핫 해치 B600 / 그냥 뒤지게 빠름"
+    },
+    {
+      "dataset": "past",
+      "id": "coopergp21-b600-season-202612w2",
+      "field": "tuneNotes",
+      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
+    },
+    {
+      "dataset": "past",
+      "id": "718gt4rs22-S1800-5-season-202612w2",
+      "field": "concept",
+      "source": "타기는 어려운데 빠르긴 함"
+    },
+    {
+      "dataset": "past",
+      "id": "718gt4rs22-S1800-5-season-202612w2",
+      "field": "summary",
+      "source": "시즌 페스티벌 2 / 트랙토이 S1800 / 신흥강자"
+    },
+    {
+      "dataset": "past",
+      "id": "718gt4rs22-S1800-5-season-202612w2",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 4L F6 + 원심 슈퍼차저"
+    },
+    {
+      "dataset": "past",
+      "id": "sera91-b600-season-202612w2",
+      "field": "summary",
+      "source": "이벤트맵 / 대중 국산차 PI 제한X"
+    },
+    {
+      "dataset": "past",
+      "id": "rxc15-S2900-season-202612w2",
+      "field": "summary",
+      "source": "타임어택 / 익스트림 트랙토이 S2900 / C클로 타도 1분 3초 나오는데 시간제한이 1분임"
+    },
+    {
+      "dataset": "past",
+      "id": "f-25019-A700-season-202612w2",
+      "field": "summary",
+      "source": "PR 스턴트 3종 올인원 / 언리미티드 오프로드 A700 / 9단 기어 넣지 마세요 8단 세팅임"
     },
     {
       "dataset": "rivals",
