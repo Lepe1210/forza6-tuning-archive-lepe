@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "w2HafiH2-KY",
+      "title": "[Forza Horizon 6] 직선 300인데 코너가 더 무섭다 | 로터스 엑시지 WTAC",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "shareCodes": [
+        "372879797"
+      ],
+      "carLabel": "로터스 엑시지 WTAC",
+      "classLabel": "R998",
+      "hasBilingualCC": false
+    },
+    {
       "id": "6VG2d88TAb8",
       "title": "[Forza Horizon 6] 프로 4보다 빠른 불효자 | 프로 2 트럭",
       "publishedAt": "2026-12-02T00:00:00Z",
@@ -312,5 +323,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-03T13:50:50.737690Z"
+  "updatedAt": "2026-12-04T08:41:31.112633Z"
 }
