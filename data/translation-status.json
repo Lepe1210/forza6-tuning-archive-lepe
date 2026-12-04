@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1057,
-      "sourceHash": "458a77dd2a4c2ad4b5f24d542e9a68528c08cee49a7d7cdc76570a12aed38451",
-      "pendingCount": 73
+      "textFields": 1054,
+      "sourceHash": "1e1968b9f8693b48d2bfe97b7a5b9a379b93d5aed02825ebdba6f661e5cf5d7e",
+      "pendingCount": 75
     },
     {
       "name": "weekly",
@@ -38,6 +38,18 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "lanevox08-A700",
+      "field": "summary",
+      "source": "리메이크 / 신형 엔진 받은 김에 그냥 제대로 다시 깎음"
+    },
+    {
+      "dataset": "cars",
+      "id": "lanevox08-A700",
+      "field": "tuneNotes",
+      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
+    },
     {
       "dataset": "cars",
       "id": "coopergp21-b600",
