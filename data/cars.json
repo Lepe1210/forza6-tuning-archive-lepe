@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "lanevox08-A700",
+    "manufacturer": "Mitsubishi",
+    "carName": "Lancer Evolution X GSR 2008",
+    "className": "B 600",
+    "carType": "모던 랠리",
+    "drive": "4WD",
+    "category": "혼합",
+    "concept": "진짜 안 미끄러지려고 기를 쓰고 깎음",
+    "power": "372hp",
+    "weight": "1242kg",
+    "lateralG": "1.7G",
+    "shareCode": "146082061",
+    "summary": "리메이크 / 신형 엔진 받은 김에 그냥 제대로 다시 깎음",
+    "tuneNotes": "와이드바디 / 4G63에 원심형 슈퍼차저",
+    "updatedAt": "2026-12-04",
+    "testTrackBTime": "1:38.300",
+    "testTrackCTime": "0:59.458"
+  },
+  {
+    "eventTitle": "",
     "id": "coopergp21-b600",
     "manufacturer": "Mini",
     "carName": "John Cooper Works GP 2021",
@@ -156,8 +176,8 @@
     "summary": "힘이 넘치는 오프로드인데 의외로 또 민첩해서 놀라움",
     "tuneNotes": "기본 엔진 / 35ㄷ65 / 오프로드 타이어",
     "updatedAt": "2026-11-30",
-    "testTrackBTime": "0:55.067",
-    "testTrackCTime": ""
+    "testTrackBTime": "",
+    "testTrackCTime": "0:55.067"
   },
   {
     "eventTitle": "",
@@ -4121,26 +4141,6 @@
   },
   {
     "eventTitle": "",
-    "id": "lanevox08-A700",
-    "manufacturer": "Mitsubishi",
-    "carName": "Lancer Evolution X GSR 2008",
-    "className": "B 600",
-    "carType": "모던 랠리",
-    "drive": "4WD",
-    "category": "혼합",
-    "concept": "진짜 안 미끄러지려고 기를 쓰고 깎음",
-    "power": "305hp",
-    "weight": "1281kg",
-    "lateralG": "1.7G",
-    "shareCode": "785739992",
-    "summary": "에보8이 너무 지루해서 새로 만듬",
-    "tuneNotes": "와이드바디 / 엔진 업글 X",
-    "updatedAt": "2026-07-02",
-    "testTrackBTime": "1:41.590",
-    "testTrackCTime": "1:00.557"
-  },
-  {
-    "eventTitle": "",
     "id": "celica92-b600",
     "manufacturer": "Toyota",
     "carName": "Celica GT-Four ST185 1992",
@@ -6158,26 +6158,6 @@
     "updatedAt": "2026-05-28",
     "testTrackBTime": "1:25.817",
     "testTrackCTime": "0:57.019"
-  },
-  {
-    "eventTitle": "",
-    "id": "911gt321-S1800",
-    "manufacturer": "Porsche",
-    "carName": "2.1G",
-    "className": "S1 800",
-    "carType": "트랙 토이",
-    "drive": "RWD",
-    "category": "온로드",
-    "concept": "경량화/ 드리프트 타이어",
-    "power": "570hp",
-    "weight": "1280kg",
-    "lateralG": "2.1G",
-    "shareCode": "820807654",
-    "summary": "다른 911이랑 비슷한 느낌으로 해볼려 했는데 차가 너무 무거움",
-    "tuneNotes": "이게 왜 트랙토이임?",
-    "updatedAt": "2026-05-28",
-    "testTrackBTime": "1:24.439",
-    "testTrackCTime": ""
   },
   {
     "eventTitle": "",
