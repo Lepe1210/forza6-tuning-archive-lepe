@@ -1965,10 +1965,11 @@
       "carId": "galant92-c500",
       "manufacturer": "Mitsubishi",
       "carName": "Galant VR-4 1992",
-      "currentCode": "158779623",
+      "currentCode": "450067537",
       "codes": [
         "485729648",
-        "158779623"
+        "158779623",
+        "450067537"
       ]
     },
     {
@@ -3508,6 +3509,15 @@
       "codes": [
         "110816032",
         "167726814"
+      ]
+    },
+    {
+      "carId": "vsport71-s1800",
+      "manufacturer": "Datsun",
+      "carName": "#46 V-Sport 1600 WTAC 1971",
+      "currentCode": "963342479",
+      "codes": [
+        "963342479"
       ]
     },
     {
