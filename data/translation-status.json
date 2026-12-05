@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1054,
-      "sourceHash": "1e1968b9f8693b48d2bfe97b7a5b9a379b93d5aed02825ebdba6f661e5cf5d7e",
-      "pendingCount": 75
+      "textFields": 1057,
+      "sourceHash": "090aefa96834619b72d9cf9c6a87b5d2e14f642067d0842439817191d0746c19",
+      "pendingCount": 80
     },
     {
       "name": "weekly",
@@ -38,6 +38,30 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "vsport71-s1800",
+      "field": "concept",
+      "source": "새로 추가된 거를 S1으로 내리면 꽤 재밌을 거 같아서 만들어 봄"
+    },
+    {
+      "dataset": "cars",
+      "id": "vsport71-s1800",
+      "field": "summary",
+      "source": "확실히 WTAC 애들이 좋긴한데 서킷 원툴 느낌 너무 남"
+    },
+    {
+      "dataset": "cars",
+      "id": "vsport71-s1800",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 엄청나게 눌러놓은 다운포스 / 최고속도 고작 268"
+    },
+    {
+      "dataset": "cars",
+      "id": "galant92-c500",
+      "field": "tuneNotes",
+      "source": "사슴벌레 얼굴 / 5ㄷ5 LSD / 4G63에 원심형 슈퍼차저"
+    },
     {
       "dataset": "cars",
       "id": "lanevox08-A700",
@@ -451,6 +475,12 @@
       "id": "93519-S1800",
       "field": "summary",
       "source": "911GT3 같은데 엔진이 졸라 좋은 / 안정적 버전"
+    },
+    {
+      "dataset": "cars",
+      "id": "elise99-A700",
+      "field": "tuneNotes",
+      "source": "어째 5에서보다 6에서 체감이 더 좋음/개또라이임/드리프트 타이어/원심형 슈퍼차저"
     },
     {
       "dataset": "cars",
