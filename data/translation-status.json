@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1060,
-      "sourceHash": "91a3a66977b6623d35e246f2fa5696e986b8fdc63971e6d63aa8619ca7f7c35e",
-      "pendingCount": 83
+      "textFields": 1066,
+      "sourceHash": "85a0d4b59dc11fa7db61b0151f8867f8536d0430e1dd354c0a88bf4a8b0719ad",
+      "pendingCount": 89
     },
     {
       "name": "weekly",
@@ -40,6 +40,24 @@
   "pending": [
     {
       "dataset": "cars",
+      "id": "lc50021-a700",
+      "field": "concept",
+      "source": "의뢰받아서 제작"
+    },
+    {
+      "dataset": "cars",
+      "id": "lc50021-a700",
+      "field": "summary",
+      "source": "렉서스 애들이 다 저평가 받나 싶을 정도로 이 녀석도 RC F랑 비슷한 움직임을 보여주는데 얘가 더 빠름 / 근데 얘는 차 무게가 단점임 진짜 묵직함이 모니터 뚫고 나옴"
+    },
+    {
+      "dataset": "cars",
+      "id": "lc50021-a700",
+      "field": "tuneNotes",
+      "source": "4800cc V10에 원심형 슈퍼차저 / 드리프트 타이어 / 와이드바디킷 / 추중비 무려 0.49"
+    },
+    {
+      "dataset": "cars",
       "id": "escortrs92-b600",
       "field": "concept",
       "source": "원래 전에 만져놨던 거 이번에 다시 만져서 꺼내게 됨"
@@ -55,6 +73,24 @@
       "id": "escortrs92-b600",
       "field": "tuneNotes",
       "source": "1800cc I4 / 원심형 슈퍼차저 / 오프로드 타이어 / 3ㄷ7"
+    },
+    {
+      "dataset": "cars",
+      "id": "m9mc20-A700",
+      "field": "concept",
+      "source": "양카가 되어버린 GT카"
+    },
+    {
+      "dataset": "cars",
+      "id": "m9mc20-A700",
+      "field": "summary",
+      "source": "적당한 속도에 적당한 안정감"
+    },
+    {
+      "dataset": "cars",
+      "id": "m9mc20-A700",
+      "field": "tuneNotes",
+      "source": "4.0L V8+ 원심 슈퍼차저"
     },
     {
       "dataset": "cars",
