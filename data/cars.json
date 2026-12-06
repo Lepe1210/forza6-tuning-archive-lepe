@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "escortrs92-b600",
+    "manufacturer": "Ford",
+    "carName": "Escort RS Cosworth 1992",
+    "className": "B 600",
+    "carType": "레트로 랠리",
+    "drive": "4WD",
+    "category": "혼합",
+    "concept": "원래 전에 만져놨던 거 이번에 다시 만져서 꺼내게 됨",
+    "power": "360hp",
+    "weight": "1070kg",
+    "lateralG": "1.7G",
+    "shareCode": "146339995",
+    "summary": "뭔가 르노의 열화판 느낌이 강함 / 어딘가 좀 묵직한 느낌",
+    "tuneNotes": "1800cc I4 / 원심형 슈퍼차저 / 오프로드 타이어 / 3ㄷ7",
+    "updatedAt": "2026-12-06",
+    "testTrackBTime": "",
+    "testTrackCTime": "0:57.811"
+  },
+  {
+    "eventTitle": "",
     "id": "vsport71-s1800",
     "manufacturer": "Datsun",
     "carName": "#46 V-Sport 1600 WTAC 1971",

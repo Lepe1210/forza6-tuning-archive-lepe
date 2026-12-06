@@ -1666,6 +1666,15 @@
       ]
     },
     {
+      "carId": "escortrs92-b600",
+      "manufacturer": "Ford",
+      "carName": "Escort RS Cosworth 1992",
+      "currentCode": "146339995",
+      "codes": [
+        "146339995"
+      ]
+    },
+    {
       "carId": "espritv802-a700",
       "manufacturer": "Lotus",
       "carName": "Esprit V8 2002",
