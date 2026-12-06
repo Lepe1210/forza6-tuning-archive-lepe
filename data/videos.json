@@ -7,7 +7,7 @@
     {
       "id": "w2HafiH2-KY",
       "title": "[Forza Horizon 6] 직선 300인데 코너가 더 무섭다 | 로터스 엑시지 WTAC",
-      "publishedAt": "2026-12-03T00:00:00Z",
+      "publishedAt": "2026-12-04T02:45:09Z",
       "shareCodes": [
         "372879797"
       ],
@@ -18,7 +18,7 @@
     {
       "id": "6VG2d88TAb8",
       "title": "[Forza Horizon 6] 프로 4보다 빠른 불효자 | 프로 2 트럭",
-      "publishedAt": "2026-12-02T00:00:00Z",
+      "publishedAt": "2026-12-03T02:45:19Z",
       "shareCodes": [
         "168714467"
       ],
@@ -27,9 +27,20 @@
       "hasBilingualCC": false
     },
     {
+      "id": "sOjJsuSnv9g",
+      "title": "[Forza Horizon 6] 흙길에서 뒤가 흐르는데 재밌네 | 닷선 240Z [한/영 CC]",
+      "publishedAt": "2026-12-02T02:45:12Z",
+      "shareCodes": [
+        "130205724"
+      ],
+      "carLabel": "1972 Datsun 240Z #5 Rallye",
+      "classLabel": "B600 · 후륜구동",
+      "hasBilingualCC": true
+    },
+    {
       "id": "ucEgzs414LY",
       "title": "[Forza Horizon 6] 새 유키미 서킷을 달려봤습니다 | 힐만 임프 [한/영 CC]",
-      "publishedAt": "2026-12-01T00:00:00Z",
+      "publishedAt": "2026-12-01T09:00:19Z",
       "shareCodes": [
         "152996866"
       ],
@@ -38,20 +49,9 @@
       "hasBilingualCC": true
     },
     {
-      "id": "sOjJsuSnv9g",
-      "title": "[Forza Horizon 6] A Little Sideways on Dirt | Datsun 240Z [KO/EN CC]",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "shareCodes": [
-        "130205724"
-      ],
-      "carLabel": "1972 Datsun 240Z #5 Rallye",
-      "classLabel": "B600 · RWD",
-      "hasBilingualCC": false
-    },
-    {
       "id": "IV-iiaHD8k8",
       "title": "[Forza Horizon 6] 또 이상한 건 영국이지 | 힐만 임프",
-      "publishedAt": "2026-11-30T00:00:00Z",
+      "publishedAt": "2026-12-01T02:45:12Z",
       "shareCodes": [
         "152996866"
       ],
@@ -62,7 +62,7 @@
     {
       "id": "hAonm_fu6Fc",
       "title": "[Forza Horizon 6] 모스트 원티드 알테자로 언더그라운드 달리기 [한/영 CC]",
-      "publishedAt": "2026-11-26T00:00:00Z",
+      "publishedAt": "2026-11-27T03:00:28Z",
       "shareCodes": [
         "140766667"
       ],
@@ -72,118 +72,118 @@
     },
     {
       "id": "IjWztH3_FnE",
-      "title": "[Forza Horizon 6] Night Racing on Tokyo Bay | Porsche 935 [KR/EN CC]",
-      "publishedAt": "2026-11-25T00:00:00Z",
+      "title": "[Forza Horizon 6] 도쿄만 한가운데서 야간 레이스 | 포르쉐 935 [한/영 CC]",
+      "publishedAt": "2026-11-26T03:00:19Z",
       "shareCodes": [
         "160312811"
       ],
-      "carLabel": "2019 #70 Porsche Motorsport 935",
+      "carLabel": "#70 Porsche Motorsport 935 2019",
       "classLabel": "S1 800",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "O2URCLt9_ng",
-      "title": "[Forza Horizon 6] Cherry Blossoms and Rally Stages | Hyundai i20 N [KR/EN CC]",
-      "publishedAt": "2026-11-24T00:00:00Z",
+      "title": "[Forza Horizon 6] 벚꽃 보러 갔다가 랠리 뜀 | 현대 i20 N [한/영 CC]",
+      "publishedAt": "2026-11-25T03:00:30Z",
       "shareCodes": [
         "157741511"
       ],
-      "carLabel": "2021 Hyundai i20 N",
-      "classLabel": "A700 · AWD",
-      "hasBilingualCC": false
+      "carLabel": "Hyundai i20 N 2021",
+      "classLabel": "A700 · 4WD",
+      "hasBilingualCC": true
     },
     {
       "id": "I_qwlWqmnz4",
-      "title": "[Forza Horizon 6] Le Mans Vibes by the Wind Turbines | Ford GT40 [EN/KR CC]",
-      "publishedAt": "2026-11-21T00:00:00Z",
+      "title": "[Forza Horizon 6] 풍차 옆에서 르망 기분 내기 | 포드 GT40 [한/영 CC]",
+      "publishedAt": "2026-11-22T03:00:07Z",
       "shareCodes": [
         "177427135"
       ],
-      "carLabel": "1966 Ford #2 GT40 Mk.II",
+      "carLabel": "Ford #2 GT40 Mk.II 1966",
       "classLabel": "A700",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "X7pbX5trEUA",
-      "title": "[Forza Horizon 6] Taking On the Online Lobby [KO/EN CC]",
-      "publishedAt": "2026-11-20T00:00:00Z",
+      "title": "[Forza Horizon 6] 멀티 유저들 손목 비틀기 [한/영 CC]",
+      "publishedAt": "2026-11-21T03:00:31Z",
       "shareCodes": [
         "787342044"
       ],
-      "carLabel": "2023 Lamborghini Huracán Sterrato",
+      "carLabel": "Lamborghini Huracán Sterrato 2023",
       "classLabel": "S1 800",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "5Bva-7FxSfg",
-      "title": "[Forza Horizon 6] Getting That WRC Feeling [KO/EN CC]",
-      "publishedAt": "2026-11-19T00:00:00Z",
+      "title": "[Forza Horizon 6] WRC 감성 느껴보기 [한/영 CC]",
+      "publishedAt": "2026-11-20T03:00:20Z",
       "shareCodes": [
         "149838177"
       ],
       "carLabel": "Peugeot 207 Super 2000 2007",
       "classLabel": "A700",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "CmtJPXWjEr4",
-      "title": "[Forza Horizon 6] On Our Way to Fight the Covenant [KO/EN CC]",
-      "publishedAt": "2026-11-18T00:00:00Z",
+      "title": "[Forza Horizon 6] 코버넌트 잡으러 가는 길 [한/영 CC]",
+      "publishedAt": "2026-11-19T03:00:13Z",
       "shareCodes": [
         "646132577"
       ],
       "carLabel": "AMG Transport Dynamics M12S Warthog CST 2554",
       "classLabel": "A700",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "7RmkSNk8ObM",
-      "title": "[Forza Horizon 6] Four Rotors on a Rainy Night [EN/KO CC]",
-      "publishedAt": "2026-11-17T00:00:00Z",
+      "title": "[Forza Horizon 6] 비 오는 밤의 4로터 [한/영 CC]",
+      "publishedAt": "2026-11-18T03:00:16Z",
       "shareCodes": [
         "167090413"
       ],
       "carLabel": "Mazda RX-8 R3 2011",
       "classLabel": "A700",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "Ar9s0FFdurA",
-      "title": "[Forza Horizon 6] Group B Vibes, Part 2 [EN/KO CC]",
-      "publishedAt": "2026-11-16T00:00:00Z",
+      "title": "[Forza Horizon 6] 그룹B 감성 그대로 2 [한/영 CC]",
+      "publishedAt": "2026-11-17T03:00:15Z",
       "shareCodes": [
         "655153392"
       ],
       "carLabel": "Peugeot 205 Turbo 16 1984",
       "classLabel": "A700",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "chOK5THa5Mg",
-      "title": "[Forza Horizon 6] A Silky Smooth Grand Tour [EN/KO CC]",
-      "publishedAt": "2026-11-13T00:00:00Z",
+      "title": "[Forza Horizon 6] 크림처럼 부드러운 그랜드 투어 [한/영 CC]",
+      "publishedAt": "2026-11-14T03:00:24Z",
       "shareCodes": [
         "112867646"
       ],
       "carLabel": "Jaguar XJ220S TWR 1993",
       "classLabel": "S1 800",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "6wElp3909qM",
-      "title": "[Forza Horizon 6] Rainy Drive ASMR [EN/KO CC]",
-      "publishedAt": "2026-11-12T00:00:00Z",
+      "title": "[Forza Horizon 6] 빗길 속의 ASMR [한/영 CC]",
+      "publishedAt": "2026-11-13T03:00:26Z",
       "shareCodes": [
         "168053900"
       ],
       "carLabel": "Porsche 911 GT3 RS 2023",
       "classLabel": "S1 800",
-      "hasBilingualCC": false
+      "hasBilingualCC": true
     },
     {
       "id": "JvjyN93JZ8U",
       "title": "[Forza Horizon 6] 하이랜더들의 하이랜드 질주",
-      "publishedAt": "2026-11-11T00:00:00Z",
+      "publishedAt": "2026-11-12T03:00:19Z",
       "shareCodes": [
         "156470517"
       ],
@@ -194,7 +194,7 @@
     {
       "id": "fB3On0XROys",
       "title": "[Forza Horizon 6] 거대한 오리와 함께하는 시골길",
-      "publishedAt": "2026-11-09T00:00:00Z",
+      "publishedAt": "2026-11-10T03:00:10Z",
       "shareCodes": [
         "928609740"
       ],
@@ -205,7 +205,7 @@
     {
       "id": "xhymqyL02MQ",
       "title": "[Forza Horizon 6] 설산 속의 질주",
-      "publishedAt": "2026-11-08T00:00:00Z",
+      "publishedAt": "2026-11-09T03:00:35Z",
       "shareCodes": [
         "947394314"
       ],
@@ -216,7 +216,7 @@
     {
       "id": "PUnGXSxZ26A",
       "title": "[Forza Horizon 6] 그룹B 감성 그대로",
-      "publishedAt": "2026-11-07T00:00:00Z",
+      "publishedAt": "2026-11-08T03:00:30Z",
       "shareCodes": [
         "420430618"
       ],
@@ -323,5 +323,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-04T08:41:31.112633Z"
+  "updatedAt": "2026-12-06T01:14:59.288687Z"
 }
