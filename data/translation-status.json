@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1057,
-      "sourceHash": "090aefa96834619b72d9cf9c6a87b5d2e14f642067d0842439817191d0746c19",
-      "pendingCount": 80
+      "textFields": 1060,
+      "sourceHash": "91a3a66977b6623d35e246f2fa5696e986b8fdc63971e6d63aa8619ca7f7c35e",
+      "pendingCount": 83
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "escortrs92-b600",
+      "field": "concept",
+      "source": "원래 전에 만져놨던 거 이번에 다시 만져서 꺼내게 됨"
+    },
+    {
+      "dataset": "cars",
+      "id": "escortrs92-b600",
+      "field": "summary",
+      "source": "뭔가 르노의 열화판 느낌이 강함 / 어딘가 좀 묵직한 느낌"
+    },
+    {
+      "dataset": "cars",
+      "id": "escortrs92-b600",
+      "field": "tuneNotes",
+      "source": "1800cc I4 / 원심형 슈퍼차저 / 오프로드 타이어 / 3ㄷ7"
+    },
     {
       "dataset": "cars",
       "id": "vsport71-s1800",
