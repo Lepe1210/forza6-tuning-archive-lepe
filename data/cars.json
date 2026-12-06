@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "lc50021-a700",
+    "manufacturer": "Lexus",
+    "carName": "LC 500 2021",
+    "className": "A 700",
+    "carType": "GT 자동차",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "의뢰받아서 제작",
+    "power": "784hp",
+    "weight": "1609kg",
+    "lateralG": "1.9G",
+    "shareCode": "938817509",
+    "summary": "렉서스 애들이 다 저평가 받나 싶을 정도로 이 녀석도 RC F랑 비슷한 움직임을 보여주는데 얘가 더 빠름 / 근데 얘는 차 무게가 단점임 진짜 묵직함이 모니터 뚫고 나옴",
+    "tuneNotes": "4800cc V10에 원심형 슈퍼차저 / 드리프트 타이어 / 와이드바디킷 / 추중비 무려 0.49",
+    "updatedAt": "2026-12-06",
+    "testTrackBTime": "1:27.419",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "escortrs92-b600",
     "manufacturer": "Ford",
     "carName": "Escort RS Cosworth 1992",
@@ -18,6 +38,26 @@
     "updatedAt": "2026-12-06",
     "testTrackBTime": "",
     "testTrackCTime": "0:57.811"
+  },
+  {
+    "eventTitle": "",
+    "id": "m9mc20-A700",
+    "manufacturer": "BMW",
+    "carName": "M8 Competition Coupé 2020",
+    "className": "A 700",
+    "carType": "GT 자동차",
+    "drive": "4WD",
+    "category": "온로드",
+    "concept": "양카가 되어버린 GT카",
+    "power": "626hp",
+    "weight": "1543kg",
+    "lateralG": "1.8G",
+    "shareCode": "630707156",
+    "summary": "적당한 속도에 적당한 안정감",
+    "tuneNotes": "4.0L V8+ 원심 슈퍼차저",
+    "updatedAt": "2026-12-06",
+    "testTrackBTime": "1:28.709",
+    "testTrackCTime": ""
   },
   {
     "eventTitle": "",

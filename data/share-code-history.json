@@ -2377,6 +2377,15 @@
       ]
     },
     {
+      "carId": "lc50021-a700",
+      "manufacturer": "Lexus",
+      "carName": "LC 500 2021",
+      "currentCode": "938817509",
+      "codes": [
+        "938817509"
+      ]
+    },
+    {
       "carId": "legacy90-B600",
       "manufacturer": "Subaru",
       "carName": "Legacy RS 1990",
@@ -2537,6 +2546,15 @@
       "currentCode": "146411426",
       "codes": [
         "146411426"
+      ]
+    },
+    {
+      "carId": "m9mc20-A700",
+      "manufacturer": "BMW",
+      "carName": "M8 Competition Coupé 2020",
+      "currentCode": "630707156",
+      "codes": [
+        "630707156"
       ]
     },
     {
