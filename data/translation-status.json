@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1066,
-      "sourceHash": "85a0d4b59dc11fa7db61b0151f8867f8536d0430e1dd354c0a88bf4a8b0719ad",
-      "pendingCount": 89
+      "textFields": 1069,
+      "sourceHash": "e3af48f5bfb751d1bc00314d6bbed9a932eae80c717b97490f2228fc6fb76e6c",
+      "pendingCount": 92
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "agera11-s2800",
+      "field": "concept",
+      "source": "시청자 요청으로 인해 튜닝한 차량인데 생각보다 되게 좋았음"
+    },
+    {
+      "dataset": "cars",
+      "id": "agera11-s2800",
+      "field": "summary",
+      "source": "네가 미끄러지는 것을 윤허하지 아니하였다 / 차가 그립을 뭔가 억지로 버티는 느낌이 있는데 진짜 미끄러지는 느낌이 아니라서 더 신기함"
+    },
+    {
+      "dataset": "cars",
+      "id": "agera11-s2800",
+      "field": "tuneNotes",
+      "source": "아주 좋은 슬릭 타이어 / CCGT의 V8에 원심형 슈퍼차저"
+    },
     {
       "dataset": "cars",
       "id": "lc50021-a700",
