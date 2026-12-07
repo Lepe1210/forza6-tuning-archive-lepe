@@ -850,6 +850,15 @@
       ]
     },
     {
+      "carId": "agera11-s2800",
+      "manufacturer": "Koenigsegg",
+      "carName": "Agera 2011",
+      "currentCode": "240957225",
+      "codes": [
+        "240957225"
+      ]
+    },
+    {
       "carId": "amghammercoupe87-B600",
       "manufacturer": "Mercedes-Benz",
       "carName": "AMG Hammer Coupe 1987",

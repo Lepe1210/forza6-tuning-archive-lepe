@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "agera11-s2800",
+    "manufacturer": "Koenigsegg",
+    "carName": "Agera 2011",
+    "className": "S2 900",
+    "carType": "하이퍼카",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "시청자 요청으로 인해 튜닝한 차량인데 생각보다 되게 좋았음",
+    "power": "911hp",
+    "weight": "1286kg",
+    "lateralG": "2.4G",
+    "shareCode": "240957225",
+    "summary": "네가 미끄러지는 것을 윤허하지 아니하였다 / 차가 그립을 뭔가 억지로 버티는 느낌이 있는데 진짜 미끄러지는 느낌이 아니라서 더 신기함",
+    "tuneNotes": "아주 좋은 슬릭 타이어 / CCGT의 V8에 원심형 슈퍼차저",
+    "updatedAt": "2026-12-07",
+    "testTrackBTime": "1:12.118",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "lc50021-a700",
     "manufacturer": "Lexus",
     "carName": "LC 500 2021",
