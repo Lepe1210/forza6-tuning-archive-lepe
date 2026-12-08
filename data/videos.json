@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "FsTU9HCGu88",
+      "title": "[Forza Horizon 6] Pikes Peak Vibes in the Lotus Elise GT1 [KR/EN CC]",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "shareCodes": [
+        "170937784"
+      ],
+      "carLabel": "1997 Lotus Elise GT1",
+      "classLabel": "S1 800 · RWD",
+      "hasBilingualCC": false
+    },
+    {
       "id": "qn7QYGNe_f8",
       "title": "[Forza Horizon 6] A 1.8L Swap Put This Renault 5 Turbo in the Top 100 [KO/EN CC]",
       "publishedAt": "2026-12-05T00:00:00Z",
@@ -334,5 +345,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-06T09:28:00.395230Z"
+  "updatedAt": "2026-12-08T08:34:53.598414Z"
 }
