@@ -1546,6 +1546,15 @@
       ]
     },
     {
+      "carId": "deluxe32-a700",
+      "manufacturer": "Ford",
+      "carName": "De Luxe Five Window Coupe 1932",
+      "currentCode": "107215422",
+      "codes": [
+        "107215422"
+      ]
+    },
+    {
       "carId": "deluxe32-d400",
       "manufacturer": "Ford",
       "carName": "De Luxe Five Window Coupe 1932",
@@ -2306,9 +2315,10 @@
       "carId": "integrawtac01-S2900",
       "manufacturer": "Honda",
       "carName": "#33 Integra WTAC 2001",
-      "currentCode": "202910540",
+      "currentCode": "980042477",
       "codes": [
-        "202910540"
+        "202910540",
+        "980042477"
       ]
     },
     {
