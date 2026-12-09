@@ -4,16 +4,16 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1069,
-      "sourceHash": "e3af48f5bfb751d1bc00314d6bbed9a932eae80c717b97490f2228fc6fb76e6c",
-      "pendingCount": 92
+      "textFields": 1072,
+      "sourceHash": "cc09cd5e321be8b0ced370534799718cdb89c3dd5c3a2d4e62c6299224f122d4",
+      "pendingCount": 96
     },
     {
       "name": "weekly",
       "state": "checked",
-      "textFields": 21,
-      "sourceHash": "506caebc69f9acd0779388792e8cec42788054c663b6b0a972ce423e900a5ec4",
-      "pendingCount": 12
+      "textFields": 15,
+      "sourceHash": "7a2f51af5374c7fbb8384aff9c36c3e8c14b6b969f7edd80615c4b9bfc83bafd",
+      "pendingCount": 7
     },
     {
       "name": "past",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "deluxe32-a700",
+      "field": "concept",
+      "source": "뭔가 그냥 핫로드 감성 하나 만들어보고 싶어서 만듬"
+    },
+    {
+      "dataset": "cars",
+      "id": "deluxe32-a700",
+      "field": "summary",
+      "source": "약간 언더스티어 느낌 있는데 차가 진짜 빠름"
+    },
+    {
+      "dataset": "cars",
+      "id": "deluxe32-a700",
+      "field": "tuneNotes",
+      "source": "핫로드 개조 / 4륜 스왑  / 오프로드 타이어"
+    },
     {
       "dataset": "cars",
       "id": "agera11-s2800",
@@ -568,6 +586,12 @@
     },
     {
       "dataset": "cars",
+      "id": "integrawtac01-S2900",
+      "field": "tuneNotes",
+      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅"
+    },
+    {
+      "dataset": "cars",
       "id": "911gt312-S1800",
       "field": "summary",
       "source": "리메이크 / 제가 튜닝한 것 중에서 자기 성격 제일 확실한 놈입니다 엄중하게 경고합니다 함부로 이 차에 발을 들이지 마시고 엑셀을 밟을 수록 안 미끄러지는 걸 이해하시는 분만 탑승해주시기 바랍니다"
@@ -592,75 +616,45 @@
     },
     {
       "dataset": "weekly",
+      "id": "gt323-s1800-1",
+      "field": "concept",
+      "source": "TA 느낌 싹 가져온 ㄹㅇ 포르쉐"
+    },
+    {
+      "dataset": "weekly",
+      "id": "gt323-s1800-1",
+      "field": "summary",
+      "source": "포르쉐 S1 800  / 디지게 빠른 포르쉐"
+    },
+    {
+      "dataset": "weekly",
+      "id": "gt323-s1800-1",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 에어로 조정 / 경량화 / 배기튜닝 / 원심형 슈퍼차저"
+    },
+    {
+      "dataset": "weekly",
+      "id": "s200004-A700",
+      "field": "summary",
+      "source": "모던 스포츠카 A 700 / 개 빠른 S2000"
+    },
+    {
+      "dataset": "weekly",
+      "id": "quattroS186-S1800-4",
+      "field": "summary",
+      "source": "랠리 몬스터 S1 800 / 날아다니는 그룹B의 망령"
+    },
+    {
+      "dataset": "weekly",
+      "id": "brz13-b600",
+      "field": "summary",
+      "source": "드리프트 / 원래 온로드 튠이라서 사이드를 많이 땡겨야 미끄러짐"
+    },
+    {
+      "dataset": "weekly",
       "id": "wrx22-b600",
       "field": "summary",
-      "source": "도전 / 모던 랠리 B600 / 늘 먹던 맛인데 이게 그냥 좋아"
-    },
-    {
-      "dataset": "weekly",
-      "id": "lanevox08-A700",
-      "field": "summary",
-      "source": "도전 / 모던 랠리 B600 / 이건 새로운 맛인데 신선한 자극을 원하면 이걸로"
-    },
-    {
-      "dataset": "weekly",
-      "id": "lanevox08-A700",
-      "field": "tuneNotes",
-      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
-    },
-    {
-      "dataset": "weekly",
-      "id": "coopergp21-b600",
-      "field": "concept",
-      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
-    },
-    {
-      "dataset": "weekly",
-      "id": "coopergp21-b600",
-      "field": "summary",
-      "source": "시즌 페스티벌 1 / 슈퍼 핫 해치 B600 / 그냥 뒤지게 빠름"
-    },
-    {
-      "dataset": "weekly",
-      "id": "coopergp21-b600",
-      "field": "tuneNotes",
-      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
-    },
-    {
-      "dataset": "weekly",
-      "id": "718gt4rs22-S1800-5",
-      "field": "concept",
-      "source": "타기는 어려운데 빠르긴 함"
-    },
-    {
-      "dataset": "weekly",
-      "id": "718gt4rs22-S1800-5",
-      "field": "summary",
-      "source": "시즌 페스티벌 2 / 트랙토이 S1800 / 신흥강자"
-    },
-    {
-      "dataset": "weekly",
-      "id": "718gt4rs22-S1800-5",
-      "field": "tuneNotes",
-      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 4L F6 + 원심 슈퍼차저"
-    },
-    {
-      "dataset": "weekly",
-      "id": "sera91-b600",
-      "field": "summary",
-      "source": "이벤트맵 / 대중 국산차 PI 제한X"
-    },
-    {
-      "dataset": "weekly",
-      "id": "rxc15-S2900",
-      "field": "summary",
-      "source": "타임어택 / 익스트림 트랙토이 S2900 / C클로 타도 1분 3초 나오는데 시간제한이 1분임"
-    },
-    {
-      "dataset": "weekly",
-      "id": "f-25019-A700",
-      "field": "summary",
-      "source": "PR 스턴트 3종 올인원 / 언리미티드 오프로드 A700 / 9단 기어 넣지 마세요 8단 세팅임"
+      "source": "트레일 블레이저 / 무지성 풀악셀"
     },
     {
       "dataset": "past",
