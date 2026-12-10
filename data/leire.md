@@ -3,62 +3,45 @@
 ## 현재 시즌 메타
 
 - 상태: confirmed
-- 기준 주차: 2026-12-03
-- 갱신: 2026-12-03 KST
-- 용도: `/추천` 운영용 사용자 확정 데이터. Horizon Holidays - Summer (2026-12-03 ~ 2026-12-10) 주간 도전 / 레이스 1 / 레이스 2 추천. 1픽은 기본 게임 Autoshow 최강, 2픽은 획득 제한 없는 전체 최고 성능이며 둘이 같으면 한 대만 게시한다. 시즌 시작 시각은 12월 3일 23:30 KST.
+- 기준 주차: 2026-12-10
+- 갱신: 2026-12-10 KST
+- 용도: `/추천` 운영용 사용자 확정 데이터. Horizon Holidays - Autumn (2026-12-10 ~ 2026-12-17) 도전 / 레이스 1 / 레이스 2 / 레이스 3 추천. 1픽은 기본 게임 Autoshow 추천, 2픽은 획득 제한 없는 전체 성능 추천이며 동일하면 한 대만 게시한다. 시즌 시작 시각은 12월 10일 23:30 KST.
 
 ## 현재 시즌 추천
 
-### 도전 — Sleighing It!
+### 도전 — Utility Skills
 
-- 제한: Modern Rally (모던 랠리) / B 600
-- 종목: Dirt
+- 제한: Sports Utility Heroes (스포츠 유틸리티 영웅) / A 700
+- 종목: Road
 - 코스:
-  - Taiyaki Scramble | Dirt | Bias 5 | 접지력과 탈출 가속 중요
-  - Cherry Field Trail | Dirt | Bias 4 | 초반 급코너, 후반 긴 직선 및 시케인
-  - Horizon Stadium Scramble | Dirt | Bias 3 | 차량 제어와 브레이킹 포인트 중요
+  - Shikisai Sprint | Road | Bias 3 | 초반 직선, 중후반 테크니컬
+  - Tateyama Kurobe Sprint | Road | Bias 3 | 급코너, 오르막과 도로 가장자리 눈
+  - Venus Sprint | Road | Bias 4 | 고속 코너에서 버티는 능력 중요
 
 #### 1픽
 
-- Tune ID: wrx22-b600
-- 차량: Subaru WRX 2022
-- className: B 600
-- shareCode: 248645585
-- 이유: 상점 최강 = 이번 코스 조합의 전체 추천. 349hp / 1219kg / 1.7G / 4WD, Track C 0:59.514. 자연흡기 엔진과 원심형 슈퍼차저, 개선된 LSD 세팅의 혼합 노면 튜닝. Bias 5→4→3의 첫 두 고속 더트 코스에서 가속력과 접지력의 균형을 고려해 선정했다. Autoshow 및 Wheelspin 획득 가능. 이번 주 코스 실전 비교 주행은 미확인. 동일 추천이므로 2픽은 중복 게시하지 않는다.
-
-### 레이스 1 — It's Super Hatchy!
-
-- 제한: Super Hot Hatch (슈퍼 핫 해치) / B 600
-- 종목: Street
-- 코스:
-  - Festival Chase | Street | Bias 2 | 까다로운 헤어핀 2개
-  - Shimanoyama Charge | Street | Bias 5 | 고속 성능 중요
-  - River Descent | Street | Bias 5 | 복잡한 중반과 매우 긴 후반 직선
-
-#### 1픽
-
-- Tune ID: rs311-b600
-- 차량: Audi RS 3 Sportback 2011
-- className: B 600
-- shareCode: 181556807
-- 이유: 상점 최강. 442hp / 1477kg / 1.6G / 4WD, Track B 1:38.112. 4.2L V8 자연흡기 스왑과 후륜 쪽 토크 배분으로 다루기 쉬운 세팅. 두 고속 스트리트 코스에서 높은 절대 출력이 유리할 것으로 판단했다. Autoshow 및 Wheelspin 획득 가능. 상점 가격과 이번 주 실전 비교 주행은 미확인.
+- Tune ID: rangerover15-a700
+- 차량: Land Rover Range Rover Sport SVR 2015
+- className: A 700
+- shareCode: 144948766
+- 이유: 상점 최강 추천. 696hp / 1777kg / 1.7G / 4WD, Track B 1:30.204, Track C 0:55.102. 리메이크된 오프로드 세팅이지만 사용자 온로드 비교 주행에서 가장 빨랐으며 첫 두 균형형 코스에 유리할 것으로 판단했다. Autoshow 획득 가능. 시즌 레이스 자체의 클리어는 미확인.
 
 #### 2픽
 
-- Tune ID: coopergp21-b600
-- 차량: Mini John Cooper Works GP 2021
-- className: B 600
-- shareCode: 445589731
-- 이유: 전체 최고 성능 추천. 325hp / 1100kg / 1.8G / FWD, Track B 1:33.374. 신규 1.8L I4 엔진과 원심형 슈퍼차저, 드리프트 타이어를 적용한 경량 고성능 세팅으로, 후륜 안정성을 챙긴 약한 언더스티어 성향이다. RS3보다 Track B에서 4.738초 빠르며 코너링과 출력의 균형을 고려해 선정했다. 시즌 보상 차량으로 상점 1픽 대상은 아니다. 이번 주 실전 비교 주행은 미확인.
+- Tune ID: durango21-a700
+- 차량: Dodge Durango SRT Hellcat 2021
+- className: A 700
+- shareCode: 166165618
+- 이유: 사용자 승인 전체 성능 대안. 850hp / 1960kg / 1.7G / 4WD, Track B 1:30.702, Track C 0:55.067. 순정 엔진과 오프로드 타이어, 35:65 구동 배분. 레인지로버보다 Track B는 0.498초 느리지만 추중비 0.434와 높은 절대 출력으로 오르막 및 가속 구간 경쟁력이 기대된다. 사용자가 두 차량 모두 추천하도록 확정했다. Collection Journal / Seasonal 획득 차량. 시즌 코스 전체에서의 우위는 미검증.
 
-### 레이스 2 — Playing Fir Real
+### 레이스 1 — Claus a Scene
 
-- 제한: Track Toys (트랙 토이) / S1 800
-- 종목: Road
+- 제한: Porsche / S1 800
+- 종목: Street
 - 코스:
-  - Yukimi Circuit | Road | Bias 1 | 코너 8개 중 헤어핀 5개
-  - Shimanoyama Sprint | Road | Bias 4 | 중반 90도 코너 이후 급경사 오르막
-  - Narai-Juku Circuit | Road | Bias 2 | 좁은 구간과 코너 커팅 제한
+  - Nachi Run | Street | Bias 3 | 초반 좁은 산간도로, 이후 직선
+  - Hokubu Ascent | Street | Bias 4 | 긴 오르막 직선과 마지막 헤어핀
+  - Okishinaimura Run | Street | Bias 1 | 초반 연속 헤어핀
 
 #### 1픽
 
@@ -66,12 +49,46 @@
 - 차량: Porsche 718 Cayman GT4 RS 2022
 - className: S1 800
 - shareCode: 138410673
-- 이유: 상점 최강. 765hp / 1217kg / 2.1G / RWD, Track B 1:17.410. 4.0L F6에 원심형 슈퍼차저, 경량화, 드리프트 타이어 및 포르자 에어로를 적용한 최신 튜닝. 저속 코너와 오르막 가속을 함께 고려한 선정이며 조작 난이도가 있는 편이다. Autoshow 획득 가능. 이번 주 실전 비교 주행은 미확인.
+- 이유: 상점 최강 및 전체 성능 추천. 765hp / 1217kg / 2.1G / RWD, Track B 1:17.410. 4.0L F6와 원심형 슈퍼차저, 드리프트 타이어 및 에어로 적용. 첫 두 코스의 직선·오르막에서 추중비 0.629를 활용하는 선택. 조작 난이도는 있는 편이다. Autoshow 획득 가능. 시즌 코스 실전 비교 미확인. 동일 추천이므로 2픽은 생략.
+
+### 레이스 2 — Sports Day
+
+- 제한: Modern Sports Cars (모던 스포츠카) / A 700
+- 종목: Road
+- 코스:
+  - Coastline Sprint | Road | Bias 4 | 마지막 긴 직선
+  - Yukimi Circuit | Road | Bias 1 | 8개 코너 중 헤어핀 5개
+  - Festival Sprint | Road | Bias 3 | 중간 급제동 구간
+
+#### 1픽
+
+- Tune ID: s200004-A700
+- 차량: Honda S2000 2003
+- className: A 700
+- shareCode: 947394314
+- 이유: 상점 최강 및 전체 성능 추천. 444hp / 1102kg / 1.9G / RWD, Track B 1:27.770. 원심형 슈퍼차저, 세미슬릭, 로켓버니 바디킷으로 출력과 코너링의 균형을 확보. 첫 직선형 코스와 극저속 유키미, 균형형 Festival Sprint를 모두 고려한 선정. Autoshow 및 Wheelspin 획득 가능. 시즌 실전 비교 미확인. 동일 추천이므로 2픽은 생략.
+
+### 레이스 3 — Monster Mash
+
+- 제한: Rally Monsters (랠리 몬스터) / S1 800
+- 종목: Dirt
+- 코스:
+  - Airfield Trail | Dirt | Bias 5 | 후반 긴 타막 직선
+  - Bamboo Forest Scramble | Dirt | Bias 2 | 타막 약 80%, 더트 약 20%
+  - Ine Scramble | Dirt | Bias 2 | 추월 라인 확보 어려움
+
+#### 1픽
+
+- Tune ID: quattroS186-S1800-4
+- 차량: Audi #2 Audi Sport quattro S1 1986
+- className: S1 800
+- shareCode: 475219919
+- 이유: 상점 최강 추천. 760hp / 1131kg / 2.0G / 4WD, Track B 1:22.434, Track C 0:51.835. 추중비 0.672와 경량 차체, 오프로드 타이어 및 후륜 중심 구동 배분을 활용한다. 사이드브레이크 활용과 조작 난이도에 주의. Autoshow 획득 가능. 시즌 실전 비교 미확인.
 
 #### 2픽
 
-- Tune ID: g40jun19-s1800
-- 차량: Ginetta G40 Junior 2019
+- Tune ID: huracan23-s1800
+- 차량: Lamborghini Huracan Sterrato 2023
 - className: S1 800
-- shareCode: 727375015
-- 이유: 전체 최고 성능 추천. 643hp / 897kg / 2.0G / RWD, Track B 1:17.193. 5.2L V10 LMS 엔진과 드리프트 타이어를 적용한 초경량 파워형 세팅. 추중비 0.717과 가벼운 차체를 바탕으로 저속 방향전환 및 오르막 가속에 기대를 두고 선정했다. 기존 튜닝 메모에는 가속 반응에 대한 주의가 있다. 시즌 보상 차량으로 상점 1픽 대상은 아니다. 이번 주 실전 비교 주행은 미확인.
+- shareCode: 787342044
+- 이유: 전체 최고 성능 추천. 780hp / 1275kg / 2.0G / 4WD, Track B 1:20.723, Track C 0:51.836. Racing V12와 8단 기어, 오프로드 타이어를 적용한 혼합 세팅. 콰트로와 Track C 기록은 사실상 동일하고 Track B에서 1.711초 빠르므로 Airfield와 Bamboo Forest의 타막 비중을 고려해 선정했다. Collection Journal / Seasonal 획득 차량. 차량 연식은 아카이브 표기 유지. 시즌 실전 비교 미확인.
