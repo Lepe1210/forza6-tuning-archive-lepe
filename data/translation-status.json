@@ -5,7 +5,7 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1072,
-      "sourceHash": "cc09cd5e321be8b0ced370534799718cdb89c3dd5c3a2d4e62c6299224f122d4",
+      "sourceHash": "419aee3cba73381f5852cb847d706cd1c63bcb3a3dba5830d25d72bdf0286564",
       "pendingCount": 96
     },
     {
@@ -55,6 +55,12 @@
       "id": "deluxe32-a700",
       "field": "tuneNotes",
       "source": "핫로드 개조 / 4륜 스왑  / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "integrawtac01-S2900",
+      "field": "tuneNotes",
+      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅"
     },
     {
       "dataset": "cars",
@@ -583,12 +589,6 @@
       "id": "gt323-s1800-3",
       "field": "summary",
       "source": "911 순한맛 튜닝 / 골리앗 25:26.913"
-    },
-    {
-      "dataset": "cars",
-      "id": "integrawtac01-S2900",
-      "field": "tuneNotes",
-      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅"
     },
     {
       "dataset": "cars",
