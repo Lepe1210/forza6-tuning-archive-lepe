@@ -11,16 +11,16 @@
     {
       "name": "weekly",
       "state": "checked",
-      "textFields": 15,
-      "sourceHash": "7a2f51af5374c7fbb8384aff9c36c3e8c14b6b969f7edd80615c4b9bfc83bafd",
-      "pendingCount": 7
+      "textFields": 18,
+      "sourceHash": "f0bada1d9d723813bad7ef7518fbebecfb72fc6bdf32360664032f2c4dddacca",
+      "pendingCount": 8
     },
     {
       "name": "past",
       "state": "checked",
-      "textFields": 477,
-      "sourceHash": "8d18bd702819090bf19d10b94b18a274c5e2562070bc9be2980948105ee4a85f",
-      "pendingCount": 38
+      "textFields": 495,
+      "sourceHash": "44120570c0ba5509bc4ad2b89b5dd1aa6a98e62b5d80179496f7001a11376318",
+      "pendingCount": 46
     },
     {
       "name": "rivals",
@@ -616,6 +616,12 @@
     },
     {
       "dataset": "weekly",
+      "id": "rangerover15-a700",
+      "field": "summary",
+      "source": "도전 / A700 스포츠 유틸리티 영웅 / 그냥 오프로드를 온로드에 던진 게 제일 빠름"
+    },
+    {
+      "dataset": "weekly",
       "id": "gt323-s1800-1",
       "field": "concept",
       "source": "TA 느낌 싹 가져온 ㄹㅇ 포르쉐"
@@ -636,7 +642,7 @@
       "dataset": "weekly",
       "id": "s200004-A700",
       "field": "summary",
-      "source": "모던 스포츠카 A 700 / 개 빠른 S2000"
+      "source": "모던 스포츠카 A700 / 이거 브레이크 밟으면 차 날라갈 수 있음 브레이크 조심해야함"
     },
     {
       "dataset": "weekly",
@@ -648,13 +654,13 @@
       "dataset": "weekly",
       "id": "brz13-b600",
       "field": "summary",
-      "source": "드리프트 / 원래 온로드 튠이라서 사이드를 많이 땡겨야 미끄러짐"
+      "source": "PR 스턴트 드리프트 2종 / 스바루 및 모든 스포츠카 B600 / 3단 진입한 다음 사이드 땡기면서 2단으로 내리고 미끄러뜨리면 됨"
     },
     {
       "dataset": "weekly",
       "id": "wrx22-b600",
       "field": "summary",
-      "source": "트레일 블레이저 / 무지성 풀악셀"
+      "source": "PR 스턴트 트레일블레이저 / 스바루 B600 / 그냥 밟으면 됨"
     },
     {
       "dataset": "past",
@@ -883,6 +889,54 @@
       "id": "f-25019-A700-season-202612w2",
       "field": "summary",
       "source": "PR 스턴트 3종 올인원 / 언리미티드 오프로드 A700 / 9단 기어 넣지 마세요 8단 세팅임"
+    },
+    {
+      "dataset": "past",
+      "id": "rangerover15-a700-season-202612w3",
+      "field": "summary",
+      "source": "도전 / A700 스포츠 유틸리티 영웅 / 그냥 오프로드를 온로드에 던진 게 제일 빠름"
+    },
+    {
+      "dataset": "past",
+      "id": "gt323-s1800-1-season-202612w3",
+      "field": "concept",
+      "source": "TA 느낌 싹 가져온 ㄹㅇ 포르쉐"
+    },
+    {
+      "dataset": "past",
+      "id": "gt323-s1800-1-season-202612w3",
+      "field": "summary",
+      "source": "포르쉐 S1 800  / 디지게 빠른 포르쉐"
+    },
+    {
+      "dataset": "past",
+      "id": "gt323-s1800-1-season-202612w3",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 에어로 조정 / 경량화 / 배기튜닝 / 원심형 슈퍼차저"
+    },
+    {
+      "dataset": "past",
+      "id": "s200004-A700-season-202612w3",
+      "field": "summary",
+      "source": "모던 스포츠카 A700 / 이거 브레이크 밟으면 차 날라갈 수 있음 브레이크 조심해야함"
+    },
+    {
+      "dataset": "past",
+      "id": "quattroS186-S1800-4-season-202612w3",
+      "field": "summary",
+      "source": "랠리 몬스터 S1 800 / 날아다니는 그룹B의 망령"
+    },
+    {
+      "dataset": "past",
+      "id": "brz13-b600-season-202612w3",
+      "field": "summary",
+      "source": "PR 스턴트 드리프트 2종 / 스바루 및 모든 스포츠카 B600 / 3단 진입한 다음 사이드 땡기면서 2단으로 내리고 미끄러뜨리면 됨"
+    },
+    {
+      "dataset": "past",
+      "id": "wrx22-b600-season-202612w3",
+      "field": "summary",
+      "source": "PR 스턴트 트레일블레이저 / 스바루 B600 / 그냥 밟으면 됨"
     },
     {
       "dataset": "rivals",
