@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "IS10rnPT9-4",
+      "title": "[Forza Horizon 6] You Picked the 620R. I Borrowed the Engine from an F1. [KR/EN CC]",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "shareCodes": [
+        "118018612"
+      ],
+      "carLabel": "2021 McLaren 620R",
+      "classLabel": "S1 800 · RWD",
+      "hasBilingualCC": false
+    },
+    {
       "id": "FL-uQaqVGDk",
       "title": "[Forza Horizon 6] They Recommended a B-Class 4×4, So I Brought a Tiny Pickup [KR/EN CC]",
       "publishedAt": "2026-12-09T00:00:00Z",
@@ -367,5 +378,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-10T10:48:53.944322Z"
+  "updatedAt": "2026-12-11T04:45:21.550636Z"
 }
