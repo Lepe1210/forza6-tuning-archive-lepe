@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1075,
-      "sourceHash": "bc8b245e23caacc5511209fe5d774d481065ff0ffca7b8c7c2af1a931d8b5324",
-      "pendingCount": 99
+      "textFields": 1078,
+      "sourceHash": "7d560babb6bac3403f7ca3e82840ea7951e06939ec34710561771621a24a3234",
+      "pendingCount": 102
     },
     {
       "name": "weekly",
@@ -55,6 +55,24 @@
       "id": "Gtprot25-S1800-5",
       "field": "tuneNotes",
       "source": "4800cc V10 / 슬릭 타이어 / 에어로 조정 / 살짝의 언더스티어 느낌"
+    },
+    {
+      "dataset": "cars",
+      "id": "f8tributo19-S1800",
+      "field": "concept",
+      "source": "이제서야 휠스핀에서 떠서 만듬 / 에어로 없는 순정(purist) 튜닝은 140 546 677"
+    },
+    {
+      "dataset": "cars",
+      "id": "f8tributo19-S1800",
+      "field": "summary",
+      "source": "트윈터보 갖다 버리고 4.5리터 V8에 원심슈퍼차저 장착 / 트레일 브레이킹시 확실하게 뒤가 돌아감"
+    },
+    {
+      "dataset": "cars",
+      "id": "f8tributo19-S1800",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 에어로 / 4.5L V8 CSC"
     },
     {
       "dataset": "cars",
