@@ -1875,6 +1875,15 @@
       ]
     },
     {
+      "carId": "f8tributo19-S1800",
+      "manufacturer": "Ferrari",
+      "carName": "F8 Tributo 2019",
+      "currentCode": "927385457",
+      "codes": [
+        "927385457"
+      ]
+    },
+    {
       "carId": "factoryracing21-c500",
       "manufacturer": "Polaris",
       "carName": "RZR Pro XP Factory Racing LM 2021",
