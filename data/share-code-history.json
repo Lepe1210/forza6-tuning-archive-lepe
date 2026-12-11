@@ -777,6 +777,15 @@
       ]
     },
     {
+      "carId": "Gtprot25-S1800-5",
+      "manufacturer": "GR",
+      "carName": "GT Prototype 2025",
+      "currentCode": "139300274",
+      "codes": [
+        "139300274"
+      ]
+    },
+    {
       "carId": "Limo13-A700",
       "manufacturer": "Cadillac",
       "carName": "XTS Limousine 2013",

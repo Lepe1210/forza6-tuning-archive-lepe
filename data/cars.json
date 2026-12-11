@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "Gtprot25-S1800-5",
+    "manufacturer": "GR",
+    "carName": "GT Prototype 2025",
+    "className": "S1 800",
+    "carType": "슈퍼 GT",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "언젠가 해보고 싶던건데 미루고 미루다가 이제서야 얹음",
+    "power": "765hp",
+    "weight": "1401kg",
+    "lateralG": "2.2G",
+    "shareCode": "139300274",
+    "summary": "살짝의 언더스티어 느낌과 GT 카의 느낌과 살짝 신경 쓸 정도의 피쉬테일?",
+    "tuneNotes": "4800cc V10 / 슬릭 타이어 / 에어로 조정 / 살짝의 언더스티어 느낌",
+    "updatedAt": "2026-12-11",
+    "testTrackBTime": "1:18.366",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "rangerover15-a700",
     "manufacturer": "Land Rover",
     "carName": "Range Rover Sport SVR 2015",
