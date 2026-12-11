@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1072,
-      "sourceHash": "419aee3cba73381f5852cb847d706cd1c63bcb3a3dba5830d25d72bdf0286564",
-      "pendingCount": 96
+      "textFields": 1075,
+      "sourceHash": "bc8b245e23caacc5511209fe5d774d481065ff0ffca7b8c7c2af1a931d8b5324",
+      "pendingCount": 99
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "Gtprot25-S1800-5",
+      "field": "concept",
+      "source": "언젠가 해보고 싶던건데 미루고 미루다가 이제서야 얹음"
+    },
+    {
+      "dataset": "cars",
+      "id": "Gtprot25-S1800-5",
+      "field": "summary",
+      "source": "살짝의 언더스티어 느낌과 GT 카의 느낌과 살짝 신경 쓸 정도의 피쉬테일?"
+    },
+    {
+      "dataset": "cars",
+      "id": "Gtprot25-S1800-5",
+      "field": "tuneNotes",
+      "source": "4800cc V10 / 슬릭 타이어 / 에어로 조정 / 살짝의 언더스티어 느낌"
+    },
     {
       "dataset": "cars",
       "id": "deluxe32-a700",
