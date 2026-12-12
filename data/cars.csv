@@ -1,4 +1,5 @@
 id,manufacturer,carName,className,carType,drive,category,shareCode,power,weight,lateralG,concept,summary,tuneNotes,updatedAt,testTrackATime,testTrackBTime,testTrackCTime,19열
+f150svt11-a700,Ford,F-150 SVT Raptor 2011,A 700,픽업 및 4*4,4WD,오프로드,166 025 460,710hp,1727kg,1.7G,원래 B클로 만드려고 했다가 A클에서 사기 냄새가 나는데? 싶어서 A클래스로 승급,뒤가 살짝 날리긴 하는데 일부러 이렇게 만든거고 이거 잡으면 되게 잘 달라붙어 있음,원심형 슈퍼차저 / 오프로드 타이어 / 8단 기어 / 롤케이지 보강,2026-12-12,,,0:53.959,
 Gtprot25-S1800-5,GR,GT Prototype 2025,S1 800,슈퍼 GT,RWD,온로드,139 300 274,765hp,1401kg,2.2G,언젠가 해보고 싶던건데 미루고 미루다가 이제서야 얹음,살짝의 언더스티어 느낌과 GT 카의 느낌과 살짝 신경 쓸 정도의 피쉬테일?,4800cc V10 / 슬릭 타이어 / 에어로 조정 / 살짝의 언더스티어 느낌,2026-12-11,,1:18.366,,
 f8tributo19-S1800,Ferrari,F8 Tributo 2019,S1 800,모던 슈퍼카,RWD,온로드,927 385 457,701hp,1249kg,2.2G,이제서야 휠스핀에서 떠서 만듬 / 에어로 없는 순정(purist) 튜닝은 140 546 677,트윈터보 갖다 버리고 4.5리터 V8에 원심슈퍼차저 장착 / 트레일 브레이킹시 확실하게 뒤가 돌아감,경량화 / 드리프트 타이어 / 에어로 / 4.5L V8 CSC,2026-12-11,,1:19.294,,
 rangerover15-a700,Land Rover,Range Rover Sport SVR 2015,A 700,스포츠 유틸리티 영웅,4WD,오프로드,144 948 766,696hp,1777kg,1.7G,사실 쟁여두고 잊었던 재고분인데 까먹었음,A700 스포츠 유틸리티 영웅,그냥 누가봐도 오프로드 달리게 생김,2026-12-10,,1:30.204,0:55.102,

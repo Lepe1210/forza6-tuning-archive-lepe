@@ -1839,6 +1839,15 @@
       ]
     },
     {
+      "carId": "f150svt11-a700",
+      "manufacturer": "Ford",
+      "carName": "F-150 SVT Raptor 2011",
+      "currentCode": "166025460",
+      "codes": [
+        "166025460"
+      ]
+    },
+    {
       "carId": "f193-S1800",
       "manufacturer": "Mclaren",
       "carName": "F1 1993",

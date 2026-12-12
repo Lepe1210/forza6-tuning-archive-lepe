@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "f150svt11-a700",
+    "manufacturer": "Ford",
+    "carName": "F-150 SVT Raptor 2011",
+    "className": "A 700",
+    "carType": "픽업 및 4*4",
+    "drive": "4WD",
+    "category": "오프로드",
+    "concept": "원래 B클로 만드려고 했다가 A클에서 사기 냄새가 나는데? 싶어서 A클래스로 승급",
+    "power": "710hp",
+    "weight": "1727kg",
+    "lateralG": "1.7G",
+    "shareCode": "166025460",
+    "summary": "뒤가 살짝 날리긴 하는데 일부러 이렇게 만든거고 이거 잡으면 되게 잘 달라붙어 있음",
+    "tuneNotes": "원심형 슈퍼차저 / 오프로드 타이어 / 8단 기어 / 롤케이지 보강",
+    "updatedAt": "2026-12-12",
+    "testTrackBTime": "",
+    "testTrackCTime": "0:53.959"
+  },
+  {
+    "eventTitle": "",
     "id": "Gtprot25-S1800-5",
     "manufacturer": "GR",
     "carName": "GT Prototype 2025",
