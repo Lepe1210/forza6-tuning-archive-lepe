@@ -531,6 +531,15 @@
       ]
     },
     {
+      "carId": "911carreras19-S1800-3",
+      "manufacturer": "Porsche",
+      "carName": "911 Carrera S 2019",
+      "currentCode": "103305999",
+      "codes": [
+        "103305999"
+      ]
+    },
+    {
       "carId": "911gt295-s1800",
       "manufacturer": "Porsche",
       "carName": "911 GT2 1995",
@@ -1245,6 +1254,15 @@
       "currentCode": "175785064",
       "codes": [
         "175785064"
+      ]
+    },
+    {
+      "carId": "chevelle70-c500",
+      "manufacturer": "Chevrolet",
+      "carName": "Chevelle Super Sport 454 1970",
+      "currentCode": "414389028",
+      "codes": [
+        "414389028"
       ]
     },
     {
@@ -2718,9 +2736,10 @@
       "carId": "mono14-s1800",
       "manufacturer": "BAC",
       "carName": "Mono 2014",
-      "currentCode": "741743641",
+      "currentCode": "467317085",
       "codes": [
-        "741743641"
+        "741743641",
+        "467317085"
       ]
     },
     {
@@ -3417,9 +3436,10 @@
       "carId": "taxi05-B600",
       "manufacturer": "Toyota",
       "carName": "Crown Super Deluxe Taxi 2005",
-      "currentCode": "130598319",
+      "currentCode": "183081901",
       "codes": [
-        "130598319"
+        "130598319",
+        "183081901"
       ]
     },
     {
@@ -3546,6 +3566,15 @@
       "currentCode": "205122957",
       "codes": [
         "205122957"
+      ]
+    },
+    {
+      "carId": "viperacr16-S1800-2",
+      "manufacturer": "Dodge",
+      "carName": "Viper ACR 2016",
+      "currentCode": "557983312",
+      "codes": [
+        "557983312"
       ]
     },
     {
@@ -3686,6 +3715,15 @@
       "codes": [
         "736293437",
         "732155077"
+      ]
+    },
+    {
+      "carId": "yokohama20-s2900",
+      "manufacturer": "Sierra Cars",
+      "carName": "#23 Yokohama Alpha 2020",
+      "currentCode": "583129477",
+      "codes": [
+        "583129477"
       ]
     },
     {
