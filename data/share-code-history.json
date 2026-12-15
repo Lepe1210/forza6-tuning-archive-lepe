@@ -2045,6 +2045,15 @@
       ]
     },
     {
+      "carId": "gallardolp57012-A700",
+      "manufacturer": "Lamborghini",
+      "carName": "Gallardo LP570-4 Spyder Performante",
+      "currentCode": "147645592",
+      "codes": [
+        "147645592"
+      ]
+    },
+    {
       "carId": "genf14-a700",
       "manufacturer": "HSV",
       "carName": "Gen-F GTS 2014",
@@ -2126,6 +2135,15 @@
       "currentCode": "141076383",
       "codes": [
         "141076383"
+      ]
+    },
+    {
+      "carId": "gt05-S1800",
+      "manufacturer": "Ford",
+      "carName": "GT 2005",
+      "currentCode": "942581268",
+      "codes": [
+        "942581268"
       ]
     },
     {
