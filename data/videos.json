@@ -5,6 +5,15 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "epAUo0dCaHg",
+      "title": "[Forza Horizon 6] How Did We All Pick the Same Car? [KR/EN CC]",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "shareCodes": [],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": false
+    },
+    {
       "id": "IS10rnPT9-4",
       "title": "[Forza Horizon 6] You Picked the 620R. I Borrowed the Engine from an F1. [KR/EN CC]",
       "publishedAt": "2026-12-10T00:00:00Z",
@@ -378,5 +387,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-11T04:45:21.550636Z"
+  "updatedAt": "2026-12-15T07:03:27.256536Z"
 }
