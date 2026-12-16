@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1098,
-      "sourceHash": "82d47fa67e9effa49a54581a03d7c42face6dc6b5cb9ba69738b16dd458d84e3",
-      "pendingCount": 127
+      "textFields": 1099,
+      "sourceHash": "ec19b0c76cb09a9f9d14c8ab26678a3ebc0193a5cc2fc20f75a93aa27e1c85f0",
+      "pendingCount": 128
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "gallardolp57012-A700",
+      "field": "concept",
+      "source": "언더스티어 성향인데 간헐적으로 오버스티어가 튀어나올 수 있음"
+    },
+    {
+      "dataset": "cars",
+      "id": "gallardolp57012-A700",
+      "field": "summary",
+      "source": "좀 더 뇌 빼고 밟아도 되는 세팅"
+    },
+    {
+      "dataset": "cars",
+      "id": "gallardolp57012-A700",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 에어로 / CSC"
+    },
     {
       "dataset": "cars",
       "id": "gt05-S1800",
@@ -787,18 +805,6 @@
       "id": "celica94-C500-1",
       "field": "tuneNotes",
       "source": "2400cc 수평대향 4기통에 원심형 슈퍼차저 얹고 에어로로 조정한 다음에 오프로드 겸하는 LSD 세팅까지 먹임"
-    },
-    {
-      "dataset": "cars",
-      "id": "gallardolp57012-A700",
-      "field": "summary",
-      "source": "좀 더 뇌 빼고 밟아도 되는 세팅"
-    },
-    {
-      "dataset": "cars",
-      "id": "gallardolp57012-A700",
-      "field": "tuneNotes",
-      "source": "경량화 / 드리프트 타이어 / 에어로 / CSC"
     },
     {
       "dataset": "weekly",
