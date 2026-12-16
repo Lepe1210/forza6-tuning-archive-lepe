@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "gallardolp57012-A700",
+    "manufacturer": "Lamborghini",
+    "carName": "Gallardo LP570-4 Spyder Performante",
+    "className": "A 700",
+    "carType": "모던 슈퍼카",
+    "drive": "4WD",
+    "category": "온로드",
+    "concept": "언더스티어 성향인데 간헐적으로 오버스티어가 튀어나올 수 있음",
+    "power": "630hp",
+    "weight": "1570kg",
+    "lateralG": "1.9G",
+    "shareCode": "147645592",
+    "summary": "좀 더 뇌 빼고 밟아도 되는 세팅",
+    "tuneNotes": "경량화 / 드리프트 타이어 / 에어로 / CSC",
+    "updatedAt": "2026-12-16",
+    "testTrackBTime": "1:26.898",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "gt05-S1800",
     "manufacturer": "Ford",
     "carName": "GT 2005",
@@ -7317,26 +7337,6 @@
     "tuneNotes": "랠리 스프링에 세미슬릭",
     "updatedAt": "2026-05-15",
     "testTrackBTime": "",
-    "testTrackCTime": ""
-  },
-  {
-    "eventTitle": "",
-    "id": "gallardolp57012-A700",
-    "manufacturer": "Lamborghini",
-    "carName": "Gallardo LP570-4 Spyder Performante",
-    "className": "A 700",
-    "carType": "모던 슈퍼카",
-    "drive": "4WD",
-    "category": "온로드",
-    "concept": "",
-    "power": "630hp",
-    "weight": "1570kg",
-    "lateralG": "1.9G",
-    "shareCode": "147645592",
-    "summary": "좀 더 뇌 빼고 밟아도 되는 세팅",
-    "tuneNotes": "경량화 / 드리프트 타이어 / 에어로 / CSC",
-    "updatedAt": "2026-12-16",
-    "testTrackBTime": "1:27.660",
     "testTrackCTime": ""
   }
 ]
