@@ -5,6 +5,15 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "y80cL75364g",
+      "title": "[Forza Horizon 6] The Great Tokyo Escape [KR/EN CC]",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "shareCodes": [],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": false
+    },
+    {
       "id": "epAUo0dCaHg",
       "title": "[Forza Horizon 6] How Did We All Pick the Same Car? [KR/EN CC]",
       "publishedAt": "2026-12-14T00:00:00Z",
@@ -387,5 +396,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-15T07:03:27.256536Z"
+  "updatedAt": "2026-12-16T03:11:53.817906Z"
 }
