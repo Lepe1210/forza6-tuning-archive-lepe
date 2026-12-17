@@ -11,16 +11,16 @@
     {
       "name": "weekly",
       "state": "checked",
-      "textFields": 18,
-      "sourceHash": "f0bada1d9d723813bad7ef7518fbebecfb72fc6bdf32360664032f2c4dddacca",
-      "pendingCount": 8
+      "textFields": 21,
+      "sourceHash": "6553825c1670635c946c9ed4eb832f6aaca9700748a97f20e6720c7da4f9417d",
+      "pendingCount": 16
     },
     {
       "name": "past",
       "state": "checked",
-      "textFields": 495,
-      "sourceHash": "44120570c0ba5509bc4ad2b89b5dd1aa6a98e62b5d80179496f7001a11376318",
-      "pendingCount": 46
+      "textFields": 516,
+      "sourceHash": "eab212ad5c0d53697934daf7da524045a5b36ab1dfea0a15155bec80c5f13db0",
+      "pendingCount": 62
     },
     {
       "name": "rivals",
@@ -826,51 +826,99 @@
     },
     {
       "dataset": "weekly",
-      "id": "rangerover15-a700",
+      "id": "lanevox08-A700",
       "field": "summary",
-      "source": "도전 / A700 스포츠 유틸리티 영웅 / 그냥 오프로드를 온로드에 던진 게 제일 빠름"
+      "source": "도전 / 미츠비시 B600"
     },
     {
       "dataset": "weekly",
-      "id": "gt323-s1800-1",
-      "field": "concept",
-      "source": "TA 느낌 싹 가져온 ㄹㅇ 포르쉐"
-    },
-    {
-      "dataset": "weekly",
-      "id": "gt323-s1800-1",
-      "field": "summary",
-      "source": "포르쉐 S1 800  / 디지게 빠른 포르쉐"
-    },
-    {
-      "dataset": "weekly",
-      "id": "gt323-s1800-1",
+      "id": "lanevox08-A700",
       "field": "tuneNotes",
-      "source": "드리프트 타이어 / 에어로 조정 / 경량화 / 배기튜닝 / 원심형 슈퍼차저"
+      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
     },
     {
       "dataset": "weekly",
-      "id": "s200004-A700",
+      "id": "wrangler12-b600",
       "field": "summary",
-      "source": "모던 스포츠카 A700 / 이거 브레이크 밟으면 차 날라갈 수 있음 브레이크 조심해야함"
+      "source": "시즌 페스티벌 1 / 전체 AWD B600"
     },
     {
       "dataset": "weekly",
-      "id": "quattroS186-S1800-4",
-      "field": "summary",
-      "source": "랠리 몬스터 S1 800 / 날아다니는 그룹B의 망령"
+      "id": "taxi05-B600",
+      "field": "concept",
+      "source": "약간 프랑스 영화 택시4 일판?"
     },
     {
       "dataset": "weekly",
-      "id": "brz13-b600",
+      "id": "taxi05-B600",
       "field": "summary",
-      "source": "PR 스턴트 드리프트 2종 / 스바루 및 모든 스포츠카 B600 / 3단 진입한 다음 사이드 땡기면서 2단으로 내리고 미끄러뜨리면 됨"
+      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 리어 흐르는 거 주의하시고 상점차 용도 / 아래 차량 있으면 아래 차가 훨씬 나음"
     },
     {
       "dataset": "weekly",
-      "id": "wrx22-b600",
+      "id": "taxi05-B600",
+      "field": "tuneNotes",
+      "source": "2400cc F4 / 원심형 슈퍼차저 / 에어로 장착 / 랠리 타이어"
+    },
+    {
+      "dataset": "weekly",
+      "id": "is200-b600",
+      "field": "concept",
+      "source": "모스트원티드에 나왔던 Taz 컨셉의 스트리트 레이서"
+    },
+    {
+      "dataset": "weekly",
+      "id": "is200-b600",
       "field": "summary",
-      "source": "PR 스턴트 트레일블레이저 / 스바루 B600 / 그냥 밟으면 됨"
+      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 상점차가 아니라서 이거 없으면 택시로"
+    },
+    {
+      "dataset": "weekly",
+      "id": "is200-b600",
+      "field": "tuneNotes",
+      "source": "포르자 에어로 / 보어업 / 19인치 휠 / 로드 타이어"
+    },
+    {
+      "dataset": "weekly",
+      "id": "chevelle70-c500",
+      "field": "concept",
+      "source": "이쪽 계열 하나도 튜닝 안 했길래 일단 해봄"
+    },
+    {
+      "dataset": "weekly",
+      "id": "chevelle70-c500",
+      "field": "summary",
+      "source": "PR 스턴트 3종 올인원 / 클래식 머슬 C500 / 스피드존 할 때 조금만 안전하게 하면 됨"
+    },
+    {
+      "dataset": "weekly",
+      "id": "chevelle70-c500",
+      "field": "tuneNotes",
+      "source": "순정 타이어 폭 확대 / 에어로"
+    },
+    {
+      "dataset": "weekly",
+      "id": "coopergp21-b600",
+      "field": "concept",
+      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
+    },
+    {
+      "dataset": "weekly",
+      "id": "coopergp21-b600",
+      "field": "summary",
+      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 이게 상점차가 아니라서 상점차는 아래로"
+    },
+    {
+      "dataset": "weekly",
+      "id": "coopergp21-b600",
+      "field": "tuneNotes",
+      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
+    },
+    {
+      "dataset": "weekly",
+      "id": "rs311-b600",
+      "field": "summary",
+      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 상점용인데 차 성능은 위에 미니가 훨씬 좋음"
     },
     {
       "dataset": "past",
@@ -1147,6 +1195,102 @@
       "id": "wrx22-b600-season-202612w3",
       "field": "summary",
       "source": "PR 스턴트 트레일블레이저 / 스바루 B600 / 그냥 밟으면 됨"
+    },
+    {
+      "dataset": "past",
+      "id": "lanevox08-b600-season-202612w4",
+      "field": "summary",
+      "source": "도전 / 미츠비시 B600"
+    },
+    {
+      "dataset": "past",
+      "id": "lanevox08-b600-season-202612w4",
+      "field": "tuneNotes",
+      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
+    },
+    {
+      "dataset": "past",
+      "id": "wrangler12-b600-season-202612w4",
+      "field": "summary",
+      "source": "시즌 페스티벌 1 / 전체 AWD B600"
+    },
+    {
+      "dataset": "past",
+      "id": "taxi05-B600-season-202612w4",
+      "field": "concept",
+      "source": "약간 프랑스 영화 택시4 일판?"
+    },
+    {
+      "dataset": "past",
+      "id": "taxi05-B600-season-202612w4",
+      "field": "summary",
+      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 리어 흐르는 거 주의하시고 상점차 용도 / 아래 차량 있으면 아래 차가 훨씬 나음"
+    },
+    {
+      "dataset": "past",
+      "id": "taxi05-B600-season-202612w4",
+      "field": "tuneNotes",
+      "source": "2400cc F4 / 원심형 슈퍼차저 / 에어로 장착 / 랠리 타이어"
+    },
+    {
+      "dataset": "past",
+      "id": "is200-b600-season-202612w4",
+      "field": "concept",
+      "source": "모스트원티드에 나왔던 Taz 컨셉의 스트리트 레이서"
+    },
+    {
+      "dataset": "past",
+      "id": "is200-b600-season-202612w4",
+      "field": "summary",
+      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 상점차가 아니라서 이거 없으면 택시로"
+    },
+    {
+      "dataset": "past",
+      "id": "is200-b600-season-202612w4",
+      "field": "tuneNotes",
+      "source": "포르자 에어로 / 보어업 / 19인치 휠 / 로드 타이어"
+    },
+    {
+      "dataset": "past",
+      "id": "chevelle70-c500-season-202612w4",
+      "field": "concept",
+      "source": "이쪽 계열 하나도 튜닝 안 했길래 일단 해봄"
+    },
+    {
+      "dataset": "past",
+      "id": "chevelle70-c500-season-202612w4",
+      "field": "summary",
+      "source": "PR 스턴트 3종 올인원 / 클래식 머슬 C500 / 스피드존 할 때 조금만 안전하게 하면 됨"
+    },
+    {
+      "dataset": "past",
+      "id": "chevelle70-c500-season-202612w4",
+      "field": "tuneNotes",
+      "source": "순정 타이어 폭 확대 / 에어로"
+    },
+    {
+      "dataset": "past",
+      "id": "coopergp21-b600-season-202612w4",
+      "field": "concept",
+      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
+    },
+    {
+      "dataset": "past",
+      "id": "coopergp21-b600-season-202612w4",
+      "field": "summary",
+      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 이게 상점차가 아니라서 상점차는 아래로"
+    },
+    {
+      "dataset": "past",
+      "id": "coopergp21-b600-season-202612w4",
+      "field": "tuneNotes",
+      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
+    },
+    {
+      "dataset": "past",
+      "id": "rs311-b600-season-202612w4",
+      "field": "summary",
+      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 상점용인데 차 성능은 위에 미니가 훨씬 좋음"
     },
     {
       "dataset": "rivals",
