@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "911gt2rs18-S2900-1",
+    "manufacturer": "Porsche",
+    "carName": "911 GT2 RS 2018",
+    "className": "S2 900",
+    "carType": "트랙 토이",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "브레이크 강하게 밟으면 뒤가 순간적으로 들림 / 이거 해결이 안돼서 더 연구해봐야할듯",
+    "power": "879hp",
+    "weight": "1284kg",
+    "lateralG": "2.4G",
+    "shareCode": "322866397",
+    "summary": "gt2 리뉴얼 / 그저 장난감",
+    "tuneNotes": "경량화 / 슬릭 타이어",
+    "updatedAt": "2026-12-17",
+    "testTrackBTime": "1:13.488",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "gallardolp57012-A700",
     "manufacturer": "Lamborghini",
     "carName": "Gallardo LP570-4 Spyder Performante",
