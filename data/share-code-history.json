@@ -2468,6 +2468,15 @@
       ]
     },
     {
+      "carId": "lanevox08-b600",
+      "manufacturer": "Mitsubishi",
+      "carName": "Lancer Evolution X GSR 2008",
+      "currentCode": "146082061",
+      "codes": [
+        "146082061"
+      ]
+    },
+    {
       "carId": "lc50021-a700",
       "manufacturer": "Lexus",
       "carName": "LC 500 2021",
