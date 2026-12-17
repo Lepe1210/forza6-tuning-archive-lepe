@@ -3,92 +3,67 @@
 ## 현재 시즌 메타
 
 - 상태: confirmed
-- 기준 주차: 2026-12-10
-- 갱신: 2026-12-10 KST
-- 용도: `/추천` 운영용 사용자 확정 데이터. Horizon Holidays - Autumn (2026-12-10 ~ 2026-12-17) 도전 / 레이스 1 / 레이스 2 / 레이스 3 추천. 1픽은 기본 게임 Autoshow 추천, 2픽은 획득 제한 없는 전체 성능 추천이며 동일하면 한 대만 게시한다. 시즌 시작 시각은 12월 10일 23:30 KST.
+- 기준 주차: 2026-12-17
+- 갱신: 2026-12-17 KST
+- 용도: `/추천` 운영용 사용자 확정 데이터. Horizon Holidays - Winter (2026-12-17 ~ 2026-12-24) 도전 / 레이스 1 / 레이스 2 추천. 1픽은 기본 게임 Autoshow 추천, 2픽은 획득 제한 없는 전체 성능 추천이며 동일하면 한 대만 게시한다. 시즌 시작 시각은 12월 17일 23:30 KST.
 
 ## 현재 시즌 추천
 
-### 도전 — Utility Skills
+### 도전 — Misstle-toe to toe Racing
 
-- 제한: Sports Utility Heroes (스포츠 유틸리티 영웅) / A 700
+- 제한: Mitsubishi / B 600
 - 종목: Road
 - 코스:
-  - Shikisai Sprint | Road | Bias 3 | 초반 직선, 중후반 테크니컬
-  - Tateyama Kurobe Sprint | Road | Bias 3 | 급코너, 오르막과 도로 가장자리 눈
-  - Venus Sprint | Road | Bias 4 | 고속 코너에서 버티는 능력 중요
+  - Shirakawa Circuit | Road | Bias 2 | 탈출 재가속이 안 좋으면 다음 코너까지 직선 길이가 상대적으로 있는 편이라 못 따라잡을 수 있음
+  - Shimanoyama Circuit | Road | Bias 1 | 드리프트 서킷에서 레이스 하는 건데 도로도 좁음
+  - Narai-Juku Circuit | Road | Bias 2 | 코스의 절반이 비좁거나 코너 커팅이 불가능
 
 #### 1픽
 
-- Tune ID: rangerover15-a700
-- 차량: Land Rover Range Rover Sport SVR 2015
-- className: A 700
-- shareCode: 144948766
-- 이유: 상점 최강 추천. 696hp / 1777kg / 1.7G / 4WD, Track B 1:30.204, Track C 0:55.102. 리메이크된 오프로드 세팅이지만 사용자 온로드 비교 주행에서 가장 빨랐으며 첫 두 균형형 코스에 유리할 것으로 판단했다. Autoshow 획득 가능. 시즌 레이스 자체의 클리어는 미확인.
+- Tune ID: lanevox08-A700
+- 차량: Mitsubishi Lancer Evolution X GSR 2008
+- className: B 600
+- shareCode: 146082061
+- 이유: 상점 최강 및 전체 성능 추천. 372hp / 1242kg / 1.7G / 4WD, Track B 1:38.300. 4G63 원심형 슈퍼차저와 와이드바디를 적용한 혼합 세팅. 좁은 기술형 코스에서 그립과 안정성, 탈출 재가속의 균형을 고려했다. Autoshow / Wheelspin 획득 가능. 시즌 실전 비교 미확인. 동일 추천이므로 2픽은 생략.
 
-#### 2픽
+### 레이스 1 — Up to Snow Good
 
-- Tune ID: durango21-a700
-- 차량: Dodge Durango SRT Hellcat 2021
-- className: A 700
-- shareCode: 166165618
-- 이유: 사용자 승인 전체 성능 대안. 850hp / 1960kg / 1.7G / 4WD, Track B 1:30.702, Track C 0:55.067. 순정 엔진과 오프로드 타이어, 35:65 구동 배분. 레인지로버보다 Track B는 0.498초 느리지만 추중비 0.434와 높은 절대 출력으로 오르막 및 가속 구간 경쟁력이 기대된다. 사용자가 두 차량 모두 추천하도록 확정했다. Collection Journal / Seasonal 획득 차량. 시즌 코스 전체에서의 우위는 미검증.
+- 제한: Total AWD / B 600
+- 종목: Cross Country
+- 코스:
+  - Wind Farm Cross Country | Cross Country | Bias 4 | 논6/흙4, 점프 4번, 도강 다수, 차가 튀지는 않았지만 물에서 저항이 꽤 있었음
+  - Soni Highlands Cross Country | Cross Country | Bias 3 | 논5/흙5, 진짜 큰 점프 1개, 큰 점프 2개, 작은 점프 다수, 도강 2번인데 그 중 한번은 진짜 깊은 도강, 급한 코너 몇 개가 있긴 한데 코스 자체는 넓음, 중반부에 차가 계속 미세하게 바운싱을 해서 매우 힘들었음
+  - Oka Cross Country Circuit | Cross Country | Bias 2 | 논밭7/흙3, 작은 점프 3개, 도강 2개, 헤어핀 3개(깊은 거 2개, 얕은 거 1개인데 얕은 거 라인이 매우 중요), 차가 계속 튀었음 무게가 있어서 버텼지 무게 없었으면 좀 고생했을지도
 
-### 레이스 1 — Claus a Scene
+#### 1픽
 
-- 제한: Porsche / S1 800
+- Tune ID: wrangler12-b600
+- 차량: Jeep Wrangler Rubicon 2012
+- className: B 600
+- shareCode: 128297068
+- 이유: 상점 최강 및 전체 성능 추천. 541hp / 1565kg / 1.5G / 4WD, Track C 0:59.234. 6.2L V8, 오프로드 타이어와 에어로 적용. FJ40과 비슷한 추중비에 높은 절대 출력과 오프로드 차체 특성을 고려해 도강·점프·바운싱 대응을 우선했다. Autoshow / Wheelspin 획득 가능. 이번 시즌 실제 적격 목록 및 실전 비교 미확인. 동일 추천이므로 2픽은 생략.
+
+### 레이스 2 — Not So Silent Nights
+
+- 제한: Retro Super Saloons (레트로 슈퍼 세단) / B 600
 - 종목: Street
 - 코스:
-  - Nachi Run | Street | Bias 3 | 초반 좁은 산간도로, 이후 직선
-  - Hokubu Ascent | Street | Bias 4 | 긴 오르막 직선과 마지막 헤어핀
-  - Okishinaimura Run | Street | Bias 1 | 초반 연속 헤어핀
+  - Matsumi Climb | Street | Bias 2 | 테크니컬 코너와 급격한 코너가 자주 있음
+  - Minami Chase | Street | Bias 4 | 중간에 3연속 헤어핀 빼고는 어지간하면 직선
+  - Rainbow Bridge Descent | Street | Bias 3 | 직선이 긴데 직선이 시내 외곽에서 시가지로 진입하는 길임
 
 #### 1픽
 
-- Tune ID: 718gt4rs22-S1800-5
-- 차량: Porsche 718 Cayman GT4 RS 2022
-- className: S1 800
-- shareCode: 138410673
-- 이유: 상점 최강 및 전체 성능 추천. 765hp / 1217kg / 2.1G / RWD, Track B 1:17.410. 4.0L F6와 원심형 슈퍼차저, 드리프트 타이어 및 에어로 적용. 첫 두 코스의 직선·오르막에서 추중비 0.629를 활용하는 선택. 조작 난이도는 있는 편이다. Autoshow 획득 가능. 시즌 코스 실전 비교 미확인. 동일 추천이므로 2픽은 생략.
-
-### 레이스 2 — Sports Day
-
-- 제한: Modern Sports Cars (모던 스포츠카) / A 700
-- 종목: Road
-- 코스:
-  - Coastline Sprint | Road | Bias 4 | 마지막 긴 직선
-  - Yukimi Circuit | Road | Bias 1 | 8개 코너 중 헤어핀 5개
-  - Festival Sprint | Road | Bias 3 | 중간 급제동 구간
-
-#### 1픽
-
-- Tune ID: s200004-A700
-- 차량: Honda S2000 2003
-- className: A 700
-- shareCode: 947394314
-- 이유: 상점 최강 및 전체 성능 추천. 444hp / 1102kg / 1.9G / RWD, Track B 1:27.770. 원심형 슈퍼차저, 세미슬릭, 로켓버니 바디킷으로 출력과 코너링의 균형을 확보. 첫 직선형 코스와 극저속 유키미, 균형형 Festival Sprint를 모두 고려한 선정. Autoshow 및 Wheelspin 획득 가능. 시즌 실전 비교 미확인. 동일 추천이므로 2픽은 생략.
-
-### 레이스 3 — Monster Mash
-
-- 제한: Rally Monsters (랠리 몬스터) / S1 800
-- 종목: Dirt
-- 코스:
-  - Airfield Trail | Dirt | Bias 5 | 후반 긴 타막 직선
-  - Bamboo Forest Scramble | Dirt | Bias 2 | 타막 약 80%, 더트 약 20%
-  - Ine Scramble | Dirt | Bias 2 | 추월 라인 확보 어려움
-
-#### 1픽
-
-- Tune ID: quattroS186-S1800-4
-- 차량: Audi #2 Audi Sport quattro S1 1986
-- className: S1 800
-- shareCode: 475219919
-- 이유: 상점 최강 추천. 760hp / 1131kg / 2.0G / 4WD, Track B 1:22.434, Track C 0:51.835. 추중비 0.672와 경량 차체, 오프로드 타이어 및 후륜 중심 구동 배분을 활용한다. 사이드브레이크 활용과 조작 난이도에 주의. Autoshow 획득 가능. 시즌 실전 비교 미확인.
+- Tune ID: taxi05-B600
+- 차량: Toyota Crown Super Deluxe Taxi 2005
+- className: B 600
+- shareCode: 183081901
+- 이유: 상점 최강 추천. 기존 2.4L F4 원심형 슈퍼차저 튠 유지. 391hp / 1180kg / 1.6G / RWD, Track B 1:37.501, 추중비 0.331. 직선 및 재가속 성능이 기대되며 랠리 타이어와 에어로 적용. 사용자 실주행상 무가속 코너에서도 리어가 점진적으로 흐를 수 있고 급격한 카운터 조향 시 반대 방향으로 튕길 수 있으므로 부드러운 조향 필요. 순정 LPG 터보 리메이크는 보류. Autoshow / Wheelspin 획득 가능. 시즌 실전 비교 미확인.
 
 #### 2픽
 
-- Tune ID: huracan23-s1800
-- 차량: Lamborghini Huracan Sterrato 2023
-- className: S1 800
-- shareCode: 787342044
-- 이유: 전체 최고 성능 추천. 780hp / 1275kg / 2.0G / 4WD, Track B 1:20.723, Track C 0:51.836. Racing V12와 8단 기어, 오프로드 타이어를 적용한 혼합 세팅. 콰트로와 Track C 기록은 사실상 동일하고 Track B에서 1.711초 빠르므로 Airfield와 Bamboo Forest의 타막 비중을 고려해 선정했다. Collection Journal / Seasonal 획득 차량. 차량 연식은 아카이브 표기 유지. 시즌 실전 비교 미확인.
+- Tune ID: is200-b600
+- 차량: Toyota Altezza RS200 Z Edition 1999
+- className: B 600
+- shareCode: 140766667
+- 이유: 전체 최고 성능 추천. 356hp / 1123kg / 1.6G / RWD, Track B 1:36.938. 경량 차체와 로드 타이어, 에어로 적용. 기술형 첫 코스와 연속 헤어핀에 유리할 것으로 판단했으며 크라운보다 Track B 0.563초 빠름. 약간의 오버스티어 성향에 주의. Seasonal 획득 차량. 시즌 실전 비교 미확인.
