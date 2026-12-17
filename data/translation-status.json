@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1099,
-      "sourceHash": "ec19b0c76cb09a9f9d14c8ab26678a3ebc0193a5cc2fc20f75a93aa27e1c85f0",
-      "pendingCount": 128
+      "textFields": 1102,
+      "sourceHash": "dd01491c13fed8b771cab2f6175f05f9fc504ccd51fb0a235916cfde8cae78f9",
+      "pendingCount": 131
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "911gt2rs18-S2900-1",
+      "field": "concept",
+      "source": "브레이크 강하게 밟으면 뒤가 순간적으로 들림 / 이거 해결이 안돼서 더 연구해봐야할듯"
+    },
+    {
+      "dataset": "cars",
+      "id": "911gt2rs18-S2900-1",
+      "field": "summary",
+      "source": "gt2 리뉴얼 / 그저 장난감"
+    },
+    {
+      "dataset": "cars",
+      "id": "911gt2rs18-S2900-1",
+      "field": "tuneNotes",
+      "source": "경량화 / 슬릭 타이어"
+    },
     {
       "dataset": "cars",
       "id": "gallardolp57012-A700",
