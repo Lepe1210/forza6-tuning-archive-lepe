@@ -12,7 +12,7 @@
       "name": "weekly",
       "state": "checked",
       "textFields": 21,
-      "sourceHash": "6553825c1670635c946c9ed4eb832f6aaca9700748a97f20e6720c7da4f9417d",
+      "sourceHash": "8831a9cd3f55d2f305ce7ab291f4ec7727e2f4c1b90edf5476022d43765c32c2",
       "pendingCount": 16
     },
     {
@@ -852,7 +852,7 @@
       "dataset": "weekly",
       "id": "taxi05-B600",
       "field": "summary",
-      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 리어 흐르는 거 주의하시고 상점차 용도 / 아래 차량 있으면 아래 차가 훨씬 나음"
+      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 리어 흐르는 거 주의하시고 상점차 용도 / 알테자 차량 있으면 그 차가 훨씬 나음"
     },
     {
       "dataset": "weekly",
@@ -906,7 +906,7 @@
       "dataset": "weekly",
       "id": "coopergp21-b600",
       "field": "summary",
-      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 이게 상점차가 아니라서 상점차는 아래로"
+      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 이게 상점차가 아니라서 상점차는 아우디로"
     },
     {
       "dataset": "weekly",
@@ -918,7 +918,7 @@
       "dataset": "weekly",
       "id": "rs311-b600",
       "field": "summary",
-      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 상점용인데 차 성능은 위에 미니가 훨씬 좋음"
+      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 상점용인데 차 성능은 미니가 훨씬 좋음"
     },
     {
       "dataset": "past",
