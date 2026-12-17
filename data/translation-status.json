@@ -5,7 +5,7 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1102,
-      "sourceHash": "dd01491c13fed8b771cab2f6175f05f9fc504ccd51fb0a235916cfde8cae78f9",
+      "sourceHash": "2cfe5c298e82f671ae8f6d6d85227fa319eb0ccc2454ebf04fd82b5bb7ecd277",
       "pendingCount": 131
     },
     {
@@ -370,13 +370,13 @@
     },
     {
       "dataset": "cars",
-      "id": "lanevox08-A700",
+      "id": "lanevox08-b600",
       "field": "summary",
       "source": "리메이크 / 신형 엔진 받은 김에 그냥 제대로 다시 깎음"
     },
     {
       "dataset": "cars",
-      "id": "lanevox08-A700",
+      "id": "lanevox08-b600",
       "field": "tuneNotes",
       "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
     },
