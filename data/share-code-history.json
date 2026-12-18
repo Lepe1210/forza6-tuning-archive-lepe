@@ -712,6 +712,15 @@
       ]
     },
     {
+      "carId": "92519-S2900",
+      "manufacturer": "Porsche",
+      "carName": "#70 Porsche Motorsport 935 2019",
+      "currentCode": "184385762",
+      "codes": [
+        "184385762"
+      ]
+    },
+    {
       "carId": "93519-S1800",
       "manufacturer": "Porsche",
       "carName": "#70 Porsche Motorsport 935 2019",
@@ -3778,6 +3787,15 @@
       "currentCode": "475219919",
       "codes": [
         "475219919"
+      ]
+    },
+    {
+      "carId": "원본 휠 버전 137 081 850",
+      "manufacturer": "Porsche",
+      "carName": "#70 Porsche Motorsport 935 2019",
+      "currentCode": "174253360",
+      "codes": [
+        "174253360"
       ]
     }
   ]
