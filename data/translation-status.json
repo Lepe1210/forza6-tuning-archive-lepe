@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1102,
-      "sourceHash": "2cfe5c298e82f671ae8f6d6d85227fa319eb0ccc2454ebf04fd82b5bb7ecd277",
-      "pendingCount": 131
+      "textFields": 1105,
+      "sourceHash": "40546e0c32fe60ca38aa76aaf68b4d9e2610007dda11cae96c9116ce7f1cedcf",
+      "pendingCount": 135
     },
     {
       "name": "weekly",
@@ -38,6 +38,36 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "원본 휠 버전 137 081 850",
+      "field": "concept",
+      "source": "아니 진짜 개 쩐다니깐요 / 원본 휠 버전 137 081 850 / 추천 리버리(RightFuture3726 님 제작)  178 369 729"
+    },
+    {
+      "dataset": "cars",
+      "id": "원본 휠 버전 137 081 850",
+      "field": "summary",
+      "source": "911GT3 같은데 엔진이 졸라 좋은 / 안정적 버전"
+    },
+    {
+      "dataset": "cars",
+      "id": "92519-S2900",
+      "field": "concept",
+      "source": "S2짜리 장난감  / 추천 리버리(RightFuture3726 님 제작)  178 369 729"
+    },
+    {
+      "dataset": "cars",
+      "id": "92519-S2900",
+      "field": "summary",
+      "source": "S1 튜닝에서 타이어랑 터보만 업글"
+    },
+    {
+      "dataset": "cars",
+      "id": "92519-S2900",
+      "field": "tuneNotes",
+      "source": "경량화"
+    },
     {
       "dataset": "cars",
       "id": "911gt2rs18-S2900-1",
@@ -775,12 +805,6 @@
       "id": "2000gtr73-b600",
       "field": "tuneNotes",
       "source": "LS엔진 / 기본 타이어 / 파워후륜"
-    },
-    {
-      "dataset": "cars",
-      "id": "93519-S1800",
-      "field": "summary",
-      "source": "911GT3 같은데 엔진이 졸라 좋은 / 안정적 버전"
     },
     {
       "dataset": "cars",
