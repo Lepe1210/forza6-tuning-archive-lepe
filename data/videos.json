@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "r99uh7tRT-A",
+      "title": "[Forza Horizon 6] 네가 미끄러지는 것을 윤허하지 아니하였다 [한/영 CC]",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "shareCodes": [
+        "240957225"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "i9syxGd7PIc",
       "title": "[Forza Horizon 6] The Car That Was Once Your Final Boss [KR/EN CC]",
       "publishedAt": "2026-12-16T00:00:00Z",
@@ -405,5 +416,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-17T03:32:26.866345Z"
+  "updatedAt": "2026-12-18T19:15:30.658874Z"
 }
