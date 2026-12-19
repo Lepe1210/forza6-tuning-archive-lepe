@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "jb5ym2XxVCg",
+      "title": "MF 고스트에 WTAC 머신으로 출전한다면? [Forza Horizon 6] [한/영 CC]",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "shareCodes": [
+        "963342479"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "r99uh7tRT-A",
       "title": "[Forza Horizon 6] 네가 미끄러지는 것을 윤허하지 아니하였다 [한/영 CC]",
       "publishedAt": "2026-12-17T00:00:00Z",
@@ -416,5 +427,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-18T19:15:30.658874Z"
+  "updatedAt": "2026-12-19T14:38:48.752053Z"
 }
