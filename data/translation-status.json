@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1105,
-      "sourceHash": "40546e0c32fe60ca38aa76aaf68b4d9e2610007dda11cae96c9116ce7f1cedcf",
-      "pendingCount": 135
+      "textFields": 1120,
+      "sourceHash": "bd0f70aef950ec23a70e305369dcbbc6c6d064091baa94e466fcc1e06dd5e6f0",
+      "pendingCount": 205
     },
     {
       "name": "weekly",
@@ -38,6 +38,96 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "z0615-S1800",
+      "field": "concept",
+      "source": "알아서 잘 버텨보세요"
+    },
+    {
+      "dataset": "cars",
+      "id": "z0615-S1800",
+      "field": "summary",
+      "source": "파워후륜 콜벳 시리즈 / 이게 왜 모던 머슬? / 미친 토크의 파워후륜"
+    },
+    {
+      "dataset": "cars",
+      "id": "z0615-S1800",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 8.4L V10 + CSC"
+    },
+    {
+      "dataset": "cars",
+      "id": "z0623-S1800-1",
+      "field": "concept",
+      "source": "숙련자만 타세요"
+    },
+    {
+      "dataset": "cars",
+      "id": "z0623-S1800-1",
+      "field": "summary",
+      "source": "파워후륜 콜벳 시리즈 / MR 특유의 오버스티어 매우 강함 주의"
+    },
+    {
+      "dataset": "cars",
+      "id": "z0623-S1800-1",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 8.4L V10 + CSC"
+    },
+    {
+      "dataset": "cars",
+      "id": "zr119-S1800-1",
+      "field": "concept",
+      "source": "파워후륜 콜벳중 가장 무난한 느낌"
+    },
+    {
+      "dataset": "cars",
+      "id": "zr119-S1800-1",
+      "field": "summary",
+      "source": "파워후륜 콜벳 시리즈 / 휠스핀 전용 차량"
+    },
+    {
+      "dataset": "cars",
+      "id": "zr119-S1800-1",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 포르자 에어로 / 8.4L V10 + CSC"
+    },
+    {
+      "dataset": "cars",
+      "id": "zr195-A700",
+      "field": "concept",
+      "source": "생각보다 안정적이어서 인상적"
+    },
+    {
+      "dataset": "cars",
+      "id": "zr195-A700",
+      "field": "summary",
+      "source": "그냥 후륜 콜벳 / 땅에 잘 붙어 있음"
+    },
+    {
+      "dataset": "cars",
+      "id": "zr195-A700",
+      "field": "tuneNotes",
+      "source": "경량화 / 도로주행 타이어 / 포르자 에어로 / 6.2L V8 + CSC"
+    },
+    {
+      "dataset": "cars",
+      "id": "stinglaycoupe20-S1800-1",
+      "field": "concept",
+      "source": "메타차로 쓰는 이유가 있었다"
+    },
+    {
+      "dataset": "cars",
+      "id": "stinglaycoupe20-S1800-1",
+      "field": "summary",
+      "source": "파워후륜 콜벳 시리즈 / MR치고 굉장히 안정적"
+    },
+    {
+      "dataset": "cars",
+      "id": "stinglaycoupe20-S1800-1",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 와이드바디/ 에어로 조정 / 8.4L V10 + CSC"
+    },
     {
       "dataset": "cars",
       "id": "원본 휠 버전 137 081 850",
@@ -240,7 +330,7 @@
       "dataset": "cars",
       "id": "f150svt11-a700",
       "field": "tuneNotes",
-      "source": "원심형 슈퍼차저 / 오프로드 타이어 / 8단 기어 / 롤케이지 보강"
+      "source": "원심형 슈퍼차저 / 오프로드 타이어 / 8단 기어 / 롤케이지 보강 / 에어로 조정 / 5ㄷ5"
     },
     {
       "dataset": "cars",
@@ -280,6 +370,18 @@
     },
     {
       "dataset": "cars",
+      "id": "rangerover15-a700",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 에어로 조정 / 5ㄷ5"
+    },
+    {
+      "dataset": "cars",
+      "id": "integrawtac01-S2900",
+      "field": "tuneNotes",
+      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅"
+    },
+    {
+      "dataset": "cars",
       "id": "deluxe32-a700",
       "field": "concept",
       "source": "뭔가 그냥 핫로드 감성 하나 만들어보고 싶어서 만듬"
@@ -294,13 +396,7 @@
       "dataset": "cars",
       "id": "deluxe32-a700",
       "field": "tuneNotes",
-      "source": "핫로드 개조 / 4륜 스왑  / 오프로드 타이어"
-    },
-    {
-      "dataset": "cars",
-      "id": "integrawtac01-S2900",
-      "field": "tuneNotes",
-      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅"
+      "source": "핫로드 개조 / 4륜 스왑  / 오프로드 타이어 / 에어로 조정 / 5ㄷ5"
     },
     {
       "dataset": "cars",
@@ -340,24 +436,6 @@
     },
     {
       "dataset": "cars",
-      "id": "escortrs92-b600",
-      "field": "concept",
-      "source": "원래 전에 만져놨던 거 이번에 다시 만져서 꺼내게 됨"
-    },
-    {
-      "dataset": "cars",
-      "id": "escortrs92-b600",
-      "field": "summary",
-      "source": "뭔가 르노의 열화판 느낌이 강함 / 어딘가 좀 묵직한 느낌"
-    },
-    {
-      "dataset": "cars",
-      "id": "escortrs92-b600",
-      "field": "tuneNotes",
-      "source": "1800cc I4 / 원심형 슈퍼차저 / 오프로드 타이어 / 3ㄷ7"
-    },
-    {
-      "dataset": "cars",
       "id": "m9mc20-A700",
       "field": "concept",
       "source": "양카가 되어버린 GT카"
@@ -373,6 +451,24 @@
       "id": "m9mc20-A700",
       "field": "tuneNotes",
       "source": "4.0L V8+ 원심 슈퍼차저"
+    },
+    {
+      "dataset": "cars",
+      "id": "escortrs92-b600",
+      "field": "concept",
+      "source": "원래 전에 만져놨던 거 이번에 다시 만져서 꺼내게 됨"
+    },
+    {
+      "dataset": "cars",
+      "id": "escortrs92-b600",
+      "field": "summary",
+      "source": "뭔가 르노의 열화판 느낌이 강함 / 어딘가 좀 묵직한 느낌"
+    },
+    {
+      "dataset": "cars",
+      "id": "escortrs92-b600",
+      "field": "tuneNotes",
+      "source": "1800cc I4 / 원심형 슈퍼차저 / 오프로드 타이어 / 3ㄷ7 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -396,7 +492,7 @@
       "dataset": "cars",
       "id": "galant92-c500",
       "field": "tuneNotes",
-      "source": "사슴벌레 얼굴 / 5ㄷ5 LSD / 4G63에 원심형 슈퍼차저"
+      "source": "사슴벌레 얼굴 / 5ㄷ5 LSD / 4G63에 원심형 슈퍼차저 / 리어 에어로만"
     },
     {
       "dataset": "cars",
@@ -408,7 +504,7 @@
       "dataset": "cars",
       "id": "lanevox08-b600",
       "field": "tuneNotes",
-      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
+      "source": "와이드바디 / 4G63에 원심형 슈퍼차저 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -444,7 +540,7 @@
       "dataset": "cars",
       "id": "959rally85-s1800",
       "field": "tuneNotes",
-      "source": "4리터 플랫6에 원심형 슈퍼차저 / 오프로드 타이어 최대 폭 / 5ㄷ5"
+      "source": "4리터 플랫6에 원심형 슈퍼차저 / 오프로드 타이어 최대 폭 / 5ㄷ5 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -502,18 +598,6 @@
     },
     {
       "dataset": "cars",
-      "id": "5tub80-b600",
-      "field": "concept",
-      "source": "이젠 종합 세트도 아니라 그냥 ㅈㄴ 빠름"
-    },
-    {
-      "dataset": "cars",
-      "id": "5tub80-b600",
-      "field": "tuneNotes",
-      "source": "4륜 / 오프로드 / 개쩌는 그립? / 1800cc I4 DSC에 원심형 슈퍼차저"
-    },
-    {
-      "dataset": "cars",
       "id": "911gt321-S1800-1",
       "field": "concept",
       "source": "다른 포르쉐들이 다 미친 차라 그렇지 얘도 느린건 아닌데"
@@ -532,6 +616,18 @@
     },
     {
       "dataset": "cars",
+      "id": "5tub80-b600",
+      "field": "concept",
+      "source": "이젠 종합 세트도 아니라 그냥 ㅈㄴ 빠름"
+    },
+    {
+      "dataset": "cars",
+      "id": "5tub80-b600",
+      "field": "tuneNotes",
+      "source": "4륜 / 오프로드 / 개쩌는 그립? / 1800cc I4 DSC에 원심형 슈퍼차저 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
       "id": "durango21-a700",
       "field": "concept",
       "source": "그냥 내 눈에 띈 죄?"
@@ -546,7 +642,7 @@
       "dataset": "cars",
       "id": "durango21-a700",
       "field": "tuneNotes",
-      "source": "기본 엔진 / 35ㄷ65 / 오프로드 타이어"
+      "source": "기본 엔진 / 35ㄷ65 / 오프로드 타이어 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -564,7 +660,7 @@
       "dataset": "cars",
       "id": "lmp66-c500",
       "field": "tuneNotes",
-      "source": "RR 배치 / 오프로드 타이어 / 원심형 슈퍼차저 / ㅈㄴ 귀여운 경찰차 경광등"
+      "source": "RR 배치 / 오프로드 타이어 / 원심형 슈퍼차저 / ㅈㄴ 귀여운 경찰차 경광등 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -594,7 +690,7 @@
       "dataset": "cars",
       "id": "vivio94-B600",
       "field": "tuneNotes",
-      "source": "2리터 vvt /에어로"
+      "source": "2리터 vvt /에어로 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -750,7 +846,7 @@
       "dataset": "cars",
       "id": "i2021-a700",
       "field": "tuneNotes",
-      "source": "타막 세팅 폭 / 4륜 / 기본 1600cc 유지 / 오프로드 타이어"
+      "source": "타막 세팅 폭 / 4륜 / 기본 1600cc 유지 / 오프로드 타이어 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -768,7 +864,7 @@
       "dataset": "cars",
       "id": "Limo13-s1800",
       "field": "tuneNotes",
-      "source": "1750마력짜리 엔진과 에어로 없는 드리프트 타이어에 4륜구동"
+      "source": "1750마력짜리 엔진과 에어로 없는 드리프트 타이어에 4륜구동 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -786,7 +882,7 @@
       "dataset": "cars",
       "id": "240z72-b600",
       "field": "tuneNotes",
-      "source": "기본 엔진 / 오프로드 타이어 / 후륜 유지 / 에어로 / 8단 기어"
+      "source": "기본 엔진 / 오프로드 타이어 / 후륜 유지 / 에어로 조정 / 8단 기어"
     },
     {
       "dataset": "cars",
@@ -808,6 +904,18 @@
     },
     {
       "dataset": "cars",
+      "id": "urus19-a700",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 5ㄷ5 LSD / 19인치로 인치 다운 / 6500cc V12 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "beetle17",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 5ㄷ5 LSD / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
       "id": "elise99-A700",
       "field": "tuneNotes",
       "source": "어째 5에서보다 6에서 체감이 더 좋음/개또라이임/드리프트 타이어/원심형 슈퍼차저"
@@ -823,6 +931,312 @@
       "id": "gt323-s1800-3",
       "field": "summary",
       "source": "911 순한맛 튜닝 / 골리앗 25:26.913"
+    },
+    {
+      "dataset": "cars",
+      "id": "sera91-b600",
+      "field": "tuneNotes",
+      "source": "4륜 스왑 / 뒤쪽 8 배분 / 2400cc F4에 원심형 슈퍼차저 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "vivio94-c500",
+      "field": "tuneNotes",
+      "source": "나 엔진스왑 안 했는데 왜 모터바이크 엔진 소리가 남? / 5ㄷ5 LSD / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "gordini67-c500",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 오프로드 바디킷 / 그 당시 갤로퍼 / 4ㄷ6 LSD / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "acty94-c500",
+      "field": "tuneNotes",
+      "source": "오프로드 최소 개조 느낌인데 이거 느낌 이상함 근데 C클래스라서 티도 안 남 / LSD까지 5대5로 맞춰서 더 티도 안남 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "pro2truck16-a700",
+      "field": "tuneNotes",
+      "source": "순정 엔진 / 5대5 LSD / 8단 기어 / 에어로 없음"
+    },
+    {
+      "dataset": "cars",
+      "id": "fj40-c500",
+      "field": "tuneNotes",
+      "source": "순정 타이어 / 순정 기어 / 엔진만 V6 스왑 / 그냥 직빨만 생각함 / 에어로 없음"
+    },
+    {
+      "dataset": "cars",
+      "id": "warthog-a700",
+      "field": "tuneNotes",
+      "source": "7200cc V8로 엔진 교체해서 출력이 더 좋아짐 / LSD 5ㄷ5 / 에어로 없음"
+    },
+    {
+      "dataset": "cars",
+      "id": "wrxsti11-c500",
+      "field": "tuneNotes",
+      "source": "엔진 다운그레이드 / 무게 겁나 늘린 뚱댕이 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "mini65-a700",
+      "field": "tuneNotes",
+      "source": "1000cc 모터바이크 엔진 / 4륜스왑 / 에어로 조정 / 5대5 구동배분"
+    },
+    {
+      "dataset": "cars",
+      "id": "nomad16-A700",
+      "field": "tuneNotes",
+      "source": "스톡 엔진 / 진짜 경량화 영혼까지 끌어모아서 땡김 / 4륜 스왑 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "205rallye91-b600",
+      "field": "tuneNotes",
+      "source": "순정엔진 / 4륜 스왑 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "f-25019-A700",
+      "field": "tuneNotes",
+      "source": "7.2L V8 Racing / 최대한 편한 그립을 추구 / 랠리용보단 크컨 특화 세팅 / 롤케이지 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "fj40-b600",
+      "field": "tuneNotes",
+      "source": "Racing V6 엔진 / 낮은 차체 / 전복 위험성 약간? / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "preludesi94-c500",
+      "field": "tuneNotes",
+      "source": "4륜 / 기본 엔진 / 오프로드 타이어 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "stagea97-b600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 기본 엔진 / 의외로 롤케이지 달아서 안정적인 차량 거동 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "manx2023-b600",
+      "field": "tuneNotes",
+      "source": "4륜 스왑도 안되어서 강제로 후륜 오프로드행 / 그리고 최대한 슬립 잡아보려고 노력한 LSD인데 극단적 100/100 세팅 사용 / 논 에어로 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "class1buggy21-b600",
+      "field": "tuneNotes",
+      "source": "4륜스왑/생각보다 큰 차체/사막버기 같은 승차감/언더스티어 폭발적 제거 / 논 에어로 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "wrx22-b600",
+      "field": "tuneNotes",
+      "source": "새 LSD 세팅이 잘 먹는 듯 앞으로 이게 표준으로 자리 잡을지도 / 자연흡기 + 원심형 슈퍼차저 / 에어로 조정 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "4runner19-b600",
+      "field": "tuneNotes",
+      "source": "롤케이지 / 바디킷은 좀 제거했고 엔진 힘이 좀 더 강해짐 / 리어 에어로만 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "stis20919-a700",
+      "field": "tuneNotes",
+      "source": "와이드바디 / 오프로드 타이어 / 자연흡기 엔진 쪽으로 가서 원심형 슈퍼차저 장착 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "stis20919-b600",
+      "field": "tuneNotes",
+      "source": "와이드바디 / 오프로드 타이어 / 자연흡기 엔진 쪽으로 가서 원심형 슈퍼차저 장착"
+    },
+    {
+      "dataset": "cars",
+      "id": "huracan23-s1800",
+      "field": "tuneNotes",
+      "source": "Racing V12 엔진에 8단 기어 / 오프로드 타이어로 다운그레이드인데 다운그레이드 같지 않음 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "yaris21-B600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 와이드 바디 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "rallyegolf89-b600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 원심형 슈퍼차저 / 의외로 자기 중심적인 세팅/에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "legacy90-B600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어/3대7/엄청난 뒤 20인치 휠/에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "aventadorsvj18-s1800",
+      "field": "tuneNotes",
+      "source": "랠리 타이어 / 4륜 / 에어로 조정 / 8단 기어 / 짝짝이 휠 / Racing V12 / 15:85 LSD"
+    },
+    {
+      "dataset": "cars",
+      "id": "arx18-a700",
+      "field": "tuneNotes",
+      "source": "포르쉐산 플랫6 / 오프로드 타이어 다운그레이드 / 약간의 차고 조정과 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "quattroS186-S1800-4",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 다운그레이드 / 타이어 폭에 변화를 주고 LSD를 더 뒤쪽 구동 쪽으로 밀었음 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "dbx21-a700",
+      "field": "tuneNotes",
+      "source": "벌컨 엔진 넣고 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "unimog14-b600",
+      "field": "tuneNotes",
+      "source": "급조는 아니고 원래 만들어둔거 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "m181-a700",
+      "field": "tuneNotes",
+      "source": "M3 GTR에 들어가는 4리터 V8 때려넣음 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "exige18-S1800-3",
+      "field": "tuneNotes",
+      "source": "4륜에 오프로드 타이어 / 랠리 서스 세팅에 내 세팅 지식보단 손으로 커버친 게 더 많은 듯 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "mini65-b600",
+      "field": "tuneNotes",
+      "source": "새로운 LSD 세팅과 새로운 주행법? 으로 만들어진 괴작 / 에어로 조정 / 4륜 스왑 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "class120-a700",
+      "field": "tuneNotes",
+      "source": "세베라에 들어가는 엔진 스왑 / 오프로드 / 4륜 스왑 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "lx82-b600",
+      "field": "tuneNotes",
+      "source": "VR6 엔진 스왑 / 4륜 / 오프로드 타이어 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "unimog14-a700",
+      "field": "tuneNotes",
+      "source": "2400마력 터보 엔진 / A700 아니고 676임 / 논 에어로 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "defender20-b600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 레인지로버 엔진 스왑해서 5000cc V8 DSC / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "rzrpro21-c500",
+      "field": "tuneNotes",
+      "source": "그냥 더 커진 타이어에 엔진 출력 올리고 근데 기어 달면 왜 PI가 역으로 내려감 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "metro86-A700",
+      "field": "tuneNotes",
+      "source": "7대3 / 에어로 꽤 많이 먹이고 실험적 LSD 세팅을 적용했음 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "rzr21-a700",
+      "field": "tuneNotes",
+      "source": "그냥 기본 차에 경량화만 하고 엔진 출력 약간만 올렸는데도 이 PI에 이 정도 성능을? / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "jimmy70-c500",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 매우 높은 차고 / 근데 짧은 휠베이스? / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "montero97-c500",
+      "field": "tuneNotes",
+      "source": "그냥 뭐 만진 거 없이 오프로드 기본 튜닝 느낌? / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "brat80-c500",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어/에어로 조정/원심 슈퍼차저까지 그냥 종합 선물 세트로 박아버림"
+    },
+    {
+      "dataset": "cars",
+      "id": "brocky17-A700",
+      "field": "tuneNotes",
+      "source": "7200cc V8에 경량화를 안 해버림 / 논 에어로 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "207super07-A700",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 앞 구동배분 6 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "131-c500",
+      "field": "tuneNotes",
+      "source": "그냥 오프로드 타이어만 달고 랠리 튜닝 했는데 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "rs20085",
+      "field": "tuneNotes",
+      "source": "랠리 타이어에 V8 스왑해서 자연흡기됨 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "f45019-b600",
+      "field": "tuneNotes",
+      "source": "그냥 극강의 오프로드 튜닝 / 7200cc V8 Racing 엔진 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "arx18-S1800",
+      "field": "tuneNotes",
+      "source": "랠리 타이어 / 개쩌는 엔진 / 다운포스 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "f45019-a700",
+      "field": "tuneNotes",
+      "source": "그냥 극강의 오프로드 튜닝 / 7200cc V8 Racing 엔진에다가 트윈터보 / 논 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "stagea97-A700",
+      "field": "tuneNotes",
+      "source": "하이캠 / 오프로드 타이어 / 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -847,6 +1261,12 @@
       "id": "celica94-C500-1",
       "field": "tuneNotes",
       "source": "2400cc 수평대향 4기통에 원심형 슈퍼차저 얹고 에어로로 조정한 다음에 오프로드 겸하는 LSD 세팅까지 먹임"
+    },
+    {
+      "dataset": "cars",
+      "id": "f15023-B600",
+      "field": "tuneNotes",
+      "source": "차동장치를 뒤쪽 6으로 밀음/오프로드 특화 / 논 에어로"
     },
     {
       "dataset": "weekly",
