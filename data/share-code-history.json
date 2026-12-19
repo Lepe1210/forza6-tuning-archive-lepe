@@ -3433,6 +3433,15 @@
       ]
     },
     {
+      "carId": "stinglaycoupe20-S1800-1",
+      "manufacturer": "Chevrolet",
+      "carName": "Corvette Stinglay Coupe 2020",
+      "currentCode": "121208780",
+      "codes": [
+        "121208780"
+      ]
+    },
+    {
       "carId": "stis20919-a700",
       "manufacturer": "Subaru",
       "carName": "STI S209 2019",
@@ -3772,12 +3781,48 @@
       ]
     },
     {
+      "carId": "z0615-S1800",
+      "manufacturer": "Chevrolet",
+      "carName": "Corvette Z06 2015",
+      "currentCode": "694314162",
+      "codes": [
+        "694314162"
+      ]
+    },
+    {
+      "carId": "z0623-S1800-1",
+      "manufacturer": "Chevrolet",
+      "carName": "Corvette Z06 2023",
+      "currentCode": "599164438",
+      "codes": [
+        "599164438"
+      ]
+    },
+    {
       "carId": "zonda09-s2900",
       "manufacturer": "Pagani",
       "carName": "Zonda R 2009",
       "currentCode": "164755436",
       "codes": [
         "164755436"
+      ]
+    },
+    {
+      "carId": "zr119-S1800-1",
+      "manufacturer": "Chevrolet",
+      "carName": "Corvette ZR1 2019",
+      "currentCode": "675329488",
+      "codes": [
+        "675329488"
+      ]
+    },
+    {
+      "carId": "zr195-A700",
+      "manufacturer": "Chevrolet",
+      "carName": "Corvette ZR-1 1995",
+      "currentCode": "180613785",
+      "codes": [
+        "180613785"
       ]
     },
     {
