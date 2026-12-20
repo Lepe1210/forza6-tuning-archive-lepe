@@ -5,8 +5,8 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1120,
-      "sourceHash": "44a6dda7a60f5e0bad807edef8592baa9280a3d73b1eb50915c1240465695e65",
-      "pendingCount": 211
+      "sourceHash": "0a93b1619ca492e526a5de72e8bb4ff54a9108b012dbe2dfeae354ec2c9eb262",
+      "pendingCount": 213
     },
     {
       "name": "weekly",
@@ -67,6 +67,18 @@
       "id": "nsx22-S1800",
       "field": "tuneNotes",
       "source": "5.2L V10 / 에어로 조정 / 세미 슬릭 타이어 / 와이드바디"
+    },
+    {
+      "dataset": "cars",
+      "id": "zonda09-s2900",
+      "field": "summary",
+      "source": "리메이크 / 다운그레이드 사양 / 차가 청개구리 기질이 있음 운전자가 No라고 해도 차는 Yes를 보여주고 운전자가 Yes라고 말해도 차는 No를 보여줌"
+    },
+    {
+      "dataset": "cars",
+      "id": "zonda09-s2900",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 에어로 조정 / 8단"
     },
     {
       "dataset": "cars",
