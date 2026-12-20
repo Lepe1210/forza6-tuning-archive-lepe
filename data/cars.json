@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "m60010-S2900",
+    "manufacturer": "Noble",
+    "carName": "M600 2010",
+    "className": "S2 900",
+    "carType": "레트로 슈퍼카",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "원래 S1 으로 하려 했는데 실패해서 S2행",
+    "power": "850hp",
+    "weight": "1105kg",
+    "lateralG": "2.4G",
+    "shareCode": "449242342",
+    "summary": "리메이크 / 뭔가 코닉세그랑 존다 중간 쯤 되는 애매한 포지션에서 영국스러움을 보여줌 / 영국산 서스는 뭔가 기묘함",
+    "tuneNotes": "7200cc V8 Racing 엔진 / 에어로 조정 / 슬릭 타이어",
+    "updatedAt": "2026-12-20",
+    "testTrackBTime": "1:11.998",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "z0615-S1800",
     "manufacturer": "Chevrolet",
     "carName": "Corvette Z06 2015",
@@ -5034,7 +5054,7 @@
     "lateralG": "2.4G",
     "shareCode": "830355237",
     "summary": "무슨 25년도 페라리처럼 허구한 날 LICO 쳐 해야하는 차가 나올 뻔 했는데 영혼부터 뜯어고쳐서 살리는데 성공했음 아마도 이 정도면 대충 26년도 레드불 정도는 하는 듯",
-    "tuneNotes": "슬릭에 트윈터보? 네? 그리고 그 누구보다 레드불 데칼이 잘 어울림",
+    "tuneNotes": "슬릭에 트윈터보? 네? 그리고 그 누구보다 레드불 데칼이 잘 어울림 / 기록재측정 261218",
     "updatedAt": "2026-06-30",
     "testTrackBTime": "1:11.993",
     "testTrackCTime": ""
@@ -5298,26 +5318,6 @@
     "updatedAt": "2026-06-24",
     "testTrackBTime": "1:40.846",
     "testTrackCTime": "0:60.000"
-  },
-  {
-    "eventTitle": "",
-    "id": "m60010-S2900",
-    "manufacturer": "Noble",
-    "carName": "M600 2010",
-    "className": "S2 900",
-    "carType": "레트로 슈퍼카",
-    "drive": "RWD",
-    "category": "온로드",
-    "concept": "원래 S1 으로 하려 했는데 실패해서 S2행",
-    "power": "840hp",
-    "weight": "1110kg",
-    "lateralG": "2.4G",
-    "shareCode": "146411426",
-    "summary": "지극히 영국스러운 녀석",
-    "tuneNotes": "상당히 민감하고 빠르고 골때림",
-    "updatedAt": "2026-06-23",
-    "testTrackBTime": "1:17.656",
-    "testTrackCTime": ""
   },
   {
     "eventTitle": "",
