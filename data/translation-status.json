@@ -5,8 +5,8 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1120,
-      "sourceHash": "bcfce92a45cdb411c61b23c93ae3e90cbff498a9e62ab043992974861187630a",
-      "pendingCount": 208
+      "sourceHash": "44a6dda7a60f5e0bad807edef8592baa9280a3d73b1eb50915c1240465695e65",
+      "pendingCount": 211
     },
     {
       "name": "weekly",
@@ -49,6 +49,24 @@
       "id": "m60010-S2900",
       "field": "tuneNotes",
       "source": "7200cc V8 Racing 엔진 / 에어로 조정 / 슬릭 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "nsx22-S1800",
+      "field": "concept",
+      "source": "로봇 잡으면 공짜로 주니까 만듬 / 근데 차가 별로 좋지 않음"
+    },
+    {
+      "dataset": "cars",
+      "id": "nsx22-S1800",
+      "field": "summary",
+      "source": "2차 리메이크 / 아니 이거 진짜 차를 잘못만든 거 같음 하자가 이렇게 많은 건 당황스러움"
+    },
+    {
+      "dataset": "cars",
+      "id": "nsx22-S1800",
+      "field": "tuneNotes",
+      "source": "5.2L V10 / 에어로 조정 / 세미 슬릭 타이어 / 와이드바디"
     },
     {
       "dataset": "cars",
