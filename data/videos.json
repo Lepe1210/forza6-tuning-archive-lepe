@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "Z55MF8Z8IOw",
+      "title": "[Forza Horizon 6] R급 코너링에 S1급 가속력, 그런데 S2 전륜입니다 [한/영 CC]",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "shareCodes": [
+        "980042477"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "jb5ym2XxVCg",
       "title": "MF 고스트에 WTAC 머신으로 출전한다면? [Forza Horizon 6] [한/영 CC]",
       "publishedAt": "2026-12-18T00:00:00Z",
@@ -427,5 +438,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-19T14:38:48.752053Z"
+  "updatedAt": "2026-12-20T07:05:14.712841Z"
 }
