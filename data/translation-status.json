@@ -5,8 +5,8 @@
       "name": "cars",
       "state": "checked",
       "textFields": 1120,
-      "sourceHash": "bd0f70aef950ec23a70e305369dcbbc6c6d064091baa94e466fcc1e06dd5e6f0",
-      "pendingCount": 205
+      "sourceHash": "bcfce92a45cdb411c61b23c93ae3e90cbff498a9e62ab043992974861187630a",
+      "pendingCount": 208
     },
     {
       "name": "weekly",
@@ -38,6 +38,18 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "m60010-S2900",
+      "field": "summary",
+      "source": "리메이크 / 뭔가 코닉세그랑 존다 중간 쯤 되는 애매한 포지션에서 영국스러움을 보여줌 / 영국산 서스는 뭔가 기묘함"
+    },
+    {
+      "dataset": "cars",
+      "id": "m60010-S2900",
+      "field": "tuneNotes",
+      "source": "7200cc V8 Racing 엔진 / 에어로 조정 / 슬릭 타이어"
+    },
     {
       "dataset": "cars",
       "id": "z0615-S1800",
@@ -1195,6 +1207,12 @@
       "id": "brocky17-A700",
       "field": "tuneNotes",
       "source": "7200cc V8에 경량화를 안 해버림 / 논 에어로 / 오프로드 타이어"
+    },
+    {
+      "dataset": "cars",
+      "id": "atom13-s2900",
+      "field": "tuneNotes",
+      "source": "슬릭에 트윈터보? 네? 그리고 그 누구보다 레드불 데칼이 잘 어울림 / 기록재측정 261218"
     },
     {
       "dataset": "cars",
