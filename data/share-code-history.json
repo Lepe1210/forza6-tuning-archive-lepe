@@ -3598,6 +3598,15 @@
       ]
     },
     {
+      "carId": "venomgt12-s1800",
+      "manufacturer": "Hennessy",
+      "carName": "Venom GT 2012",
+      "currentCode": "899843128",
+      "codes": [
+        "899843128"
+      ]
+    },
+    {
       "carId": "viper08-s1800",
       "manufacturer": "Dodge",
       "carName": "Viper SRT-10 ACR 2008",

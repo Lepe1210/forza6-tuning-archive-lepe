@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "venomgt12-s1800",
+    "manufacturer": "Hennessy",
+    "carName": "Venom GT 2012",
+    "className": "S1 800",
+    "carType": "하이퍼카",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "시청자 추천 튜닝 의뢰",
+    "power": "850hp",
+    "weight": "1209kg",
+    "lateralG": "2.1G",
+    "shareCode": "899843128",
+    "summary": "R급 가속과 S1급 코너링을 가져서 S2니까... 그냥 S1으로 내리죠?",
+    "tuneNotes": "다운그레이드 / 7.2 V8 Racing / 드리프트 타이어 / 에어로 조정",
+    "updatedAt": "2026-12-22",
+    "testTrackBTime": "1:19.625",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "m60010-S2900",
     "manufacturer": "Noble",
     "carName": "M600 2010",
