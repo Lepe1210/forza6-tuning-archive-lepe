@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1120,
-      "sourceHash": "0a93b1619ca492e526a5de72e8bb4ff54a9108b012dbe2dfeae354ec2c9eb262",
-      "pendingCount": 213
+      "textFields": 1123,
+      "sourceHash": "f044adcb478003d622f09578a55fc746d2e1a330f92724fb37557a587819d817",
+      "pendingCount": 216
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "venomgt12-s1800",
+      "field": "concept",
+      "source": "시청자 추천 튜닝 의뢰"
+    },
+    {
+      "dataset": "cars",
+      "id": "venomgt12-s1800",
+      "field": "summary",
+      "source": "R급 가속과 S1급 코너링을 가져서 S2니까... 그냥 S1으로 내리죠?"
+    },
+    {
+      "dataset": "cars",
+      "id": "venomgt12-s1800",
+      "field": "tuneNotes",
+      "source": "다운그레이드 / 7.2 V8 Racing / 드리프트 타이어 / 에어로 조정"
+    },
     {
       "dataset": "cars",
       "id": "m60010-S2900",
