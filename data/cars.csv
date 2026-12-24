@@ -1,4 +1,5 @@
 id,manufacturer,carName,className,carType,drive,category,shareCode,power,weight,lateralG,concept,summary,tuneNotes,updatedAt,testTrackATime,testTrackBTime,testTrackCTime,19열
+corvette42767-B600,Chevrolet,Corvette Singray 427 1967,B 600,클래식 머슬,RWD,온로드,546 385 631,479hp,1233kg,1.4G,이게 자동차지,마실용 순정(purist) 튜닝,경량화 / 빈티지 백테 타이어,2026-12-24,,,,
 venomgt12-s1800,Hennessy,Venom GT 2012,S1 800,하이퍼카,RWD,온로드,899 843 128,850hp,1209kg,2.1G,시청자 추천 튜닝 의뢰,R급 가속과 S1급 코너링을 가져서 S2니까... 그냥 S1으로 내리죠?,다운그레이드 / 7.2 V8 Racing / 드리프트 타이어 / 에어로 조정,2026-12-22,,1:19.625,,
 m60010-S2900,Noble,M600 2010,S2 900,레트로 슈퍼카,RWD,온로드,449 242 342,850hp,1105kg,2.4G,원래 S1 으로 하려 했는데 실패해서 S2행,리메이크 / 뭔가 코닉세그랑 존다 중간 쯤 되는 애매한 포지션에서 영국스러움을 보여줌 / 영국산 서스는 뭔가 기묘함,7200cc V8 Racing 엔진 / 에어로 조정 / 슬릭 타이어,2026-12-20,,1:11.998,,
 nsx22-S1800,Acura,NSX Type S 2022,S1 800,모던 슈퍼카,4WD,온로드,110 028 485,700hp,1394kg,2.1G,로봇 잡으면 공짜로 주니까 만듬 / 근데 차가 별로 좋지 않음,2차 리메이크 / 아니 이거 진짜 차를 잘못만든 거 같음 하자가 이렇게 많은 건 당황스러움,5.2L V10 / 에어로 조정 / 세미 슬릭 타이어 / 와이드바디,2026-12-20,,1:20.564,,

@@ -1419,6 +1419,15 @@
       ]
     },
     {
+      "carId": "corvette42767-B600",
+      "manufacturer": "Chevrolet",
+      "carName": "Corvette Singray 427 1967",
+      "currentCode": "546385631",
+      "codes": [
+        "546385631"
+      ]
+    },
+    {
       "carId": "corvettecoupe20-S1800",
       "manufacturer": "Chevrolet",
       "carName": "Corvette Stingray Coupe 2020",

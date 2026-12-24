@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "corvette42767-B600",
+    "manufacturer": "Chevrolet",
+    "carName": "Corvette Singray 427 1967",
+    "className": "B 600",
+    "carType": "클래식 머슬",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "이게 자동차지",
+    "power": "479hp",
+    "weight": "1233kg",
+    "lateralG": "1.4G",
+    "shareCode": "546385631",
+    "summary": "마실용 순정(purist) 튜닝",
+    "tuneNotes": "경량화 / 빈티지 백테 타이어",
+    "updatedAt": "2026-12-24",
+    "testTrackBTime": "",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "venomgt12-s1800",
     "manufacturer": "Hennessy",
     "carName": "Venom GT 2012",
