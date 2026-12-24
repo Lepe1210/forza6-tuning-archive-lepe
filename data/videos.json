@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "skjIAob_CiM",
+      "title": "[Forza Horizon 6] 코드라이버 결근 [한/영 CC]",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "shareCodes": [
+        "146082061"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "ATOfoA1HXgc",
       "title": "[Forza Horizon 6] 인테그라 의문의 1패 [한/영 CC]",
       "publishedAt": "2026-12-22T00:00:00Z",
@@ -460,5 +471,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-23T10:54:18.788930Z"
+  "updatedAt": "2026-12-24T03:41:47.648626Z"
 }
