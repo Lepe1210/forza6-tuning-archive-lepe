@@ -4,23 +4,23 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1123,
-      "sourceHash": "f044adcb478003d622f09578a55fc746d2e1a330f92724fb37557a587819d817",
-      "pendingCount": 216
+      "textFields": 1126,
+      "sourceHash": "b7c5185656660e3766df052acf41b5a8b76de7a327a3293b5ee5378b81282eb5",
+      "pendingCount": 219
     },
     {
       "name": "weekly",
       "state": "checked",
-      "textFields": 21,
-      "sourceHash": "8831a9cd3f55d2f305ce7ab291f4ec7727e2f4c1b90edf5476022d43765c32c2",
-      "pendingCount": 16
+      "textFields": 15,
+      "sourceHash": "2ec8a18d9146a9829f803a0dc2dcc087f6521a92e9cdb3e617c00b3f20ad1084",
+      "pendingCount": 9
     },
     {
       "name": "past",
       "state": "checked",
-      "textFields": 516,
-      "sourceHash": "eab212ad5c0d53697934daf7da524045a5b36ab1dfea0a15155bec80c5f13db0",
-      "pendingCount": 62
+      "textFields": 531,
+      "sourceHash": "25c5a84f8e2a59f88b5eeb52af47e1dfd95665b8f9612866bd83137100cca432",
+      "pendingCount": 67
     },
     {
       "name": "rivals",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "corvette42767-B600",
+      "field": "concept",
+      "source": "이게 자동차지"
+    },
+    {
+      "dataset": "cars",
+      "id": "corvette42767-B600",
+      "field": "summary",
+      "source": "마실용 순정(purist) 튜닝"
+    },
+    {
+      "dataset": "cars",
+      "id": "corvette42767-B600",
+      "field": "tuneNotes",
+      "source": "경량화 / 빈티지 백테 타이어"
+    },
     {
       "dataset": "cars",
       "id": "venomgt12-s1800",
@@ -1336,99 +1354,57 @@
     },
     {
       "dataset": "weekly",
-      "id": "lanevox08-A700",
+      "id": "celicassII03-B600",
       "field": "summary",
-      "source": "도전 / 미츠비시 B600"
+      "source": "도전 / 로드 레이싱 / 도요타 B600"
     },
     {
       "dataset": "weekly",
-      "id": "lanevox08-A700",
+      "id": "f45019-b600",
+      "field": "summary",
+      "source": "크로스컨트리 픽업 4*4 B600 / 늘 먹던 맛"
+    },
+    {
+      "dataset": "weekly",
+      "id": "f45019-b600",
       "field": "tuneNotes",
-      "source": "와이드바디 / 4G63에 원심형 슈퍼차저"
+      "source": "그냥 극강의 오프로드 튜닝 / 7200cc V8 Racing 엔진 / 논 에어로"
     },
     {
       "dataset": "weekly",
-      "id": "wrangler12-b600",
+      "id": "m308-A700",
       "field": "summary",
-      "source": "시즌 페스티벌 1 / 전체 AWD B600"
+      "source": "스트리트 BMW A700 / 약간의 언더 세팅"
     },
     {
       "dataset": "weekly",
-      "id": "taxi05-B600",
+      "id": "stagea97-b600",
+      "field": "summary",
+      "source": "PR스턴트 3종 올인원 / 일본 B600"
+    },
+    {
+      "dataset": "weekly",
+      "id": "stagea97-b600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 기본 엔진 / 의외로 롤케이지 달아서 안정적인 차량 거동 / 에어로 조정"
+    },
+    {
+      "dataset": "weekly",
+      "id": "rx-7-s1800-season",
       "field": "concept",
-      "source": "약간 프랑스 영화 택시4 일판?"
+      "source": "원래 완간 전시관에 있던 녀석임"
     },
     {
       "dataset": "weekly",
-      "id": "taxi05-B600",
+      "id": "rx-7-s1800-season",
       "field": "summary",
-      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 리어 흐르는 거 주의하시고 상점차 용도 / 알테자 차량 있으면 그 차가 훨씬 나음"
+      "source": "드리프트 어택 마츠다 S1800 / 원래 컨셉 튜닝 차량인데 이번에 끌고 들어옴"
     },
     {
       "dataset": "weekly",
-      "id": "taxi05-B600",
+      "id": "rx-7-s1800-season",
       "field": "tuneNotes",
-      "source": "2400cc F4 / 원심형 슈퍼차저 / 에어로 장착 / 랠리 타이어"
-    },
-    {
-      "dataset": "weekly",
-      "id": "is200-b600",
-      "field": "concept",
-      "source": "모스트원티드에 나왔던 Taz 컨셉의 스트리트 레이서"
-    },
-    {
-      "dataset": "weekly",
-      "id": "is200-b600",
-      "field": "summary",
-      "source": "시즌 페스티벌 2 / 레트로 슈퍼세단 B600 / 상점차가 아니라서 이거 없으면 택시로"
-    },
-    {
-      "dataset": "weekly",
-      "id": "is200-b600",
-      "field": "tuneNotes",
-      "source": "포르자 에어로 / 보어업 / 19인치 휠 / 로드 타이어"
-    },
-    {
-      "dataset": "weekly",
-      "id": "chevelle70-c500",
-      "field": "concept",
-      "source": "이쪽 계열 하나도 튜닝 안 했길래 일단 해봄"
-    },
-    {
-      "dataset": "weekly",
-      "id": "chevelle70-c500",
-      "field": "summary",
-      "source": "PR 스턴트 3종 올인원 / 클래식 머슬 C500 / 스피드존 할 때 조금만 안전하게 하면 됨"
-    },
-    {
-      "dataset": "weekly",
-      "id": "chevelle70-c500",
-      "field": "tuneNotes",
-      "source": "순정 타이어 폭 확대 / 에어로"
-    },
-    {
-      "dataset": "weekly",
-      "id": "coopergp21-b600",
-      "field": "concept",
-      "source": "신엔진 들어왔다길래 모르겠다 하고 일단 얹음"
-    },
-    {
-      "dataset": "weekly",
-      "id": "coopergp21-b600",
-      "field": "summary",
-      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 이게 상점차가 아니라서 상점차는 아우디로"
-    },
-    {
-      "dataset": "weekly",
-      "id": "coopergp21-b600",
-      "field": "tuneNotes",
-      "source": "1800cc I4 원심형 슈퍼차저 / 드리프트 타이어 / 그냥 리어 흐르지 않게 뒤를 받쳐주는 약 언더 세팅"
-    },
-    {
-      "dataset": "weekly",
-      "id": "rs311-b600",
-      "field": "summary",
-      "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 상점용인데 차 성능은 미니가 훨씬 좋음"
+      "source": "폭발적 500마력 터보엔진"
     },
     {
       "dataset": "past",
@@ -1801,6 +1777,36 @@
       "id": "rs311-b600-season-202612w4",
       "field": "summary",
       "source": "PR 타임어택 2종 / 슈퍼 핫 해치 B600 / 상점용인데 차 성능은 위에 미니가 훨씬 좋음"
+    },
+    {
+      "dataset": "past",
+      "id": "f45019-b600-season-202612w5",
+      "field": "tuneNotes",
+      "source": "그냥 극강의 오프로드 튜닝 / 7200cc V8 Racing 엔진 / 논 에어로"
+    },
+    {
+      "dataset": "past",
+      "id": "stagea97-b600-season-202612w5",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 기본 엔진 / 의외로 롤케이지 달아서 안정적인 차량 거동 / 에어로 조정"
+    },
+    {
+      "dataset": "past",
+      "id": "rx-7-s1800-season-season-202612w5",
+      "field": "concept",
+      "source": "원래 완간 전시관에 있던 녀석임"
+    },
+    {
+      "dataset": "past",
+      "id": "rx-7-s1800-season-season-202612w5",
+      "field": "summary",
+      "source": "드리프트 어택 마츠다 S1800 / 원래 컨셉 튜닝 차량인데 이번에 끌고 들어옴"
+    },
+    {
+      "dataset": "past",
+      "id": "rx-7-s1800-season-season-202612w5",
+      "field": "tuneNotes",
+      "source": "폭발적 500마력 터보엔진"
     },
     {
       "dataset": "rivals",
