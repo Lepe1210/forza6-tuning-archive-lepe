@@ -12,15 +12,15 @@
       "name": "weekly",
       "state": "checked",
       "textFields": 15,
-      "sourceHash": "2ec8a18d9146a9829f803a0dc2dcc087f6521a92e9cdb3e617c00b3f20ad1084",
+      "sourceHash": "09b4bef4090e4e94cb906c4f5be890c3a50c765676cdb728538931010b82010d",
       "pendingCount": 9
     },
     {
       "name": "past",
       "state": "checked",
       "textFields": 531,
-      "sourceHash": "25c5a84f8e2a59f88b5eeb52af47e1dfd95665b8f9612866bd83137100cca432",
-      "pendingCount": 67
+      "sourceHash": "fbfcd7a07cc7eac4a563d7a78a71f17856fe31236f769c0b7ff59157e76f01f0",
+      "pendingCount": 68
     },
     {
       "name": "rivals",
@@ -1372,9 +1372,9 @@
     },
     {
       "dataset": "weekly",
-      "id": "m308-A700",
+      "id": "m308-a700",
       "field": "summary",
-      "source": "스트리트 BMW A700 / 약간의 언더 세팅"
+      "source": "스트리트 BMW A700"
     },
     {
       "dataset": "weekly",
@@ -1783,6 +1783,12 @@
       "id": "f45019-b600-season-202612w5",
       "field": "tuneNotes",
       "source": "그냥 극강의 오프로드 튜닝 / 7200cc V8 Racing 엔진 / 논 에어로"
+    },
+    {
+      "dataset": "past",
+      "id": "m308-a700",
+      "field": "summary",
+      "source": "스트리트 BMW A700"
     },
     {
       "dataset": "past",
