@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "JIBR9Nl0qHY",
+      "title": "[Forza Horizon 6] 이달의 우수사원 [한/영 CC]",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "shareCodes": [
+        "899843128"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "skjIAob_CiM",
       "title": "[Forza Horizon 6] 코드라이버 결근 [한/영 CC]",
       "publishedAt": "2026-12-23T00:00:00Z",
@@ -49,22 +60,22 @@
       "hasBilingualCC": true
     },
     {
-      "id": "r99uh7tRT-A",
-      "title": "[Forza Horizon 6] 네가 미끄러지는 것을 윤허하지 아니하였다 [한/영 CC]",
-      "publishedAt": "2026-12-18T03:00:24Z",
+      "id": "jb5ym2XxVCg",
+      "title": "MF 고스트에 WTAC 머신으로 출전한다면? [Forza Horizon 6] [한/영 CC]",
+      "publishedAt": "2026-12-18T00:00:00Z",
       "shareCodes": [
-        "240957225"
+        "963342479"
       ],
       "carLabel": "",
       "classLabel": "",
       "hasBilingualCC": true
     },
     {
-      "id": "jb5ym2XxVCg",
-      "title": "MF 고스트에 WTAC 머신으로 출전한다면? [Forza Horizon 6] [한/영 CC]",
-      "publishedAt": "2026-12-18T00:00:00Z",
+      "id": "r99uh7tRT-A",
+      "title": "[Forza Horizon 6] 네가 미끄러지는 것을 윤허하지 아니하였다 [한/영 CC]",
+      "publishedAt": "2026-12-17T00:00:00Z",
       "shareCodes": [
-        "963342479"
+        "240957225"
       ],
       "carLabel": "",
       "classLabel": "",
@@ -471,5 +482,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-24T23:46:14.105306Z"
+  "updatedAt": "2026-12-25T06:57:17.258054Z"
 }
