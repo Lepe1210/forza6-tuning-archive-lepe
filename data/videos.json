@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "Kn-remddEKU",
+      "title": "[Forza Horizon 6] 얘가 왜 1등? [한/영 CC]",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "shareCodes": [
+        "166025460"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "JIBR9Nl0qHY",
       "title": "[Forza Horizon 6] 이달의 우수사원 [한/영 CC]",
       "publishedAt": "2026-12-24T00:00:00Z",
@@ -482,5 +493,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-25T06:57:17.258054Z"
+  "updatedAt": "2026-12-26T09:03:31.929969Z"
 }
