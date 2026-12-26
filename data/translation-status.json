@@ -3,7 +3,10 @@
   "sources": [
     {
       "name": "cars",
-      "state": "unavailable"
+      "state": "checked",
+      "textFields": 1126,
+      "sourceHash": "b7c5185656660e3766df052acf41b5a8b76de7a327a3293b5ee5378b81282eb5",
+      "pendingCount": 219
     },
     {
       "name": "weekly",
