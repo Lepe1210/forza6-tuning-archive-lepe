@@ -2165,6 +2165,15 @@
       ]
     },
     {
+      "carId": "grsupra20-a700",
+      "manufacturer": "Toyota",
+      "carName": "GR Supra 2020",
+      "currentCode": "109523649",
+      "codes": [
+        "109523649"
+      ]
+    },
+    {
       "carId": "gt05-S1800",
       "manufacturer": "Ford",
       "carName": "GT 2005",

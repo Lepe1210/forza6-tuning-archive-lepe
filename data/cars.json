@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "grsupra20-a700",
+    "manufacturer": "Toyota",
+    "carName": "GR Supra 2020",
+    "className": "A 700",
+    "carType": "모던 스포츠카",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "슈퍼 6000 클래스에서 뛰는 수프라 고증",
+    "power": "460hp",
+    "weight": "1383kg",
+    "lateralG": "1.9G",
+    "shareCode": "109523649",
+    "summary": "직선은 상당히 모자라긴 한데 진짜 안정적인 코너링이 저점 보장을 강하게 해줌 / 근데 브레이크 밟으면 뒤가 살짝 뜨는 듯",
+    "tuneNotes": "6.2L V8 LS엔진 스왑 / 와이드 바디 / 에어로 조정 / 드리프트 타이어 / 롤케이지 / 앞뒤 305mm",
+    "updatedAt": "2026-12-27",
+    "testTrackBTime": "1:29.320",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "corvette42767-B600",
     "manufacturer": "Chevrolet",
     "carName": "Corvette Singray 427 1967",
