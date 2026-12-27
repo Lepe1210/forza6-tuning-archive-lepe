@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "doNh-W2-_qg",
+      "title": "[Forza Horizon 6] 운동하는 돼지 [한/영 CC]",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "shareCodes": [
+        "166165618"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "Kn-remddEKU",
       "title": "[Forza Horizon 6] 얘가 왜 1등? [한/영 CC]",
       "publishedAt": "2026-12-25T00:00:00Z",
@@ -493,5 +504,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-26T09:03:31.929969Z"
+  "updatedAt": "2026-12-27T19:08:42.777907Z"
 }
