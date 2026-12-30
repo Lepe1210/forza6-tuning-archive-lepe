@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "f8024-s2900",
+    "manufacturer": "Ferrari",
+    "carName": "F80 2024",
+    "className": "S2 900",
+    "carType": "하이퍼카",
+    "drive": "4WD",
+    "category": "온로드",
+    "concept": "유튜브 시청자 추천",
+    "power": "963hp",
+    "weight": "1527kg",
+    "lateralG": "2.4G",
+    "shareCode": "101979759",
+    "summary": "차가 뭔가 낭창거리는데 그냥 물고기 처럼 나감",
+    "tuneNotes": "라페라리 엔진 스왑 / 자연흡기 / 에어로 조정 / 드리프트 타이어",
+    "updatedAt": "2026-12-30",
+    "testTrackBTime": "1:11.222",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "grsupra20-a700",
     "manufacturer": "Toyota",
     "carName": "GR Supra 2020",

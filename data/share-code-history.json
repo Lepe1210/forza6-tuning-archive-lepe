@@ -1929,6 +1929,15 @@
       ]
     },
     {
+      "carId": "f8024-s2900",
+      "manufacturer": "Ferrari",
+      "carName": "F80 2024",
+      "currentCode": "101979759",
+      "codes": [
+        "101979759"
+      ]
+    },
+    {
       "carId": "f8tributo19-S1800",
       "manufacturer": "Ferrari",
       "carName": "F8 Tributo 2019",
