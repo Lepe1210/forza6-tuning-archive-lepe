@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1129,
-      "sourceHash": "cc5f846972a09d65828f3b12dba603d60efe905c9413599d1d46221dcdb6702c",
-      "pendingCount": 222
+      "textFields": 1132,
+      "sourceHash": "1db66f1bfe3694f30d8e543ebab23976076d86c787b7d583e6084b70dd571ba8",
+      "pendingCount": 225
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "f8024-s2900",
+      "field": "concept",
+      "source": "유튜브 시청자 추천"
+    },
+    {
+      "dataset": "cars",
+      "id": "f8024-s2900",
+      "field": "summary",
+      "source": "차가 뭔가 낭창거리는데 그냥 물고기 처럼 나감"
+    },
+    {
+      "dataset": "cars",
+      "id": "f8024-s2900",
+      "field": "tuneNotes",
+      "source": "라페라리 엔진 스왑 / 자연흡기 / 에어로 조정 / 드리프트 타이어"
+    },
     {
       "dataset": "cars",
       "id": "grsupra20-a700",
