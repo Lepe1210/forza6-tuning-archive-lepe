@@ -12,15 +12,15 @@
       "name": "weekly",
       "state": "checked",
       "textFields": 15,
-      "sourceHash": "09b4bef4090e4e94cb906c4f5be890c3a50c765676cdb728538931010b82010d",
-      "pendingCount": 9
+      "sourceHash": "b5104dfbf74b52cf0a7fb49b517a83cb721a5c2c409726f8bc224834d2c2b221",
+      "pendingCount": 8
     },
     {
       "name": "past",
       "state": "checked",
-      "textFields": 531,
-      "sourceHash": "fbfcd7a07cc7eac4a563d7a78a71f17856fe31236f769c0b7ff59157e76f01f0",
-      "pendingCount": 68
+      "textFields": 546,
+      "sourceHash": "47ea8d94ce5a925bf783a07fdef00a348037adda71c508d3e36b3bdff82718ac",
+      "pendingCount": 76
     },
     {
       "name": "rivals",
@@ -1390,57 +1390,51 @@
     },
     {
       "dataset": "weekly",
-      "id": "celicassII03-B600",
-      "field": "summary",
-      "source": "도전 / 로드 레이싱 / 도요타 B600"
-    },
-    {
-      "dataset": "weekly",
-      "id": "f45019-b600",
-      "field": "summary",
-      "source": "크로스컨트리 픽업 4*4 B600 / 늘 먹던 맛"
-    },
-    {
-      "dataset": "weekly",
-      "id": "f45019-b600",
-      "field": "tuneNotes",
-      "source": "그냥 극강의 오프로드 튜닝 / 7200cc V8 Racing 엔진 / 논 에어로"
-    },
-    {
-      "dataset": "weekly",
-      "id": "m308-a700",
-      "field": "summary",
-      "source": "스트리트 BMW A700"
-    },
-    {
-      "dataset": "weekly",
-      "id": "stagea97-b600",
-      "field": "summary",
-      "source": "PR스턴트 3종 올인원 / 일본 B600"
-    },
-    {
-      "dataset": "weekly",
-      "id": "stagea97-b600",
-      "field": "tuneNotes",
-      "source": "오프로드 타이어 / 기본 엔진 / 의외로 롤케이지 달아서 안정적인 차량 거동 / 에어로 조정"
-    },
-    {
-      "dataset": "weekly",
-      "id": "rx-7-s1800-season",
+      "id": "gallardolp57012-A700",
       "field": "concept",
-      "source": "원래 완간 전시관에 있던 녀석임"
+      "source": "언더스티어 성향인데 간헐적으로 오버스티어가 튀어나올 수 있음"
     },
     {
       "dataset": "weekly",
-      "id": "rx-7-s1800-season",
+      "id": "gallardolp57012-A700",
       "field": "summary",
-      "source": "드리프트 어택 마츠다 S1800 / 원래 컨셉 튜닝 차량인데 이번에 끌고 들어옴"
+      "source": "모던 슈퍼카 A700 / 로드 / 도전"
     },
     {
       "dataset": "weekly",
-      "id": "rx-7-s1800-season",
+      "id": "gallardolp57012-A700",
       "field": "tuneNotes",
-      "source": "폭발적 500마력 터보엔진"
+      "source": "경량화 / 드리프트 타이어 / 에어로 / CSC"
+    },
+    {
+      "dataset": "weekly",
+      "id": "s80070-c500",
+      "field": "summary",
+      "source": "1970년대 차량 C500 / 로드"
+    },
+    {
+      "dataset": "weekly",
+      "id": "galant92-c500",
+      "field": "summary",
+      "source": "레트로 랠리 C500 / 랠리"
+    },
+    {
+      "dataset": "weekly",
+      "id": "galant92-c500",
+      "field": "tuneNotes",
+      "source": "사슴벌레 얼굴 / 5ㄷ5 LSD / 4G63에 원심형 슈퍼차저 / 리어 에어로만"
+    },
+    {
+      "dataset": "weekly",
+      "id": "integra01-b600-2",
+      "field": "summary",
+      "source": "미국 B600 / 스트리트"
+    },
+    {
+      "dataset": "weekly",
+      "id": "challengersrt15-a700",
+      "field": "summary",
+      "source": "PR 스턴트 3종 올인원 / 드리프트는 4단 유지로 가다가 마지막 코너만 5단 올리면 됨"
     },
     {
       "dataset": "past",
@@ -1849,6 +1843,54 @@
       "id": "rx-7-s1800-season-season-202612w5",
       "field": "tuneNotes",
       "source": "폭발적 500마력 터보엔진"
+    },
+    {
+      "dataset": "past",
+      "id": "gallardolp57012-A700-season2701w1",
+      "field": "concept",
+      "source": "언더스티어 성향인데 간헐적으로 오버스티어가 튀어나올 수 있음"
+    },
+    {
+      "dataset": "past",
+      "id": "gallardolp57012-A700-season2701w1",
+      "field": "summary",
+      "source": "모던 슈퍼카 A700 / 로드 / 도전"
+    },
+    {
+      "dataset": "past",
+      "id": "gallardolp57012-A700-season2701w1",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 에어로 / CSC"
+    },
+    {
+      "dataset": "past",
+      "id": "s80070-c500-season2701w1",
+      "field": "summary",
+      "source": "1970년대 차량 C500 / 로드"
+    },
+    {
+      "dataset": "past",
+      "id": "galant92-c500-season2701w1",
+      "field": "summary",
+      "source": "레트로 랠리 C500 / 랠리"
+    },
+    {
+      "dataset": "past",
+      "id": "galant92-c500-season2701w1",
+      "field": "tuneNotes",
+      "source": "사슴벌레 얼굴 / 5ㄷ5 LSD / 4G63에 원심형 슈퍼차저 / 리어 에어로만"
+    },
+    {
+      "dataset": "past",
+      "id": "integra01-b600-2-season2701w1",
+      "field": "summary",
+      "source": "미국 B600 / 스트리트"
+    },
+    {
+      "dataset": "past",
+      "id": "challengersrt15-a700-season2701w1",
+      "field": "summary",
+      "source": "PR 스턴트 3종 올인원 / 드리프트는 4단 유지로 가다가 마지막 코너만 5단 올리면 됨"
     },
     {
       "dataset": "rivals",
