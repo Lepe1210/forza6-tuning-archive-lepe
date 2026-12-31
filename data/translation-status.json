@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1132,
-      "sourceHash": "1db66f1bfe3694f30d8e543ebab23976076d86c787b7d583e6084b70dd571ba8",
-      "pendingCount": 225
+      "textFields": 1135,
+      "sourceHash": "5f372501229db09fbaf9642b7d74422cd89ae4d815b44cfda211f264dc7c1678",
+      "pendingCount": 228
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "gtrblack12-A700",
+      "field": "concept",
+      "source": "최대한 언더스티어를 없애봄"
+    },
+    {
+      "dataset": "cars",
+      "id": "gtrblack12-A700",
+      "field": "summary",
+      "source": "나는 언더스티어가 싫어요"
+    },
+    {
+      "dataset": "cars",
+      "id": "gtrblack12-A700",
+      "field": "tuneNotes",
+      "source": "경량화 / 드리프트 타이어 / 3.7L V6 + CSC / 에어로"
+    },
     {
       "dataset": "cars",
       "id": "f8024-s2900",
