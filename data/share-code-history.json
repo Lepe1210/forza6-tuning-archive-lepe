@@ -2293,6 +2293,15 @@
       ]
     },
     {
+      "carId": "gtrblack12-A700",
+      "manufacturer": "Nissan",
+      "carName": "GT-R Black Edition (R35) 2012",
+      "currentCode": "384283137",
+      "codes": [
+        "384283137"
+      ]
+    },
+    {
       "carId": "gtrnismo24-S1800",
       "manufacturer": "Nissan",
       "carName": "GT-R Nismo 2024",
