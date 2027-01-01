@@ -182,6 +182,15 @@
       ]
     },
     {
+      "carId": "2cv70-c500",
+      "manufacturer": "Citroen",
+      "carName": "2CV 1970",
+      "currentCode": "315162728",
+      "codes": [
+        "315162728"
+      ]
+    },
+    {
       "carId": "2cv70-d400",
       "manufacturer": "Citroen",
       "carName": "2CV 1970",
@@ -1211,6 +1220,15 @@
       ]
     },
     {
+      "carId": "caymanwtac05-s2900",
+      "manufacturer": "Porsche",
+      "carName": "Cayman GT3 WTAC 2005",
+      "currentCode": "549491955",
+      "codes": [
+        "549491955"
+      ]
+    },
+    {
       "carId": "celica92-b600",
       "manufacturer": "Toyota",
       "carName": "Celica GT-Four ST185 1992",
@@ -1281,6 +1299,15 @@
       "currentCode": "414389028",
       "codes": [
         "414389028"
+      ]
+    },
+    {
+      "carId": "civic23-a700",
+      "manufacturer": "Honda",
+      "carName": "Civic Type R 2023",
+      "currentCode": "108077581",
+      "codes": [
+        "108077581"
       ]
     },
     {
@@ -2038,6 +2065,24 @@
       "currentCode": "825733148",
       "codes": [
         "825733148"
+      ]
+    },
+    {
+      "carId": "fpvlimited14-b600",
+      "manufacturer": "Ford",
+      "carName": "FPV Limited Edition Pursuit UTE 2014",
+      "currentCode": "161166224",
+      "codes": [
+        "161166224"
+      ]
+    },
+    {
+      "carId": "fsiquattro13-a700",
+      "manufacturer": "Audi",
+      "carName": "R8 Coupe V10 plus 5.2 FSI Quattro 2013",
+      "currentCode": "174383259",
+      "codes": [
+        "174383259"
       ]
     },
     {
@@ -2964,6 +3009,24 @@
       ]
     },
     {
+      "carId": "outback24-b600",
+      "manufacturer": "Subaru",
+      "carName": "Outback Wilderness 2024",
+      "currentCode": "116973176",
+      "codes": [
+        "116973176"
+      ]
+    },
+    {
+      "carId": "pantera84-a700",
+      "manufacturer": "De Tomaso",
+      "carName": "Pantera GT5 1984",
+      "currentCode": "142450887",
+      "codes": [
+        "142450887"
+      ]
+    },
+    {
       "carId": "pantera84-b600",
       "manufacturer": "De Tomaso",
       "carName": "Pantera GT5 1984",
@@ -3206,6 +3269,15 @@
       "currentCode": "672875221",
       "codes": [
         "672875221"
+      ]
+    },
+    {
+      "carId": "rx7trmnl86-a700",
+      "manufacturer": "Mazda",
+      "carName": "TRMNL Racing RX-7 1986",
+      "currentCode": "134186050",
+      "codes": [
+        "134186050"
       ]
     },
     {
@@ -3498,6 +3570,15 @@
       ]
     },
     {
+      "carId": "stratos74-b600",
+      "manufacturer": "Lancia",
+      "carName": "Stratos HF Sttradale 1974",
+      "currentCode": "118842146",
+      "codes": [
+        "118842146"
+      ]
+    },
+    {
       "carId": "supervan394-s1800",
       "manufacturer": "Ford",
       "carName": "Supervan 3 1994",
@@ -3513,6 +3594,15 @@
       "currentCode": "544637989",
       "codes": [
         "544637989"
+      ]
+    },
+    {
+      "carId": "suprawtac95-s1800",
+      "manufacturer": "Toyota",
+      "carName": "J&J Motorsport Supra WTAC 1995",
+      "currentCode": "128780876",
+      "codes": [
+        "128780876"
       ]
     },
     {
