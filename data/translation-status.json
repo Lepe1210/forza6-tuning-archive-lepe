@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1135,
-      "sourceHash": "5f372501229db09fbaf9642b7d74422cd89ae4d815b44cfda211f264dc7c1678",
-      "pendingCount": 228
+      "textFields": 1165,
+      "sourceHash": "67805f171fa594b5a778c5e0920256ee564221e5f1b4a83858ec8d03f6be1476",
+      "pendingCount": 259
     },
     {
       "name": "weekly",
@@ -55,6 +55,186 @@
       "id": "gtrblack12-A700",
       "field": "tuneNotes",
       "source": "경량화 / 드리프트 타이어 / 3.7L V6 + CSC / 에어로"
+    },
+    {
+      "dataset": "cars",
+      "id": "outback24-b600",
+      "field": "concept",
+      "source": "스바루의 첫 SUV인데 그냥 임프레자 늘려놓은 거임"
+    },
+    {
+      "dataset": "cars",
+      "id": "outback24-b600",
+      "field": "summary",
+      "source": "그냥 늘 타던 WRX랑 다를 바가 없음"
+    },
+    {
+      "dataset": "cars",
+      "id": "outback24-b600",
+      "field": "tuneNotes",
+      "source": "2.4 F4 원심형 슈퍼차저 / 오프로드 타이어 / 5ㄷ5 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "fpvlimited14-b600",
+      "field": "concept",
+      "source": "진짜 큰 캥거루 범퍼를 달아서 이번에는 B클래스"
+    },
+    {
+      "dataset": "cars",
+      "id": "fpvlimited14-b600",
+      "field": "summary",
+      "source": "근데 이거 생각보다 민첩해서 놀랐음"
+    },
+    {
+      "dataset": "cars",
+      "id": "fpvlimited14-b600",
+      "field": "tuneNotes",
+      "source": "캥거루 범퍼 / 6.2 V8 원심형 슈퍼차저 / 4륜 스왑 / 8단 / 오프로드 타이어 / 리어 에어로만"
+    },
+    {
+      "dataset": "cars",
+      "id": "stratos74-b600",
+      "field": "concept",
+      "source": "그 당시 전설적인 랠리 차량의 포르자 상륙"
+    },
+    {
+      "dataset": "cars",
+      "id": "stratos74-b600",
+      "field": "summary",
+      "source": "오프로드에서 엑셀 컨트롤로 귀신 같이 그립 잡는 게 참 신기한 녀석"
+    },
+    {
+      "dataset": "cars",
+      "id": "stratos74-b600",
+      "field": "tuneNotes",
+      "source": "오프로드 타이어 / 5단 기어 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "rx7trmnl86-a700",
+      "field": "concept",
+      "source": "시청자 추천 의뢰로 제작했는데 내 예상보다 훨씬 좋았던 놈"
+    },
+    {
+      "dataset": "cars",
+      "id": "rx7trmnl86-a700",
+      "field": "summary",
+      "source": "뭔가 구형 섀시의 한계는 있긴 한데 특유의 빨려 들어가는 듯한 질감이 있다고 해야하나"
+    },
+    {
+      "dataset": "cars",
+      "id": "rx7trmnl86-a700",
+      "field": "tuneNotes",
+      "source": "터보 장착 / 드리프트 타이어 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "pantera84-a700",
+      "field": "concept",
+      "source": "살짝 일부러 쉬운 슈퍼카 느낌나게 핸들링 쪽으로 투자"
+    },
+    {
+      "dataset": "cars",
+      "id": "pantera84-a700",
+      "field": "summary",
+      "source": "직선은 느린 편인데 핸들링이 좋음"
+    },
+    {
+      "dataset": "cars",
+      "id": "pantera84-a700",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "fsiquattro13-a700",
+      "field": "concept",
+      "source": "사실 필요에 의해서 만들었다가 시기를 좀 늦게 태어남"
+    },
+    {
+      "dataset": "cars",
+      "id": "fsiquattro13-a700",
+      "field": "summary",
+      "source": "언더스티어 성향이 매우 있는 편으로 S1에 있는 차보다 더 심한데 뭔가 대책은 또 없음"
+    },
+    {
+      "dataset": "cars",
+      "id": "fsiquattro13-a700",
+      "field": "tuneNotes",
+      "source": "LMS 엔진 / 드리프트 타이어 / 2ㄷ8 / 에어로 조정 / 거대한 캐비넷 / 와이드 바디"
+    },
+    {
+      "dataset": "cars",
+      "id": "2cv70-c500",
+      "field": "concept",
+      "source": "뭔가 시즌 숙제용 힙스터픽이 필요했다가 너무 좋아서 공개"
+    },
+    {
+      "dataset": "cars",
+      "id": "2cv70-c500",
+      "field": "summary",
+      "source": "차가 살짝 뒤뚱거리긴 하는데 이 정도 성능이면 용서 가능하지 않을까"
+    },
+    {
+      "dataset": "cars",
+      "id": "2cv70-c500",
+      "field": "tuneNotes",
+      "source": "원심형 슈퍼차저 / 백테 타이어 / 에어로 조정 / 윤거 증가"
+    },
+    {
+      "dataset": "cars",
+      "id": "civic23-a700",
+      "field": "concept",
+      "source": "한번도 안 해본 새로운 도전을 위해 만졌다가 하나 건짐"
+    },
+    {
+      "dataset": "cars",
+      "id": "civic23-a700",
+      "field": "summary",
+      "source": "뭔가 여러 차에서 장점과 단점을 짬뽕해왔는데 좀 극단적으로 좋기도 하고 나쁘기도 해야한다고 해야하나 말로 표현하기가 좀 어려움"
+    },
+    {
+      "dataset": "cars",
+      "id": "civic23-a700",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 순정 터보 / 에어로 조정 / 와이드 바디"
+    },
+    {
+      "dataset": "cars",
+      "id": "caymanwtac05-s2900",
+      "field": "concept",
+      "source": "WTAC 시리즈 완성하겠답시고 얘도 만졌는데 얘 왤케 빠름?"
+    },
+    {
+      "dataset": "cars",
+      "id": "caymanwtac05-s2900",
+      "field": "summary",
+      "source": "타이어가 살짝 구린 감이 있긴 한데 그냥 에어로가 통째로 눌러줌"
+    },
+    {
+      "dataset": "cars",
+      "id": "caymanwtac05-s2900",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 떡진 에어로 조정 / 자연흡기"
+    },
+    {
+      "dataset": "cars",
+      "id": "suprawtac95-s1800",
+      "field": "concept",
+      "source": "is that a supra? 인데 뭔가 좀 많이 달림"
+    },
+    {
+      "dataset": "cars",
+      "id": "suprawtac95-s1800",
+      "field": "summary",
+      "source": "후륜 그립 잡는 거는 힘들긴 한데 조절만 된다면 미친놈임"
+    },
+    {
+      "dataset": "cars",
+      "id": "suprawtac95-s1800",
+      "field": "tuneNotes",
+      "source": "드리프트 타이어 / 터보 엔진 / 떡진 에어로 조정"
     },
     {
       "dataset": "cars",
@@ -510,7 +690,7 @@
       "dataset": "cars",
       "id": "integrawtac01-S2900",
       "field": "tuneNotes",
-      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅"
+      "source": "강해진 엔진과 세미슬릭 / 좋은 하체 세팅 / 에어로 조정 / 순정 터보"
     },
     {
       "dataset": "cars",
@@ -618,7 +798,7 @@
       "dataset": "cars",
       "id": "vsport71-s1800",
       "field": "tuneNotes",
-      "source": "드리프트 타이어 / 엄청나게 눌러놓은 다운포스 / 최고속도 고작 268"
+      "source": "드리프트 타이어 / 엄청나게 눌러놓은 다운포스 / 최고속도 고작 268 / 순정 터보"
     },
     {
       "dataset": "cars",
@@ -1351,6 +1531,12 @@
       "id": "rs20085",
       "field": "tuneNotes",
       "source": "랠리 타이어에 V8 스왑해서 자연흡기됨 / 에어로 조정"
+    },
+    {
+      "dataset": "cars",
+      "id": "crxwtac90-S1800",
+      "field": "tuneNotes",
+      "source": "타이어만 스노 타이어 / 순정 터보"
     },
     {
       "dataset": "cars",
