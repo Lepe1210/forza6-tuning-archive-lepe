@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "DLfLSfcNTtA",
+      "title": "페라리 정상화 프로젝트 [포르자 호라이즌 6] [한/영 CC]",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "shareCodes": [
+        "101979759"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "Ps2yB4ovKVM",
       "title": "우당탕탕 주간숙제 2026 연말정산 [포르자 호라이즌 6]",
       "publishedAt": "2026-12-30T00:00:00Z",
@@ -531,5 +542,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2026-12-31T07:20:32.111925Z"
+  "updatedAt": "2027-01-01T11:50:13.665923Z"
 }
