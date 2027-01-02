@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "soarer2.5gtt97-A700",
+    "manufacturer": "Toyota",
+    "carName": "Soarer 2.5 GT-T 1997",
+    "className": "A 700",
+    "carType": "레트로 스포츠카",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "그래도 재미는 있다",
+    "power": "532hp",
+    "weight": "1317kg",
+    "lateralG": "1.7G",
+    "shareCode": "741964921",
+    "summary": "분명 로드 레이스용으로 만들고 있었는데 드리프트를 더 잘하는 차가 나왔다",
+    "tuneNotes": "경량화 / 스포츠 타이어 / 에어로",
+    "updatedAt": "2027-01-03",
+    "testTrackBTime": "1:31.480",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "baby64-b600",
     "manufacturer": "Datsun",
     "carName": "Baby 1964",

@@ -3462,6 +3462,15 @@
       ]
     },
     {
+      "carId": "soarer2.5gtt97-A700",
+      "manufacturer": "Toyota",
+      "carName": "Soarer 2.5 GT-T 1997",
+      "currentCode": "741964921",
+      "codes": [
+        "741964921"
+      ]
+    },
+    {
       "carId": "spa33067-a700",
       "manufacturer": "Ferrari",
       "carName": "#24 Ferrari SPA 330 P4 1967",
