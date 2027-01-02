@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1165,
-      "sourceHash": "67805f171fa594b5a778c5e0920256ee564221e5f1b4a83858ec8d03f6be1476",
-      "pendingCount": 259
+      "textFields": 1168,
+      "sourceHash": "3e3aa290b4c706eab6fb38bab4c884633f049a0852ef93f652a9602a114a60e5",
+      "pendingCount": 262
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "baby64-b600",
+      "field": "concept",
+      "source": "이젠 어린이용 스포츠카를 넘어서 그냥 교육용 카트까지 내려옴"
+    },
+    {
+      "dataset": "cars",
+      "id": "baby64-b600",
+      "field": "summary",
+      "source": "근데 어른용으로 타기에는 난이도가 상당히 높은 거 같음"
+    },
+    {
+      "dataset": "cars",
+      "id": "baby64-b600",
+      "field": "tuneNotes",
+      "source": "백테 타이어 / 8단 / 에어로 조정"
+    },
     {
       "dataset": "cars",
       "id": "gtrblack12-A700",
