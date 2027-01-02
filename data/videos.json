@@ -5,6 +5,17 @@
   "channelTitle": "KO_TB Clan",
   "videos": [
     {
+      "id": "rZ4cG_Q5GAk",
+      "title": "285마력으로 살아남기 [포르자 호라이즌 6] [한/영 CC]",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "shareCodes": [
+        "151546649"
+      ],
+      "carLabel": "",
+      "classLabel": "",
+      "hasBilingualCC": true
+    },
+    {
       "id": "DLfLSfcNTtA",
       "title": "페라리 정상화 프로젝트 [포르자 호라이즌 6] [한/영 CC]",
       "publishedAt": "2026-12-31T00:00:00Z",
@@ -542,5 +553,5 @@
       "hasBilingualCC": false
     }
   ],
-  "updatedAt": "2027-01-01T11:50:13.665923Z"
+  "updatedAt": "2027-01-02T08:30:54.551840Z"
 }
