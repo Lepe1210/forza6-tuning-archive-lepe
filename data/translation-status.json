@@ -4,9 +4,9 @@
     {
       "name": "cars",
       "state": "checked",
-      "textFields": 1168,
-      "sourceHash": "3e3aa290b4c706eab6fb38bab4c884633f049a0852ef93f652a9602a114a60e5",
-      "pendingCount": 262
+      "textFields": 1171,
+      "sourceHash": "99909f356acc3bfddd835a0a67d6c933872c6d75ebffc2b1eb1dc3872c66e6e9",
+      "pendingCount": 265
     },
     {
       "name": "weekly",
@@ -38,6 +38,24 @@
     }
   ],
   "pending": [
+    {
+      "dataset": "cars",
+      "id": "soarer2.5gtt97-A700",
+      "field": "concept",
+      "source": "그래도 재미는 있다"
+    },
+    {
+      "dataset": "cars",
+      "id": "soarer2.5gtt97-A700",
+      "field": "summary",
+      "source": "분명 로드 레이스용으로 만들고 있었는데 드리프트를 더 잘하는 차가 나왔다"
+    },
+    {
+      "dataset": "cars",
+      "id": "soarer2.5gtt97-A700",
+      "field": "tuneNotes",
+      "source": "경량화 / 스포츠 타이어 / 에어로"
+    },
     {
       "dataset": "cars",
       "id": "baby64-b600",
