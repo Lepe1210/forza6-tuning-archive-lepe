@@ -1,4 +1,5 @@
 id,manufacturer,carName,className,carType,drive,category,shareCode,power,weight,lateralG,concept,summary,tuneNotes,updatedAt,testTrackATime,testTrackBTime,testTrackCTime,19열
+baby64-b600,Datsun,Baby 1964,B 600,컬트 자동차,RWD,온로드,759 659 097,145hp,424kg,1.7G,이젠 어린이용 스포츠카를 넘어서 그냥 교육용 카트까지 내려옴,근데 어른용으로 타기에는 난이도가 상당히 높은 거 같음,백테 타이어 / 8단 / 에어로 조정,2027-01-02,,1:36.586,,
 gtrblack12-A700,Nissan,GT-R Black Edition (R35) 2012,A 700,모던 슈퍼카,4WD,온로드,384 283 137,510hp,1431kg,1.9G,최대한 언더스티어를 없애봄,나는 언더스티어가 싫어요,경량화 / 드리프트 타이어 / 3.7L V6 + CSC / 에어로,2027-01-01,,1:27.207,,
 outback24-b600,Subaru,Outback Wilderness 2024,B 600,스포츠 유틸리티 영웅,4WD,오프로드,116 973 176,360hp,1406kg,1.6G,스바루의 첫 SUV인데 그냥 임프레자 늘려놓은 거임,그냥 늘 타던 WRX랑 다를 바가 없음,2.4 F4 원심형 슈퍼차저 / 오프로드 타이어 / 5ㄷ5 / 에어로 조정,2027-01-01,,,0:59.445,
 fpvlimited14-b600,Ford,FPV Limited Edition Pursuit UTE 2014,B 600,유틸리티 히어로,4WD,오프로드,161 166 224,535hp,2085kg,1.5G,진짜 큰 캥거루 범퍼를 달아서 이번에는 B클래스,근데 이거 생각보다 민첩해서 놀랐음,캥거루 범퍼 / 6.2 V8 원심형 슈퍼차저 / 4륜 스왑 / 8단 / 오프로드 타이어 / 리어 에어로만,2027-01-01,,,0:59.834,

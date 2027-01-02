@@ -1,6 +1,26 @@
 [
   {
     "eventTitle": "",
+    "id": "baby64-b600",
+    "manufacturer": "Datsun",
+    "carName": "Baby 1964",
+    "className": "B 600",
+    "carType": "컬트 자동차",
+    "drive": "RWD",
+    "category": "온로드",
+    "concept": "이젠 어린이용 스포츠카를 넘어서 그냥 교육용 카트까지 내려옴",
+    "power": "145hp",
+    "weight": "424kg",
+    "lateralG": "1.7G",
+    "shareCode": "759659097",
+    "summary": "근데 어른용으로 타기에는 난이도가 상당히 높은 거 같음",
+    "tuneNotes": "백테 타이어 / 8단 / 에어로 조정",
+    "updatedAt": "2027-01-02",
+    "testTrackBTime": "1:36.586",
+    "testTrackCTime": ""
+  },
+  {
+    "eventTitle": "",
     "id": "gtrblack12-A700",
     "manufacturer": "Nissan",
     "carName": "GT-R Black Edition (R35) 2012",

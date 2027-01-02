@@ -1093,6 +1093,15 @@
       ]
     },
     {
+      "carId": "baby64-b600",
+      "manufacturer": "Datsun",
+      "carName": "Baby 1964",
+      "currentCode": "759659097",
+      "codes": [
+        "759659097"
+      ]
+    },
+    {
       "carId": "beat91-B600",
       "manufacturer": "Honda",
       "carName": "Beat 1991",
